@@ -1,0 +1,11 @@
+# %ECSV 1.0
+# ---
+# datatype:
+# - {name: ra, unit: deg, datatype: float64}
+# - {name: dec, unit: deg, datatype: float64}
+# - {name: time, unit: d, datatype: float64}
+# schema: astropy-2.0
+ra dec time
+150.0 10.0 0.0
+150.04330127018923 10.025 1.0
+150.08660254037844 10.05 2.0

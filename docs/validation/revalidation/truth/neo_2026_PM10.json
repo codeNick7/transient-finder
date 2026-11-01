@@ -1,0 +1,31 @@
+{
+ "object": "2026 PM10",
+ "source": "https://data.minorplanetcenter.net/api/get-obs OBS80, obscode I41 only",
+ "retrieved_utc": "2026-11-01T06:56:06",
+ "nights": [
+  "2026-08-15"
+ ],
+ "n_observations": 2,
+ "observations": [
+  {
+   "utc": "2026-08-15T09:01:12.662",
+   "mjd": 61267.375841,
+   "ra_deg": 345.515821,
+   "dec_deg": -21.751892,
+   "mag": 20.3,
+   "band": "g",
+   "obscode": "I41",
+   "obs80": "     K26P10M 0C2026 08 15.37584123 02 03.797-21 45 06.81         20.30gUEQ032I41"
+  },
+  {
+   "utc": "2026-08-15T10:03:10.454",
+   "mjd": 61267.418871,
+   "ra_deg": 345.539096,
+   "dec_deg": -21.780233,
+   "mag": 21.14,
+   "band": "r",
+   "obscode": "I41",
+   "obs80": "     K26P10M 0C2026 08 15.41887123 02 09.383-21 46 48.84         21.14rUEQ032I41"
+  }
+ ]
+}

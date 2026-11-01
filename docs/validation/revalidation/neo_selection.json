@@ -1,0 +1,364 @@
+{
+ "retrieved_utc": "2026-11-01T06:09:40",
+ "args": {
+  "start": "2026-06-01",
+  "end": "2026-09-01",
+  "sn_peak_end": "2026-08-20",
+  "neo_first_obs": "1800-01-01",
+  "neo_h_max": 22.0,
+  "sn_peak_mag_max": 18.5,
+  "n_neo": 20,
+  "n_sn": 20,
+  "max_nights": 3,
+  "only": null
+ },
+ "rule": "SBDB NEOs (last_obs >= 2026-06-01, first_obs >= 1800-01-01, H <= 22.0) with MPC I41 astrometry in [2026-06-01, 2026-09-01); rank: I41 nights (capped at 3) desc, most recent first_obs, PHA first, brighter median I41 mag",
+ "sbdb_query_url": "https://ssd-api.jpl.nasa.gov/sbdb_query.api?fields=pdes%2Cfull_name%2Cfirst_obs%2Clast_obs%2CH%2Cclass%2Cpha%2Cn_obs_used&sb-group=neo&sb-cdata=%7B%22AND%22%3A%5B%22first_obs%7CGE%7C1800-01-01%22%2C%22last_obs%7CGE%7C2026-06-01%22%2C%22H%7CLE%7C22.0%22%5D%7D",
+ "pool_size": 1349,
+ "scan_stopped_early": null,
+ "with_i41_in_window_scanned": 15,
+ "selected": [
+  {
+   "designation": "2026 OA4",
+   "sbdb": {
+    "pdes": "2026 OA4",
+    "full_name": "       (2026 OA4)",
+    "first_obs": "2026-07-22",
+    "last_obs": "2026-08-06",
+    "H": "21.25",
+    "class": "APO",
+    "pha": "N",
+    "n_obs_used": 52
+   },
+   "pha": "N",
+   "n_i41_obs": 12,
+   "n_i41_nights": 3,
+   "median_i41_mag": 20.22,
+   "rank": 1,
+   "nights": [
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_OA4.json"
+  },
+  {
+   "designation": "2026 MV1",
+   "sbdb": {
+    "pdes": "2026 MV1",
+    "full_name": "       (2026 MV1)",
+    "first_obs": "2026-06-19",
+    "last_obs": "2026-10-08",
+    "H": "20.90",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 166
+   },
+   "pha": "N",
+   "n_i41_obs": 8,
+   "n_i41_nights": 4,
+   "median_i41_mag": 19.77,
+   "rank": 2,
+   "nights": [
+    "2026-06-19",
+    "2026-06-21",
+    "2026-06-22"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MV1.json"
+  },
+  {
+   "designation": "2026 OP4",
+   "sbdb": {
+    "pdes": "2026 OP4",
+    "full_name": "       (2026 OP4)",
+    "first_obs": "2026-07-26",
+    "last_obs": "2026-10-24",
+    "H": "19.71",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 71
+   },
+   "pha": "N",
+   "n_i41_obs": 3,
+   "n_i41_nights": 2,
+   "median_i41_mag": 20.8,
+   "rank": 3,
+   "nights": [
+    "2026-07-27",
+    "2026-07-29"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_OP4.json"
+  },
+  {
+   "designation": "2026 MH3",
+   "sbdb": {
+    "pdes": "2026 MH3",
+    "full_name": "       (2026 MH3)",
+    "first_obs": "2026-06-20",
+    "last_obs": "2026-07-03",
+    "H": "21.89",
+    "class": "APO",
+    "pha": "N",
+    "n_obs_used": 40
+   },
+   "pha": "N",
+   "n_i41_obs": 7,
+   "n_i41_nights": 2,
+   "median_i41_mag": 21.32,
+   "rank": 4,
+   "nights": [
+    "2026-06-23",
+    "2026-06-24"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MH3.json"
+  },
+  {
+   "designation": "2026 MJ2",
+   "sbdb": {
+    "pdes": "2026 MJ2",
+    "full_name": "       (2026 MJ2)",
+    "first_obs": "2026-06-19",
+    "last_obs": "2026-10-31",
+    "H": "20.51",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 45
+   },
+   "pha": "N",
+   "n_i41_obs": 3,
+   "n_i41_nights": 2,
+   "median_i41_mag": 21.27,
+   "rank": 5,
+   "nights": [
+    "2026-06-19",
+    "2026-06-21"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MJ2.json"
+  },
+  {
+   "designation": "2026 NV1",
+   "sbdb": {
+    "pdes": "2026 NV1",
+    "full_name": "       (2026 NV1)",
+    "first_obs": "2026-06-16",
+    "last_obs": "2026-09-16",
+    "H": "21.44",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 42
+   },
+   "pha": "N",
+   "n_i41_obs": 2,
+   "n_i41_nights": 2,
+   "median_i41_mag": 21.6,
+   "rank": 6,
+   "nights": [
+    "2026-07-10",
+    "2026-07-11"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_NV1.json"
+  },
+  {
+   "designation": "2026 LJ2",
+   "sbdb": {
+    "pdes": "2026 LJ2",
+    "full_name": "       (2026 LJ2)",
+    "first_obs": "2026-06-08",
+    "last_obs": "2026-09-14",
+    "H": "18.89",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 211
+   },
+   "pha": "N",
+   "n_i41_obs": 6,
+   "n_i41_nights": 2,
+   "median_i41_mag": 20.39,
+   "rank": 7,
+   "nights": [
+    "2026-06-10",
+    "2026-06-11"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_LJ2.json"
+  },
+  {
+   "designation": "2026 LN2",
+   "sbdb": {
+    "pdes": "2026 LN2",
+    "full_name": "       (2026 LN2)",
+    "first_obs": "2026-04-23",
+    "last_obs": "2026-07-14",
+    "H": "21.88",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 39
+   },
+   "pha": "N",
+   "n_i41_obs": 3,
+   "n_i41_nights": 2,
+   "median_i41_mag": 20.14,
+   "rank": 8,
+   "nights": [
+    "2026-06-10",
+    "2026-06-11"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_LN2.json"
+  },
+  {
+   "designation": "530520",
+   "sbdb": {
+    "pdes": "530520",
+    "full_name": "530520 (2011 LT17)",
+    "first_obs": "2011-06-09",
+    "last_obs": "2026-06-09",
+    "H": "21.85",
+    "class": "APO",
+    "pha": "Y",
+    "n_obs_used": 145
+   },
+   "pha": "Y",
+   "n_i41_obs": 8,
+   "n_i41_nights": 2,
+   "median_i41_mag": 18.27,
+   "rank": 9,
+   "nights": [
+    "2026-06-08",
+    "2026-06-09"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_530520.json"
+  },
+  {
+   "designation": "2026 PM10",
+   "sbdb": {
+    "pdes": "2026 PM10",
+    "full_name": "       (2026 PM10)",
+    "first_obs": "2026-08-13",
+    "last_obs": "2026-10-30",
+    "H": "21.47",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 30
+   },
+   "pha": "N",
+   "n_i41_obs": 2,
+   "n_i41_nights": 1,
+   "median_i41_mag": 20.72,
+   "rank": 10,
+   "nights": [
+    "2026-08-15"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_PM10.json"
+  },
+  {
+   "designation": "2026 PA10",
+   "sbdb": {
+    "pdes": "2026 PA10",
+    "full_name": "       (2026 PA10)",
+    "first_obs": "2026-08-12",
+    "last_obs": "2026-10-06",
+    "H": "20.91",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 70
+   },
+   "pha": "N",
+   "n_i41_obs": 2,
+   "n_i41_nights": 1,
+   "median_i41_mag": 21.19,
+   "rank": 11,
+   "nights": [
+    "2026-08-15"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_PA10.json"
+  },
+  {
+   "designation": "2026 NB",
+   "sbdb": {
+    "pdes": "2026 NB",
+    "full_name": "       (2026 NB)",
+    "first_obs": "2026-07-03",
+    "last_obs": "2026-07-08",
+    "H": "21.95",
+    "class": "APO",
+    "pha": "N",
+    "n_obs_used": 57
+   },
+   "pha": "N",
+   "n_i41_obs": 2,
+   "n_i41_nights": 1,
+   "median_i41_mag": 20.5,
+   "rank": 12,
+   "nights": [
+    "2026-07-03"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_NB.json"
+  },
+  {
+   "designation": "2026 MW1",
+   "sbdb": {
+    "pdes": "2026 MW1",
+    "full_name": "       (2026 MW1)",
+    "first_obs": "2026-06-19",
+    "last_obs": "2026-06-26",
+    "H": "21.98",
+    "class": "APO",
+    "pha": "Y",
+    "n_obs_used": 63
+   },
+   "pha": "Y",
+   "n_i41_obs": 1,
+   "n_i41_nights": 1,
+   "median_i41_mag": 19.67,
+   "rank": 13,
+   "nights": [
+    "2026-06-19"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MW1.json"
+  },
+  {
+   "designation": "2026 MF",
+   "sbdb": {
+    "pdes": "2026 MF",
+    "full_name": "       (2026 MF)",
+    "first_obs": "2026-06-14",
+    "last_obs": "2026-06-29",
+    "H": "20.73",
+    "class": "APO",
+    "pha": "N",
+    "n_obs_used": 220
+   },
+   "pha": "N",
+   "n_i41_obs": 3,
+   "n_i41_nights": 1,
+   "median_i41_mag": 17.65,
+   "rank": 14,
+   "nights": [
+    "2026-06-14"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MF.json"
+  },
+  {
+   "designation": "310737",
+   "sbdb": {
+    "pdes": "310737",
+    "full_name": "310737 (2002 QG24)",
+    "first_obs": "2002-05-30",
+    "last_obs": "2026-08-18",
+    "H": "17.92",
+    "class": "AMO",
+    "pha": "N",
+    "n_obs_used": 581
+   },
+   "pha": "N",
+   "n_i41_obs": 4,
+   "n_i41_nights": 1,
+   "median_i41_mag": 19.47,
+   "rank": 15,
+   "nights": [
+    "2026-06-25"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_310737.json"
+  }
+ ],
+ "not_selected": []
+}

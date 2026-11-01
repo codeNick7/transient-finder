@@ -1,0 +1,21 @@
+{
+ "object": "2026 MW1",
+ "source": "https://data.minorplanetcenter.net/api/get-obs OBS80, obscode I41 only",
+ "retrieved_utc": "2026-11-01T06:56:06",
+ "nights": [
+  "2026-06-19"
+ ],
+ "n_observations": 1,
+ "observations": [
+  {
+   "utc": "2026-06-19T11:20:25.642",
+   "mjd": 61210.472519,
+   "ra_deg": 26.718017,
+   "dec_deg": 31.458625,
+   "mag": 19.67,
+   "band": "r",
+   "obscode": "I41",
+   "obs80": "     K26M01W 0C2026 06 19.47251901 46 52.324+31 27 31.05         19.67rUEM073I41"
+  }
+ ]
+}

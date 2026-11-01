@@ -1,0 +1,6 @@
+# Dev/test-only dependencies — not needed to run the pipeline itself.
+# .venv/bin/pip install -r requirements.txt -r requirements-dev.txt
+pytest==9.2.0
+pytest-cov==7.1.0
+acstools==3.8.2                # STScI satdet streak detector - only for the S0 detector comparison, BSD-3
+matplotlib==3.11.2             # README figures (scripts/make_figures.py) only

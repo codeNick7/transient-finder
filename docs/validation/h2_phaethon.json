@@ -1,0 +1,358 @@
+{
+ "campaign": "phaethon-2021-01",
+ "truth_sets": {
+  "mpc": 34,
+  "known_objects": 51
+ },
+ "combined": {
+  "candidates": 28550,
+  "filtered": 28550,
+  "truth_total": 51,
+  "truth_not_filtered_yet": [],
+  "passed": 2075,
+  "trail_candidates": 38,
+  "per_filter": {
+   "edge": {
+    "removed": 6550,
+    "removed_fraction": 0.2294,
+    "removed_only_by_this_filter": 295,
+    "truth_lost": [
+     "1998 SU68 (cand 635067)",
+     "1998 SU68 (cand 638258)"
+    ]
+   },
+   "bad_pixels": {
+    "removed": 3263,
+    "removed_fraction": 0.1143,
+    "removed_only_by_this_filter": 9,
+    "truth_lost": []
+   },
+   "sextractor_flags": {
+    "removed": 147,
+    "removed_fraction": 0.0051,
+    "removed_only_by_this_filter": 0,
+    "truth_lost": []
+   },
+   "low_snr": {
+    "removed": 10143,
+    "removed_fraction": 0.3553,
+    "removed_only_by_this_filter": 457,
+    "truth_lost": [
+     "1998 XJ62 (cand 622933)",
+     "1999 XG134 (cand 621377)"
+    ]
+   },
+   "cosmic_ray": {
+    "removed": 973,
+    "removed_fraction": 0.0341,
+    "removed_only_by_this_filter": 105,
+    "truth_lost": []
+   },
+   "satellite_mask": {
+    "removed": 53,
+    "removed_fraction": 0.0019,
+    "removed_only_by_this_filter": 0,
+    "truth_lost": []
+   },
+   "satellite_streak": {
+    "removed": 127,
+    "removed_fraction": 0.0044,
+    "removed_only_by_this_filter": 3,
+    "truth_lost": []
+   },
+   "dipole": {
+    "removed": 7830,
+    "removed_fraction": 0.2743,
+    "removed_only_by_this_filter": 160,
+    "truth_lost": []
+   },
+   "too_sharp": {
+    "removed": 2428,
+    "removed_fraction": 0.085,
+    "removed_only_by_this_filter": 141,
+    "truth_lost": []
+   },
+   "bright_star": {
+    "removed": 15873,
+    "removed_fraction": 0.556,
+    "removed_only_by_this_filter": 3175,
+    "truth_lost": []
+   },
+   "psf_shape": {
+    "removed": 16674,
+    "removed_fraction": 0.584,
+    "removed_only_by_this_filter": 37,
+    "truth_lost": [
+     "1998 XJ62 (cand 622933)",
+     "1999 XG134 (cand 621377)"
+    ]
+   }
+  },
+  "truth_passed": 47,
+  "truth_lost": [
+   "1998 SU68 (cand 635067): edge",
+   "1998 SU68 (cand 638258): edge",
+   "1998 XJ62 (cand 622933): low_snr;psf_shape",
+   "1999 XG134 (cand 621377): low_snr;psf_shape"
+  ],
+  "truth_trail_candidates": [],
+  "braai": {
+   "scored": 28550,
+   "truth_scored": 51,
+   "auc_truth_vs_all_rest": 0.9589307915172807,
+   "auc_truth_vs_rest_after_filters": 0.9490563483776153,
+   "truth_score_quantiles_10_50_90": [
+    0.0,
+    1.0,
+    1.0
+   ],
+   "at_threshold": {
+    "0.1": {
+     "truth_kept": 36,
+     "rest_kept": 205,
+     "rest_after_filters_kept": 4
+    },
+    "0.5": {
+     "truth_kept": 36,
+     "rest_kept": 90,
+     "rest_after_filters_kept": 1
+    },
+    "0.65": {
+     "truth_kept": 36,
+     "rest_kept": 61,
+     "rest_after_filters_kept": 0
+    }
+   }
+  }
+ },
+ "per_truth_set": {
+  "mpc": {
+   "candidates": 28550,
+   "filtered": 28550,
+   "truth_total": 34,
+   "truth_not_filtered_yet": [],
+   "passed": 2075,
+   "trail_candidates": 38,
+   "per_filter": {
+    "edge": {
+     "removed": 6550,
+     "removed_fraction": 0.2294,
+     "removed_only_by_this_filter": 295,
+     "truth_lost": []
+    },
+    "bad_pixels": {
+     "removed": 3263,
+     "removed_fraction": 0.1143,
+     "removed_only_by_this_filter": 9,
+     "truth_lost": []
+    },
+    "sextractor_flags": {
+     "removed": 147,
+     "removed_fraction": 0.0051,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "low_snr": {
+     "removed": 10143,
+     "removed_fraction": 0.3553,
+     "removed_only_by_this_filter": 457,
+     "truth_lost": []
+    },
+    "cosmic_ray": {
+     "removed": 973,
+     "removed_fraction": 0.0341,
+     "removed_only_by_this_filter": 105,
+     "truth_lost": []
+    },
+    "satellite_mask": {
+     "removed": 53,
+     "removed_fraction": 0.0019,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "satellite_streak": {
+     "removed": 127,
+     "removed_fraction": 0.0044,
+     "removed_only_by_this_filter": 3,
+     "truth_lost": []
+    },
+    "dipole": {
+     "removed": 7830,
+     "removed_fraction": 0.2743,
+     "removed_only_by_this_filter": 160,
+     "truth_lost": []
+    },
+    "too_sharp": {
+     "removed": 2428,
+     "removed_fraction": 0.085,
+     "removed_only_by_this_filter": 141,
+     "truth_lost": []
+    },
+    "bright_star": {
+     "removed": 15873,
+     "removed_fraction": 0.556,
+     "removed_only_by_this_filter": 3175,
+     "truth_lost": []
+    },
+    "psf_shape": {
+     "removed": 16674,
+     "removed_fraction": 0.584,
+     "removed_only_by_this_filter": 37,
+     "truth_lost": []
+    }
+   },
+   "truth_passed": 34,
+   "truth_lost": [],
+   "truth_trail_candidates": [],
+   "braai": {
+    "scored": 28550,
+    "truth_scored": 34,
+    "auc_truth_vs_all_rest": 0.9886328005742906,
+    "auc_truth_vs_rest_after_filters": 0.9843790529440586,
+    "truth_score_quantiles_10_50_90": [
+     0.9933,
+     1.0,
+     1.0
+    ],
+    "at_threshold": {
+     "0.1": {
+      "truth_kept": 31,
+      "rest_kept": 210,
+      "rest_after_filters_kept": 9
+     },
+     "0.5": {
+      "truth_kept": 31,
+      "rest_kept": 95,
+      "rest_after_filters_kept": 6
+     },
+     "0.65": {
+      "truth_kept": 31,
+      "rest_kept": 66,
+      "rest_after_filters_kept": 5
+     }
+    }
+   }
+  },
+  "known_objects": {
+   "candidates": 28550,
+   "filtered": 28550,
+   "truth_total": 51,
+   "truth_not_filtered_yet": [],
+   "passed": 2075,
+   "trail_candidates": 38,
+   "per_filter": {
+    "edge": {
+     "removed": 6550,
+     "removed_fraction": 0.2294,
+     "removed_only_by_this_filter": 295,
+     "truth_lost": [
+      "1998 SU68 (cand 635067)",
+      "1998 SU68 (cand 638258)"
+     ]
+    },
+    "bad_pixels": {
+     "removed": 3263,
+     "removed_fraction": 0.1143,
+     "removed_only_by_this_filter": 9,
+     "truth_lost": []
+    },
+    "sextractor_flags": {
+     "removed": 147,
+     "removed_fraction": 0.0051,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "low_snr": {
+     "removed": 10143,
+     "removed_fraction": 0.3553,
+     "removed_only_by_this_filter": 457,
+     "truth_lost": [
+      "1998 XJ62 (cand 622933)",
+      "1999 XG134 (cand 621377)"
+     ]
+    },
+    "cosmic_ray": {
+     "removed": 973,
+     "removed_fraction": 0.0341,
+     "removed_only_by_this_filter": 105,
+     "truth_lost": []
+    },
+    "satellite_mask": {
+     "removed": 53,
+     "removed_fraction": 0.0019,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "satellite_streak": {
+     "removed": 127,
+     "removed_fraction": 0.0044,
+     "removed_only_by_this_filter": 3,
+     "truth_lost": []
+    },
+    "dipole": {
+     "removed": 7830,
+     "removed_fraction": 0.2743,
+     "removed_only_by_this_filter": 160,
+     "truth_lost": []
+    },
+    "too_sharp": {
+     "removed": 2428,
+     "removed_fraction": 0.085,
+     "removed_only_by_this_filter": 141,
+     "truth_lost": []
+    },
+    "bright_star": {
+     "removed": 15873,
+     "removed_fraction": 0.556,
+     "removed_only_by_this_filter": 3175,
+     "truth_lost": []
+    },
+    "psf_shape": {
+     "removed": 16674,
+     "removed_fraction": 0.584,
+     "removed_only_by_this_filter": 37,
+     "truth_lost": [
+      "1998 XJ62 (cand 622933)",
+      "1999 XG134 (cand 621377)"
+     ]
+    }
+   },
+   "truth_passed": 47,
+   "truth_lost": [
+    "1998 SU68 (cand 635067): edge",
+    "1998 SU68 (cand 638258): edge",
+    "1998 XJ62 (cand 622933): low_snr;psf_shape",
+    "1999 XG134 (cand 621377): low_snr;psf_shape"
+   ],
+   "truth_trail_candidates": [],
+   "braai": {
+    "scored": 28550,
+    "truth_scored": 51,
+    "auc_truth_vs_all_rest": 0.9589307915172807,
+    "auc_truth_vs_rest_after_filters": 0.9490563483776153,
+    "truth_score_quantiles_10_50_90": [
+     0.0,
+     1.0,
+     1.0
+    ],
+    "at_threshold": {
+     "0.1": {
+      "truth_kept": 36,
+      "rest_kept": 205,
+      "rest_after_filters_kept": 4
+     },
+     "0.5": {
+      "truth_kept": 36,
+      "rest_kept": 90,
+      "rest_after_filters_kept": 1
+     },
+     "0.65": {
+      "truth_kept": 36,
+      "rest_kept": 61,
+      "rest_after_filters_kept": 0
+     }
+    }
+   }
+  }
+ }
+}

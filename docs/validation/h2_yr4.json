@@ -1,0 +1,345 @@
+{
+ "campaign": "yr4-2024-validation",
+ "truth_sets": {
+  "mpc": 1,
+  "known_objects": 20
+ },
+ "combined": {
+  "candidates": 137633,
+  "filtered": 137633,
+  "truth_total": 21,
+  "truth_not_filtered_yet": [],
+  "passed": 38896,
+  "trail_candidates": 2939,
+  "per_filter": {
+   "edge": {
+    "removed": 7749,
+    "removed_fraction": 0.0563,
+    "removed_only_by_this_filter": 711,
+    "truth_lost": []
+   },
+   "bad_pixels": {
+    "removed": 1798,
+    "removed_fraction": 0.0131,
+    "removed_only_by_this_filter": 2,
+    "truth_lost": []
+   },
+   "sextractor_flags": {
+    "removed": 52,
+    "removed_fraction": 0.0004,
+    "removed_only_by_this_filter": 0,
+    "truth_lost": []
+   },
+   "low_snr": {
+    "removed": 82665,
+    "removed_fraction": 0.6006,
+    "removed_only_by_this_filter": 11186,
+    "truth_lost": []
+   },
+   "cosmic_ray": {
+    "removed": 1462,
+    "removed_fraction": 0.0106,
+    "removed_only_by_this_filter": 269,
+    "truth_lost": []
+   },
+   "satellite_mask": {
+    "removed": 23,
+    "removed_fraction": 0.0002,
+    "removed_only_by_this_filter": 0,
+    "truth_lost": []
+   },
+   "satellite_streak": {
+    "removed": 29,
+    "removed_fraction": 0.0002,
+    "removed_only_by_this_filter": 1,
+    "truth_lost": []
+   },
+   "dipole": {
+    "removed": 8507,
+    "removed_fraction": 0.0618,
+    "removed_only_by_this_filter": 641,
+    "truth_lost": []
+   },
+   "too_sharp": {
+    "removed": 10818,
+    "removed_fraction": 0.0786,
+    "removed_only_by_this_filter": 1674,
+    "truth_lost": []
+   },
+   "bright_star": {
+    "removed": 10840,
+    "removed_fraction": 0.0788,
+    "removed_only_by_this_filter": 1677,
+    "truth_lost": []
+   },
+   "psf_shape": {
+    "removed": 70411,
+    "removed_fraction": 0.5116,
+    "removed_only_by_this_filter": 594,
+    "truth_lost": [
+     "2001 VB20 (cand 810834)"
+    ]
+   }
+  },
+  "truth_passed": 20,
+  "truth_lost": [
+   "2001 VB20 (cand 810834): psf_shape"
+  ],
+  "truth_trail_candidates": [
+   "2003 BU23 (cand 839989)",
+   "2024 YR4 (cand 826359)"
+  ],
+  "braai": {
+   "scored": 137633,
+   "truth_scored": 21,
+   "auc_truth_vs_all_rest": 0.8680356295062861,
+   "auc_truth_vs_rest_after_filters": 0.8678288477650552,
+   "truth_score_quantiles_10_50_90": [
+    0.0,
+    0.0007,
+    0.4562
+   ],
+   "at_threshold": {
+    "0.1": {
+     "truth_kept": 4,
+     "rest_kept": 202,
+     "rest_after_filters_kept": 17
+    },
+    "0.5": {
+     "truth_kept": 2,
+     "rest_kept": 136,
+     "rest_after_filters_kept": 12
+    },
+    "0.65": {
+     "truth_kept": 2,
+     "rest_kept": 124,
+     "rest_after_filters_kept": 11
+    }
+   }
+  }
+ },
+ "per_truth_set": {
+  "mpc": {
+   "candidates": 137633,
+   "filtered": 137633,
+   "truth_total": 1,
+   "truth_not_filtered_yet": [],
+   "passed": 38896,
+   "trail_candidates": 2939,
+   "per_filter": {
+    "edge": {
+     "removed": 7749,
+     "removed_fraction": 0.0563,
+     "removed_only_by_this_filter": 711,
+     "truth_lost": []
+    },
+    "bad_pixels": {
+     "removed": 1798,
+     "removed_fraction": 0.0131,
+     "removed_only_by_this_filter": 2,
+     "truth_lost": []
+    },
+    "sextractor_flags": {
+     "removed": 52,
+     "removed_fraction": 0.0004,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "low_snr": {
+     "removed": 82665,
+     "removed_fraction": 0.6006,
+     "removed_only_by_this_filter": 11186,
+     "truth_lost": []
+    },
+    "cosmic_ray": {
+     "removed": 1462,
+     "removed_fraction": 0.0106,
+     "removed_only_by_this_filter": 269,
+     "truth_lost": []
+    },
+    "satellite_mask": {
+     "removed": 23,
+     "removed_fraction": 0.0002,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "satellite_streak": {
+     "removed": 29,
+     "removed_fraction": 0.0002,
+     "removed_only_by_this_filter": 1,
+     "truth_lost": []
+    },
+    "dipole": {
+     "removed": 8507,
+     "removed_fraction": 0.0618,
+     "removed_only_by_this_filter": 641,
+     "truth_lost": []
+    },
+    "too_sharp": {
+     "removed": 10818,
+     "removed_fraction": 0.0786,
+     "removed_only_by_this_filter": 1674,
+     "truth_lost": []
+    },
+    "bright_star": {
+     "removed": 10840,
+     "removed_fraction": 0.0788,
+     "removed_only_by_this_filter": 1677,
+     "truth_lost": []
+    },
+    "psf_shape": {
+     "removed": 70411,
+     "removed_fraction": 0.5116,
+     "removed_only_by_this_filter": 594,
+     "truth_lost": []
+    }
+   },
+   "truth_passed": 1,
+   "truth_lost": [],
+   "truth_trail_candidates": [
+    "2024 YR4 (cand 826359)"
+   ],
+   "braai": {
+    "scored": 137633,
+    "truth_scored": 1,
+    "auc_truth_vs_all_rest": 0.9829908742152987,
+    "auc_truth_vs_rest_after_filters": 0.9868620645327163,
+    "truth_score_quantiles_10_50_90": [
+     0.0003,
+     0.0003,
+     0.0003
+    ],
+    "at_threshold": {
+     "0.1": {
+      "truth_kept": 0,
+      "rest_kept": 206,
+      "rest_after_filters_kept": 21
+     },
+     "0.5": {
+      "truth_kept": 0,
+      "rest_kept": 138,
+      "rest_after_filters_kept": 14
+     },
+     "0.65": {
+      "truth_kept": 0,
+      "rest_kept": 126,
+      "rest_after_filters_kept": 13
+     }
+    }
+   }
+  },
+  "known_objects": {
+   "candidates": 137633,
+   "filtered": 137633,
+   "truth_total": 20,
+   "truth_not_filtered_yet": [],
+   "passed": 38896,
+   "trail_candidates": 2939,
+   "per_filter": {
+    "edge": {
+     "removed": 7749,
+     "removed_fraction": 0.0563,
+     "removed_only_by_this_filter": 711,
+     "truth_lost": []
+    },
+    "bad_pixels": {
+     "removed": 1798,
+     "removed_fraction": 0.0131,
+     "removed_only_by_this_filter": 2,
+     "truth_lost": []
+    },
+    "sextractor_flags": {
+     "removed": 52,
+     "removed_fraction": 0.0004,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "low_snr": {
+     "removed": 82665,
+     "removed_fraction": 0.6006,
+     "removed_only_by_this_filter": 11186,
+     "truth_lost": []
+    },
+    "cosmic_ray": {
+     "removed": 1462,
+     "removed_fraction": 0.0106,
+     "removed_only_by_this_filter": 269,
+     "truth_lost": []
+    },
+    "satellite_mask": {
+     "removed": 23,
+     "removed_fraction": 0.0002,
+     "removed_only_by_this_filter": 0,
+     "truth_lost": []
+    },
+    "satellite_streak": {
+     "removed": 29,
+     "removed_fraction": 0.0002,
+     "removed_only_by_this_filter": 1,
+     "truth_lost": []
+    },
+    "dipole": {
+     "removed": 8507,
+     "removed_fraction": 0.0618,
+     "removed_only_by_this_filter": 641,
+     "truth_lost": []
+    },
+    "too_sharp": {
+     "removed": 10818,
+     "removed_fraction": 0.0786,
+     "removed_only_by_this_filter": 1674,
+     "truth_lost": []
+    },
+    "bright_star": {
+     "removed": 10840,
+     "removed_fraction": 0.0788,
+     "removed_only_by_this_filter": 1677,
+     "truth_lost": []
+    },
+    "psf_shape": {
+     "removed": 70411,
+     "removed_fraction": 0.5116,
+     "removed_only_by_this_filter": 594,
+     "truth_lost": [
+      "2001 VB20 (cand 810834)"
+     ]
+    }
+   },
+   "truth_passed": 19,
+   "truth_lost": [
+    "2001 VB20 (cand 810834): psf_shape"
+   ],
+   "truth_trail_candidates": [
+    "2003 BU23 (cand 839989)"
+   ],
+   "braai": {
+    "scored": 137633,
+    "truth_scored": 20,
+    "auc_truth_vs_all_rest": 0.862281724837043,
+    "auc_truth_vs_rest_after_filters": 0.8618553386320961,
+    "truth_score_quantiles_10_50_90": [
+     0.0,
+     0.0007,
+     0.5098
+    ],
+    "at_threshold": {
+     "0.1": {
+      "truth_kept": 4,
+      "rest_kept": 202,
+      "rest_after_filters_kept": 17
+     },
+     "0.5": {
+      "truth_kept": 2,
+      "rest_kept": 136,
+      "rest_after_filters_kept": 12
+     },
+     "0.65": {
+      "truth_kept": 2,
+      "rest_kept": 124,
+      "rest_after_filters_kept": 11
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,70 @@
+{
+ "object": "2026 KH1",
+ "source": "https://ssd.jpl.nasa.gov/api/horizons.api (site I41, at each frame's mid-exposure); ZTF did not report this object to the MPC in the window",
+ "retrieved_utc": "2026-11-01T15:57:02",
+ "observations": [
+  {
+   "utc": "2026-06-04T09:47:34.000",
+   "mjd": 61195.40803241125,
+   "ra_deg": 280.341194138,
+   "dec_deg": -19.561471081,
+   "mag": 18.453,
+   "band": "V",
+   "obscode": "JPL"
+  },
+  {
+   "utc": "2026-06-04T10:32:59.998",
+   "mjd": 61195.43958331133,
+   "ra_deg": 280.369631049,
+   "dec_deg": -19.506114448,
+   "mag": 18.453,
+   "band": "V",
+   "obscode": "JPL"
+  },
+  {
+   "utc": "2026-06-05T09:39:52.002",
+   "mjd": 61196.40268521105,
+   "ra_deg": 281.304603609,
+   "dec_deg": -17.838106649,
+   "mag": 18.488,
+   "band": "V",
+   "obscode": "JPL"
+  },
+  {
+   "utc": "2026-06-05T10:29:53.003",
+   "mjd": 61196.437419011265,
+   "ra_deg": 281.333967508,
+   "dec_deg": -17.778496843,
+   "mag": 18.488,
+   "band": "V",
+   "obscode": "JPL"
+  },
+  {
+   "utc": "2026-06-08T08:00:41.004",
+   "mjd": 61199.333807911265,
+   "ra_deg": 283.83064543,
+   "dec_deg": -13.008385482,
+   "mag": 18.615,
+   "band": "V",
+   "obscode": "JPL"
+  },
+  {
+   "utc": "2026-06-08T10:47:25.000",
+   "mjd": 61199.449594911195,
+   "ra_deg": 283.911081155,
+   "dec_deg": -12.826402465,
+   "mag": 18.615,
+   "band": "V",
+   "obscode": "JPL"
+  },
+  {
+   "utc": "2026-06-08T11:44:58.996",
+   "mjd": 61199.489571711056,
+   "ra_deg": 283.938959473,
+   "dec_deg": -12.763377242,
+   "mag": 18.615,
+   "band": "V",
+   "obscode": "JPL"
+  }
+ ]
+}

@@ -1,0 +1,2384 @@
+[
+ {
+  "campaign": "reval-neo-2026kh1",
+  "kind": "neo",
+  "truth_source": "jpl",
+  "target": "2026 KH1",
+  "window": [
+   "2026-06-04T00:00",
+   "2026-06-09T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-04",
+    "ra": 280.355413,
+    "dec": -19.533769,
+    "within": [
+     "2026-06-04T09:27",
+     "2026-06-04T10:52"
+    ]
+   },
+   {
+    "night": "2026-06-05",
+    "ra": 281.319284,
+    "dec": -17.808276,
+    "within": [
+     "2026-06-05T09:19",
+     "2026-06-05T10:49"
+    ]
+   },
+   {
+    "night": "2026-06-08",
+    "ra": 283.911093,
+    "dec": -12.826392,
+    "within": [
+     "2026-06-08T07:40",
+     "2026-06-08T12:04"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_KH1.json",
+  "seed_output": [
+   {
+    "night": "2026-06-04",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-05",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-08",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026kx",
+  "kind": "neo",
+  "truth_source": "jpl",
+  "target": "2026 KX",
+  "window": [
+   "2026-06-13T00:00",
+   "2026-06-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-13",
+    "ra": 200.544645,
+    "dec": 1.925327,
+    "within": [
+     "2026-06-13T04:25",
+     "2026-06-13T06:35"
+    ]
+   },
+   {
+    "night": "2026-06-14",
+    "ra": 202.6958,
+    "dec": 3.913787,
+    "within": [
+     "2026-06-14T04:09",
+     "2026-06-14T06:36"
+    ]
+   },
+   {
+    "night": "2026-06-15",
+    "ra": 204.902613,
+    "dec": 5.914581,
+    "within": [
+     "2026-06-15T04:21",
+     "2026-06-15T06:41"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_KX.json",
+  "seed_output": [
+   {
+    "night": "2026-06-13",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 6 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026lj2",
+  "kind": "neo",
+  "target": "2026 LJ2",
+  "window": [
+   "2026-06-10T00:00",
+   "2026-06-12T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-10",
+    "ra": 308.889125,
+    "dec": 6.222956,
+    "within": [
+     "2026-06-10T09:13",
+     "2026-06-10T11:21"
+    ]
+   },
+   {
+    "night": "2026-06-11",
+    "ra": 309.262213,
+    "dec": 6.222833,
+    "within": [
+     "2026-06-11T08:50",
+     "2026-06-11T11:27"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_LJ2.json",
+  "seed_output": [
+   {
+    "night": "2026-06-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-11",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026ln2",
+  "kind": "neo",
+  "target": "2026 LN2",
+  "window": [
+   "2026-06-10T00:00",
+   "2026-06-12T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-10",
+    "ra": 304.873963,
+    "dec": 4.131133,
+    "within": [
+     "2026-06-10T08:55",
+     "2026-06-10T09:55"
+    ]
+   },
+   {
+    "night": "2026-06-11",
+    "ra": 305.662013,
+    "dec": 2.968679,
+    "within": [
+     "2026-06-11T10:27",
+     "2026-06-11T11:28"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_LN2.json",
+  "seed_output": [
+   {
+    "night": "2026-06-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-11",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026mf",
+  "kind": "neo",
+  "target": "2026 MF",
+  "window": [
+   "2026-06-14T00:00",
+   "2026-06-15T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-14",
+    "ra": 268.584496,
+    "dec": -26.908303,
+    "within": [
+     "2026-06-14T08:01",
+     "2026-06-14T09:32"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_MF.json",
+  "seed_output": [
+   {
+    "night": "2026-06-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026mh3",
+  "kind": "neo",
+  "target": "2026 MH3",
+  "window": [
+   "2026-06-23T00:00",
+   "2026-06-25T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-23",
+    "ra": 326.749898,
+    "dec": 6.759942,
+    "within": [
+     "2026-06-23T08:48",
+     "2026-06-23T11:41"
+    ]
+   },
+   {
+    "night": "2026-06-24",
+    "ra": 328.721908,
+    "dec": 7.928297,
+    "within": [
+     "2026-06-24T09:42",
+     "2026-06-24T10:42"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_MH3.json",
+  "seed_output": [
+   {
+    "night": "2026-06-23",
+    "exit": 0,
+    "jobs": "[jobs] inserted 6 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-24",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026mj2",
+  "kind": "neo",
+  "target": "2026 MJ2",
+  "window": [
+   "2026-06-19T00:00",
+   "2026-06-22T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-19",
+    "ra": 316.922061,
+    "dec": -22.112144,
+    "within": [
+     "2026-06-19T09:31",
+     "2026-06-19T11:32"
+    ]
+   },
+   {
+    "night": "2026-06-21",
+    "ra": 318.317642,
+    "dec": -22.700497,
+    "within": [
+     "2026-06-21T10:02",
+     "2026-06-21T11:02"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_MJ2.json",
+  "seed_output": [
+   {
+    "night": "2026-06-19",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-21",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026mm",
+  "kind": "neo",
+  "truth_source": "jpl",
+  "target": "2026 MM",
+  "window": [
+   "2026-07-27T00:00",
+   "2026-08-05T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-27",
+    "ra": 357.867687,
+    "dec": -12.018458,
+    "within": [
+     "2026-07-27T09:10",
+     "2026-07-27T11:19"
+    ]
+   },
+   {
+    "night": "2026-07-29",
+    "ra": 358.934764,
+    "dec": -13.45017,
+    "within": [
+     "2026-07-29T08:13",
+     "2026-07-29T10:55"
+    ]
+   },
+   {
+    "night": "2026-08-04",
+    "ra": 1.768182,
+    "dec": -17.757532,
+    "within": [
+     "2026-08-04T08:36",
+     "2026-08-04T11:42"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_MM.json",
+  "seed_output": [
+   {
+    "night": "2026-07-27",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-29",
+    "exit": 0,
+    "jobs": "[jobs] inserted 6 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-08-04",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026mv1",
+  "kind": "neo",
+  "target": "2026 MV1",
+  "window": [
+   "2026-06-19T00:00",
+   "2026-06-23T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-19",
+    "ra": 305.27075,
+    "dec": 4.443873,
+    "within": [
+     "2026-06-19T10:00",
+     "2026-06-19T11:10"
+    ]
+   },
+   {
+    "night": "2026-06-21",
+    "ra": 307.663687,
+    "dec": 4.938375,
+    "within": [
+     "2026-06-21T08:57",
+     "2026-06-21T11:20"
+    ]
+   },
+   {
+    "night": "2026-06-22",
+    "ra": 308.890408,
+    "dec": 5.174599,
+    "within": [
+     "2026-06-22T09:26",
+     "2026-06-22T11:15"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_MV1.json",
+  "seed_output": [
+   {
+    "night": "2026-06-19",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-21",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-22",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026mw1",
+  "kind": "neo",
+  "target": "2026 MW1",
+  "window": [
+   "2026-06-19T00:00",
+   "2026-06-20T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-19",
+    "ra": 26.718017,
+    "dec": 31.458625,
+    "within": [
+     "2026-06-19T10:50",
+     "2026-06-19T11:50"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_MW1.json",
+  "seed_output": [
+   {
+    "night": "2026-06-19",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026nb",
+  "kind": "neo",
+  "target": "2026 NB",
+  "window": [
+   "2026-07-03T00:00",
+   "2026-07-04T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-03",
+    "ra": 282.223198,
+    "dec": 37.992537,
+    "within": [
+     "2026-07-03T06:53",
+     "2026-07-03T08:47"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_NB.json",
+  "seed_output": [
+   {
+    "night": "2026-07-03",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026nc1",
+  "kind": "neo",
+  "truth_source": "jpl",
+  "target": "2026 NC1",
+  "window": [
+   "2026-07-08T00:00",
+   "2026-07-11T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-08",
+    "ra": 302.82542,
+    "dec": -15.836293,
+    "within": [
+     "2026-07-08T07:10",
+     "2026-07-08T11:15"
+    ]
+   },
+   {
+    "night": "2026-07-09",
+    "ra": 302.888441,
+    "dec": -18.692075,
+    "within": [
+     "2026-07-09T07:39",
+     "2026-07-09T10:30"
+    ]
+   },
+   {
+    "night": "2026-07-10",
+    "ra": 302.943872,
+    "dec": -21.385891,
+    "within": [
+     "2026-07-10T07:41",
+     "2026-07-10T10:29"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_NC1.json",
+  "seed_output": [
+   {
+    "night": "2026-07-08",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-09",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026nd2",
+  "kind": "neo",
+  "truth_source": "jpl",
+  "target": "2026 ND2",
+  "window": [
+   "2026-07-17T00:00",
+   "2026-07-23T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-17",
+    "ra": 298.436475,
+    "dec": -25.476737,
+    "within": [
+     "2026-07-17T07:11",
+     "2026-07-17T09:21"
+    ]
+   },
+   {
+    "night": "2026-07-21",
+    "ra": 299.402775,
+    "dec": -13.42019,
+    "within": [
+     "2026-07-21T07:59",
+     "2026-07-21T09:18"
+    ]
+   },
+   {
+    "night": "2026-07-22",
+    "ra": 299.65368,
+    "dec": -10.122308,
+    "within": [
+     "2026-07-22T07:06",
+     "2026-07-22T09:24"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_ND2.json",
+  "seed_output": [
+   {
+    "night": "2026-07-17",
+    "exit": 0,
+    "jobs": "[jobs] inserted 4 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-21",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-22",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026nv1",
+  "kind": "neo",
+  "target": "2026 NV1",
+  "window": [
+   "2026-07-10T00:00",
+   "2026-07-12T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-10",
+    "ra": 342.117696,
+    "dec": -20.0468,
+    "within": [
+     "2026-07-10T09:53",
+     "2026-07-10T10:53"
+    ]
+   },
+   {
+    "night": "2026-07-11",
+    "ra": 343.148558,
+    "dec": -19.534553,
+    "within": [
+     "2026-07-11T08:56",
+     "2026-07-11T09:56"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_NV1.json",
+  "seed_output": [
+   {
+    "night": "2026-07-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-11",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026oa4",
+  "kind": "neo",
+  "target": "2026 OA4",
+  "window": [
+   "2026-07-22T00:00",
+   "2026-07-25T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-22",
+    "ra": 269.376808,
+    "dec": 25.393858,
+    "within": [
+     "2026-07-22T05:10",
+     "2026-07-22T08:14"
+    ]
+   },
+   {
+    "night": "2026-07-23",
+    "ra": 267.175458,
+    "dec": 27.121486,
+    "within": [
+     "2026-07-23T05:04",
+     "2026-07-23T07:40"
+    ]
+   },
+   {
+    "night": "2026-07-24",
+    "ra": 264.74509,
+    "dec": 28.925646,
+    "within": [
+     "2026-07-24T05:41",
+     "2026-07-24T07:52"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_OA4.json",
+  "seed_output": [
+   {
+    "night": "2026-07-22",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-23",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-24",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026op4",
+  "kind": "neo",
+  "target": "2026 OP4",
+  "window": [
+   "2026-07-27T00:00",
+   "2026-07-30T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-27",
+    "ra": 357.383155,
+    "dec": -16.691781,
+    "within": [
+     "2026-07-27T08:20",
+     "2026-07-27T11:31"
+    ]
+   },
+   {
+    "night": "2026-07-29",
+    "ra": 358.552429,
+    "dec": -17.137167,
+    "within": [
+     "2026-07-29T09:29",
+     "2026-07-29T10:29"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_OP4.json",
+  "seed_output": [
+   {
+    "night": "2026-07-27",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-29",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026pa10",
+  "kind": "neo",
+  "target": "2026 PA10",
+  "window": [
+   "2026-08-15T00:00",
+   "2026-08-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-08-15",
+    "ra": 323.636902,
+    "dec": 14.085935,
+    "within": [
+     "2026-08-15T07:20",
+     "2026-08-15T09:35"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_PA10.json",
+  "seed_output": [
+   {
+    "night": "2026-08-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-2026pm10",
+  "kind": "neo",
+  "target": "2026 PM10",
+  "window": [
+   "2026-08-15T00:00",
+   "2026-08-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-08-15",
+    "ra": 345.527458,
+    "dec": -21.766063,
+    "within": [
+     "2026-08-15T08:31",
+     "2026-08-15T10:33"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_2026_PM10.json",
+  "seed_output": [
+   {
+    "night": "2026-08-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-310737",
+  "kind": "neo",
+  "target": "310737",
+  "window": [
+   "2026-06-25T00:00",
+   "2026-06-26T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-25",
+    "ra": 188.908444,
+    "dec": 8.176876,
+    "within": [
+     "2026-06-25T04:19",
+     "2026-06-25T05:55"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_310737.json",
+  "seed_output": [
+   {
+    "night": "2026-06-25",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-neo-530520",
+  "kind": "neo",
+  "target": "530520",
+  "window": [
+   "2026-06-08T00:00",
+   "2026-06-10T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-08",
+    "ra": 322.110409,
+    "dec": 12.893577,
+    "within": [
+     "2026-06-08T09:19",
+     "2026-06-08T10:43"
+    ]
+   },
+   {
+    "night": "2026-06-09",
+    "ra": 329.208852,
+    "dec": 10.356141,
+    "within": [
+     "2026-06-09T09:18",
+     "2026-06-09T11:37"
+    ]
+   }
+  ],
+  "truth_file": "docs/validation/revalidation/truth/neo_530520.json",
+  "seed_output": [
+   {
+    "night": "2026-06-08",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-09",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2024aijq",
+  "kind": "sn",
+  "target": "SN2024aijq",
+  "window": [
+   "2026-07-02T00:00",
+   "2026-07-05T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-02",
+    "ra": 234.0613825,
+    "dec": -3.2501066,
+    "within": [
+     "2026-07-02T00:00",
+     "2026-07-03T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-03",
+    "ra": 234.0613825,
+    "dec": -3.2501066,
+    "within": [
+     "2026-07-03T00:00",
+     "2026-07-04T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-04",
+    "ra": 234.0613825,
+    "dec": -3.2501066,
+    "within": [
+     "2026-07-04T00:00",
+     "2026-07-05T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-11": 2,
+   "2026-07-08": 3,
+   "2026-07-01": 1,
+   "2026-07-06": 3,
+   "2026-06-27": 3,
+   "2026-06-21": 2,
+   "2026-07-10": 1,
+   "2026-07-09": 1,
+   "2026-06-28": 2,
+   "2026-07-05": 3,
+   "2026-06-25": 2,
+   "2026-06-18": 3,
+   "2026-07-15": 2,
+   "2026-06-26": 2,
+   "2026-07-14": 3,
+   "2026-07-16": 3,
+   "2026-06-30": 3,
+   "2026-06-22": 2,
+   "2026-06-20": 2,
+   "2026-07-04": 3,
+   "2026-07-17": 2,
+   "2026-06-23": 2,
+   "2026-07-02": 2,
+   "2026-06-19": 1,
+   "2026-07-03": 3,
+   "2026-07-07": 2,
+   "2026-07-12": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-02",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-03",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-04",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026ejy",
+  "kind": "sn",
+  "target": "SN2026ejy",
+  "window": [
+   "2026-06-12T00:00",
+   "2026-06-17T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-12",
+    "ra": 242.50113004,
+    "dec": 0.705739537407,
+    "within": [
+     "2026-06-12T00:00",
+     "2026-06-13T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-14",
+    "ra": 242.50113004,
+    "dec": 0.705739537407,
+    "within": [
+     "2026-06-14T00:00",
+     "2026-06-15T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-16",
+    "ra": 242.50113004,
+    "dec": 0.705739537407,
+    "within": [
+     "2026-06-16T00:00",
+     "2026-06-17T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-14": 2,
+   "2026-06-03": 3,
+   "2026-06-11": 3,
+   "2026-06-10": 3,
+   "2026-06-09": 3,
+   "2026-06-01": 3,
+   "2026-06-04": 3,
+   "2026-05-31": 1,
+   "2026-06-08": 3,
+   "2026-06-02": 2,
+   "2026-06-20": 1,
+   "2026-06-12": 1,
+   "2026-06-06": 3,
+   "2026-06-16": 2,
+   "2026-06-19": 3,
+   "2026-06-05": 2,
+   "2026-06-07": 3,
+   "2026-06-23": 3,
+   "2026-06-21": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-12",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-16",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026jfz",
+  "kind": "sn",
+  "target": "SN2026jfz",
+  "window": [
+   "2026-06-13T00:00",
+   "2026-06-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-13",
+    "ra": 306.257304947,
+    "dec": -18.4553086187,
+    "within": [
+     "2026-06-13T00:00",
+     "2026-06-14T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-14",
+    "ra": 306.257304947,
+    "dec": -18.4553086187,
+    "within": [
+     "2026-06-14T00:00",
+     "2026-06-15T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-15",
+    "ra": 306.257304947,
+    "dec": -18.4553086187,
+    "within": [
+     "2026-06-15T00:00",
+     "2026-06-16T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-19": 1,
+   "2026-06-27": 3,
+   "2026-06-17": 2,
+   "2026-06-13": 2,
+   "2026-06-08": 3,
+   "2026-06-16": 2,
+   "2026-06-02": 1,
+   "2026-06-11": 1,
+   "2026-06-14": 2,
+   "2026-06-24": 1,
+   "2026-06-18": 1,
+   "2026-06-21": 1,
+   "2026-06-26": 2,
+   "2026-06-07": 1,
+   "2026-06-25": 2,
+   "2026-06-09": 2,
+   "2026-06-22": 2,
+   "2026-06-23": 1,
+   "2026-06-28": 3,
+   "2026-06-10": 2,
+   "2026-05-31": 2,
+   "2026-06-20": 1,
+   "2026-06-01": 1,
+   "2026-06-15": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-13",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026nhq",
+  "kind": "sn",
+  "target": "SN2026nhq",
+  "window": [
+   "2026-05-31T00:00",
+   "2026-06-03T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-05-31",
+    "ra": 5.1624192,
+    "dec": 10.3530769,
+    "within": [
+     "2026-05-31T00:00",
+     "2026-06-01T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-01",
+    "ra": 5.1624192,
+    "dec": 10.3530769,
+    "within": [
+     "2026-06-01T00:00",
+     "2026-06-02T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-02",
+    "ra": 5.1624192,
+    "dec": 10.3530769,
+    "within": [
+     "2026-06-02T00:00",
+     "2026-06-03T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-08": 4,
+   "2026-06-15": 3,
+   "2026-05-25": 1,
+   "2026-06-02": 1,
+   "2026-05-23": 1,
+   "2026-06-03": 2,
+   "2026-06-10": 2,
+   "2026-05-21": 1,
+   "2026-06-11": 2,
+   "2026-06-04": 4,
+   "2026-06-01": 2,
+   "2026-05-24": 1,
+   "2026-05-31": 2,
+   "2026-06-05": 3,
+   "2026-06-06": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-05-31",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-01",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-02",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026nlu",
+  "kind": "sn",
+  "target": "SN2026nlu",
+  "window": [
+   "2026-06-12T00:00",
+   "2026-06-17T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-12",
+    "ra": 351.253965925,
+    "dec": 14.9817812296,
+    "within": [
+     "2026-06-12T00:00",
+     "2026-06-13T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-15",
+    "ra": 351.253965925,
+    "dec": 14.9817812296,
+    "within": [
+     "2026-06-15T00:00",
+     "2026-06-16T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-16",
+    "ra": 351.253965925,
+    "dec": 14.9817812296,
+    "within": [
+     "2026-06-16T00:00",
+     "2026-06-17T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-01": 2,
+   "2026-06-22": 1,
+   "2026-06-04": 3,
+   "2026-06-16": 1,
+   "2026-06-26": 2,
+   "2026-06-05": 3,
+   "2026-06-17": 3,
+   "2026-05-31": 1,
+   "2026-06-06": 2,
+   "2026-06-23": 2,
+   "2026-06-15": 2,
+   "2026-06-21": 1,
+   "2026-06-03": 1,
+   "2026-06-12": 1,
+   "2026-06-19": 2,
+   "2026-06-02": 1,
+   "2026-06-20": 1,
+   "2026-06-18": 1,
+   "2026-06-25": 3
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-12",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-16",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026ofv",
+  "kind": "sn",
+  "target": "SN2026ofv",
+  "window": [
+   "2026-06-10T00:00",
+   "2026-06-13T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-10",
+    "ra": 240.975862637,
+    "dec": -22.9450590879,
+    "within": [
+     "2026-06-10T00:00",
+     "2026-06-11T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-11",
+    "ra": 240.975862637,
+    "dec": -22.9450590879,
+    "within": [
+     "2026-06-11T00:00",
+     "2026-06-12T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-12",
+    "ra": 240.975862637,
+    "dec": -22.9450590879,
+    "within": [
+     "2026-06-12T00:00",
+     "2026-06-13T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-22": 2,
+   "2026-06-06": 1,
+   "2026-06-14": 1,
+   "2026-06-07": 2,
+   "2026-06-23": 2,
+   "2026-06-05": 3,
+   "2026-06-11": 1,
+   "2026-06-15": 1,
+   "2026-06-08": 2,
+   "2026-06-12": 1,
+   "2026-06-19": 1,
+   "2026-06-25": 2,
+   "2026-06-20": 1,
+   "2026-06-21": 3,
+   "2026-06-10": 2,
+   "2026-06-04": 1,
+   "2026-06-02": 2,
+   "2026-06-09": 3
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-11",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-12",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026ogm",
+  "kind": "sn",
+  "target": "SN2026ogm",
+  "window": [
+   "2026-06-16T00:00",
+   "2026-06-19T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-16",
+    "ra": 341.558313164,
+    "dec": 3.99766859363,
+    "within": [
+     "2026-06-16T00:00",
+     "2026-06-17T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-17",
+    "ra": 341.558313164,
+    "dec": 3.99766859363,
+    "within": [
+     "2026-06-17T00:00",
+     "2026-06-18T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-18",
+    "ra": 341.558313164,
+    "dec": 3.99766859363,
+    "within": [
+     "2026-06-18T00:00",
+     "2026-06-19T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-28": 2,
+   "2026-06-30": 3,
+   "2026-06-23": 2,
+   "2026-06-29": 3,
+   "2026-06-10": 3,
+   "2026-06-22": 3,
+   "2026-07-01": 3,
+   "2026-06-19": 2,
+   "2026-06-18": 3,
+   "2026-06-20": 3,
+   "2026-06-21": 3,
+   "2026-06-27": 3,
+   "2026-06-25": 3,
+   "2026-06-14": 3,
+   "2026-06-05": 2,
+   "2026-06-04": 2,
+   "2026-06-26": 3,
+   "2026-06-11": 2,
+   "2026-06-15": 2,
+   "2026-06-17": 3,
+   "2026-06-13": 3,
+   "2026-06-16": 1,
+   "2026-06-12": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-16",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-17",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-18",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026ohw",
+  "kind": "sn",
+  "target": "SN2026ohw",
+  "window": [
+   "2026-06-13T00:00",
+   "2026-06-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-13",
+    "ra": 337.15948146126,
+    "dec": 0.26587238147786,
+    "within": [
+     "2026-06-13T00:00",
+     "2026-06-14T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-14",
+    "ra": 337.15948146126,
+    "dec": 0.26587238147786,
+    "within": [
+     "2026-06-14T00:00",
+     "2026-06-15T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-15",
+    "ra": 337.15948146126,
+    "dec": 0.26587238147786,
+    "within": [
+     "2026-06-15T00:00",
+     "2026-06-16T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-19": 5,
+   "2026-06-10": 6,
+   "2026-06-27": 3,
+   "2026-06-22": 3,
+   "2026-06-14": 6,
+   "2026-06-23": 5,
+   "2026-06-28": 3,
+   "2026-06-26": 2,
+   "2026-06-16": 4,
+   "2026-06-05": 3,
+   "2026-06-17": 3,
+   "2026-06-15": 2,
+   "2026-06-20": 3,
+   "2026-06-25": 3,
+   "2026-06-21": 6,
+   "2026-06-01": 2,
+   "2026-06-13": 2,
+   "2026-06-09": 2,
+   "2026-06-24": 2,
+   "2026-06-04": 5,
+   "2026-06-12": 2,
+   "2026-06-18": 4,
+   "2026-06-11": 3
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-13",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 6 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026omv",
+  "kind": "sn",
+  "target": "SN2026omv",
+  "window": [
+   "2026-06-19T00:00",
+   "2026-06-24T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-19",
+    "ra": 312.028646843,
+    "dec": -8.50171729715,
+    "within": [
+     "2026-06-19T00:00",
+     "2026-06-20T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-21",
+    "ra": 312.028646843,
+    "dec": -8.50171729715,
+    "within": [
+     "2026-06-21T00:00",
+     "2026-06-22T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-23",
+    "ra": 312.028646843,
+    "dec": -8.50171729715,
+    "within": [
+     "2026-06-23T00:00",
+     "2026-06-24T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-04": 1,
+   "2026-06-10": 3,
+   "2026-06-16": 2,
+   "2026-06-08": 3,
+   "2026-06-23": 2,
+   "2026-06-14": 2,
+   "2026-06-19": 3,
+   "2026-06-21": 2,
+   "2026-06-09": 3,
+   "2026-06-11": 2,
+   "2026-06-18": 1,
+   "2026-06-12": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-19",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-21",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-23",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026ori",
+  "kind": "sn",
+  "target": "SN2026ori",
+  "window": [
+   "2026-06-10T00:00",
+   "2026-06-15T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-10",
+    "ra": 335.989195026,
+    "dec": -15.9509538893,
+    "within": [
+     "2026-06-10T00:00",
+     "2026-06-11T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-12",
+    "ra": 335.989195026,
+    "dec": -15.9509538893,
+    "within": [
+     "2026-06-12T00:00",
+     "2026-06-13T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-14",
+    "ra": 335.989195026,
+    "dec": -15.9509538893,
+    "within": [
+     "2026-06-14T00:00",
+     "2026-06-15T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-21": 1,
+   "2026-06-14": 2,
+   "2026-06-19": 2,
+   "2026-06-18": 1,
+   "2026-06-04": 1,
+   "2026-06-10": 3,
+   "2026-06-01": 1,
+   "2026-06-12": 1,
+   "2026-06-24": 1,
+   "2026-06-08": 1,
+   "2026-06-23": 1,
+   "2026-06-16": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-12",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026ovp",
+  "kind": "sn",
+  "target": "SN2026ovp",
+  "window": [
+   "2026-06-20T00:00",
+   "2026-06-23T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-20",
+    "ra": 323.766067368,
+    "dec": 2.94007834398,
+    "within": [
+     "2026-06-20T00:00",
+     "2026-06-21T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-21",
+    "ra": 323.766067368,
+    "dec": 2.94007834398,
+    "within": [
+     "2026-06-21T00:00",
+     "2026-06-22T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-22",
+    "ra": 323.766067368,
+    "dec": 2.94007834398,
+    "within": [
+     "2026-06-22T00:00",
+     "2026-06-23T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-09": 3,
+   "2026-06-21": 3,
+   "2026-06-17": 3,
+   "2026-06-19": 3,
+   "2026-06-16": 3,
+   "2026-06-13": 3,
+   "2026-07-01": 3,
+   "2026-06-29": 3,
+   "2026-06-28": 3,
+   "2026-06-18": 3,
+   "2026-07-05": 2,
+   "2026-06-23": 3,
+   "2026-06-20": 3,
+   "2026-06-22": 3,
+   "2026-06-11": 3,
+   "2026-06-15": 2,
+   "2026-06-08": 3,
+   "2026-06-25": 3,
+   "2026-06-27": 2,
+   "2026-06-14": 3,
+   "2026-06-26": 3,
+   "2026-06-07": 1,
+   "2026-06-10": 3,
+   "2026-07-03": 3,
+   "2026-07-02": 3,
+   "2026-06-12": 1,
+   "2026-06-30": 3,
+   "2026-06-06": 3
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-20",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-21",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-22",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026ovz",
+  "kind": "sn",
+  "target": "SN2026ovz",
+  "window": [
+   "2026-06-13T00:00",
+   "2026-06-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-06-13",
+    "ra": 30.610912922528,
+    "dec": 32.072692863452,
+    "within": [
+     "2026-06-13T00:00",
+     "2026-06-14T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-14",
+    "ra": 30.610912922528,
+    "dec": 32.072692863452,
+    "within": [
+     "2026-06-14T00:00",
+     "2026-06-15T00:00"
+    ]
+   },
+   {
+    "night": "2026-06-15",
+    "ra": 30.610912922528,
+    "dec": 32.072692863452,
+    "within": [
+     "2026-06-15T00:00",
+     "2026-06-16T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-06-08": 3,
+   "2026-06-09": 1,
+   "2026-06-06": 3,
+   "2026-06-25": 1,
+   "2026-06-10": 3,
+   "2026-06-05": 3,
+   "2026-06-29": 1,
+   "2026-06-14": 3,
+   "2026-06-11": 3,
+   "2026-06-04": 3,
+   "2026-06-15": 3,
+   "2026-05-31": 2,
+   "2026-06-01": 3,
+   "2026-06-13": 3,
+   "2026-06-28": 1,
+   "2026-06-26": 1,
+   "2026-06-27": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-06-13",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-06-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026qbu",
+  "kind": "sn",
+  "target": "SN2026qbu",
+  "window": [
+   "2026-07-04T00:00",
+   "2026-07-07T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-04",
+    "ra": 210.76929743333,
+    "dec": 8.9480512,
+    "within": [
+     "2026-07-04T00:00",
+     "2026-07-05T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-05",
+    "ra": 210.76929743333,
+    "dec": 8.9480512,
+    "within": [
+     "2026-07-05T00:00",
+     "2026-07-06T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-06",
+    "ra": 210.76929743333,
+    "dec": 8.9480512,
+    "within": [
+     "2026-07-06T00:00",
+     "2026-07-07T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-07": 3,
+   "2026-07-05": 3,
+   "2026-06-28": 3,
+   "2026-06-21": 2,
+   "2026-07-10": 1,
+   "2026-06-23": 3,
+   "2026-07-12": 2,
+   "2026-07-02": 2,
+   "2026-06-27": 3,
+   "2026-07-08": 1,
+   "2026-07-04": 2,
+   "2026-06-22": 2,
+   "2026-06-20": 2,
+   "2026-06-25": 2,
+   "2026-06-26": 3,
+   "2026-06-30": 1,
+   "2026-07-06": 3,
+   "2026-07-19": 1,
+   "2026-07-11": 2,
+   "2026-07-03": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-04",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-05",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-06",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026qdd",
+  "kind": "sn",
+  "target": "SN2026qdd",
+  "window": [
+   "2026-07-09T00:00",
+   "2026-07-12T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-09",
+    "ra": 312.374902177,
+    "dec": -18.7303313861,
+    "within": [
+     "2026-07-09T00:00",
+     "2026-07-10T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-10",
+    "ra": 312.374902177,
+    "dec": -18.7303313861,
+    "within": [
+     "2026-07-10T00:00",
+     "2026-07-11T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-11",
+    "ra": 312.374902177,
+    "dec": -18.7303313861,
+    "within": [
+     "2026-07-11T00:00",
+     "2026-07-12T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-22": 3,
+   "2026-07-23": 3,
+   "2026-07-11": 2,
+   "2026-07-24": 3,
+   "2026-07-15": 3,
+   "2026-07-09": 3,
+   "2026-07-25": 2,
+   "2026-07-16": 2,
+   "2026-06-27": 3,
+   "2026-07-08": 3,
+   "2026-07-19": 1,
+   "2026-07-07": 3,
+   "2026-07-05": 2,
+   "2026-07-06": 3,
+   "2026-07-17": 3,
+   "2026-06-26": 3,
+   "2026-07-10": 3,
+   "2026-07-14": 1,
+   "2026-07-21": 1,
+   "2026-06-30": 2,
+   "2026-06-28": 2,
+   "2026-07-04": 1,
+   "2026-06-29": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-09",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-11",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026qtn",
+  "kind": "sn",
+  "target": "SN2026qtn",
+  "window": [
+   "2026-07-11T00:00",
+   "2026-07-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-11",
+    "ra": 351.682529156,
+    "dec": 4.7109866956,
+    "within": [
+     "2026-07-11T00:00",
+     "2026-07-12T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-13",
+    "ra": 351.682529156,
+    "dec": 4.7109866956,
+    "within": [
+     "2026-07-13T00:00",
+     "2026-07-14T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-15",
+    "ra": 351.682529156,
+    "dec": 4.7109866956,
+    "within": [
+     "2026-07-15T00:00",
+     "2026-07-16T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-09": 2,
+   "2026-07-15": 3,
+   "2026-07-22": 3,
+   "2026-07-21": 1,
+   "2026-07-08": 2,
+   "2026-07-13": 2,
+   "2026-07-11": 2,
+   "2026-07-10": 3,
+   "2026-07-26": 1,
+   "2026-07-16": 3,
+   "2026-07-25": 3,
+   "2026-07-03": 3,
+   "2026-07-27": 2,
+   "2026-07-19": 3,
+   "2026-07-24": 3,
+   "2026-07-01": 3,
+   "2026-07-23": 2
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-11",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-13",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026qtz",
+  "kind": "sn",
+  "target": "SN2026qtz",
+  "window": [
+   "2026-07-10T00:00",
+   "2026-07-13T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-10",
+    "ra": 234.62868993333,
+    "dec": 3.5054373888889,
+    "within": [
+     "2026-07-10T00:00",
+     "2026-07-11T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-11",
+    "ra": 234.62868993333,
+    "dec": 3.5054373888889,
+    "within": [
+     "2026-07-11T00:00",
+     "2026-07-12T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-12",
+    "ra": 234.62868993333,
+    "dec": 3.5054373888889,
+    "within": [
+     "2026-07-12T00:00",
+     "2026-07-13T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-03": 3,
+   "2026-07-05": 3,
+   "2026-07-06": 3,
+   "2026-07-01": 1,
+   "2026-07-09": 1,
+   "2026-07-21": 1,
+   "2026-07-02": 3,
+   "2026-07-04": 2,
+   "2026-07-07": 2,
+   "2026-07-16": 3,
+   "2026-06-27": 3,
+   "2026-06-30": 3,
+   "2026-07-14": 3,
+   "2026-07-19": 3,
+   "2026-06-28": 3,
+   "2026-07-15": 2,
+   "2026-07-20": 1,
+   "2026-07-11": 3,
+   "2026-07-12": 2,
+   "2026-07-22": 2,
+   "2026-07-08": 3,
+   "2026-07-23": 1,
+   "2026-07-17": 2,
+   "2026-07-24": 1,
+   "2026-06-26": 3,
+   "2026-07-25": 1,
+   "2026-07-10": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-10",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-11",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-12",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026reb",
+  "kind": "sn",
+  "target": "SN2026reb",
+  "window": [
+   "2026-07-13T00:00",
+   "2026-07-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-13",
+    "ra": 2.4899088452541,
+    "dec": 0.099921049967889,
+    "within": [
+     "2026-07-13T00:00",
+     "2026-07-14T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-14",
+    "ra": 2.4899088452541,
+    "dec": 0.099921049967889,
+    "within": [
+     "2026-07-14T00:00",
+     "2026-07-15T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-15",
+    "ra": 2.4899088452541,
+    "dec": 0.099921049967889,
+    "within": [
+     "2026-07-15T00:00",
+     "2026-07-16T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-22": 2,
+   "2026-07-27": 3,
+   "2026-07-23": 3,
+   "2026-07-08": 2,
+   "2026-07-01": 1,
+   "2026-07-13": 2,
+   "2026-07-15": 3,
+   "2026-07-16": 3,
+   "2026-07-24": 3,
+   "2026-07-11": 1,
+   "2026-07-19": 3,
+   "2026-07-25": 2,
+   "2026-07-09": 2,
+   "2026-07-21": 1,
+   "2026-07-14": 1,
+   "2026-07-10": 1,
+   "2026-07-03": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-13",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026rhk",
+  "kind": "sn",
+  "target": "SN2026rhk",
+  "window": [
+   "2026-07-01T00:00",
+   "2026-07-05T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-01",
+    "ra": 250.115526463,
+    "dec": 14.6569297369,
+    "within": [
+     "2026-07-01T00:00",
+     "2026-07-02T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-03",
+    "ra": 250.115526463,
+    "dec": 14.6569297369,
+    "within": [
+     "2026-07-03T00:00",
+     "2026-07-04T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-04",
+    "ra": 250.115526463,
+    "dec": 14.6569297369,
+    "within": [
+     "2026-07-04T00:00",
+     "2026-07-05T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-03": 3,
+   "2026-07-14": 3,
+   "2026-06-21": 3,
+   "2026-07-16": 3,
+   "2026-07-11": 2,
+   "2026-07-08": 2,
+   "2026-07-17": 3,
+   "2026-07-12": 3,
+   "2026-07-04": 2,
+   "2026-06-19": 3,
+   "2026-07-15": 1,
+   "2026-07-01": 1,
+   "2026-07-10": 2,
+   "2026-06-20": 1,
+   "2026-06-23": 3
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-01",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 1 already-present"
+   },
+   {
+    "night": "2026-07-03",
+    "exit": 0,
+    "jobs": "[jobs] inserted 0 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 3 already-present"
+   },
+   {
+    "night": "2026-07-04",
+    "exit": 0,
+    "jobs": "[jobs] inserted 2 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026rik",
+  "kind": "sn",
+  "target": "SN2026rik",
+  "window": [
+   "2026-07-13T00:00",
+   "2026-07-16T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-13",
+    "ra": 41.97633,
+    "dec": 36.7005764,
+    "within": [
+     "2026-07-13T00:00",
+     "2026-07-14T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-14",
+    "ra": 41.97633,
+    "dec": 36.7005764,
+    "within": [
+     "2026-07-14T00:00",
+     "2026-07-15T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-15",
+    "ra": 41.97633,
+    "dec": 36.7005764,
+    "within": [
+     "2026-07-15T00:00",
+     "2026-07-16T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-07-22": 1,
+   "2026-07-15": 1,
+   "2026-06-28": 2,
+   "2026-07-19": 1,
+   "2026-07-11": 1,
+   "2026-07-10": 1,
+   "2026-07-14": 1,
+   "2026-07-13": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-13",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-14",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-15",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ },
+ {
+  "campaign": "reval-sn-sn2026uzr",
+  "kind": "sn",
+  "target": "SN2026uzr",
+  "window": [
+   "2026-07-27T00:00",
+   "2026-07-31T00:00"
+  ],
+  "cones": [
+   {
+    "night": "2026-07-27",
+    "ra": 29.3527282099,
+    "dec": 29.4629115396,
+    "within": [
+     "2026-07-27T00:00",
+     "2026-07-28T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-29",
+    "ra": 29.3527282099,
+    "dec": 29.4629115396,
+    "within": [
+     "2026-07-29T00:00",
+     "2026-07-30T00:00"
+    ]
+   },
+   {
+    "night": "2026-07-30",
+    "ra": 29.3527282099,
+    "dec": 29.4629115396,
+    "within": [
+     "2026-07-30T00:00",
+     "2026-07-31T00:00"
+    ]
+   }
+  ],
+  "good_frames_per_night_near_peak": {
+   "2026-08-02": 3,
+   "2026-08-03": 3,
+   "2026-08-10": 3,
+   "2026-08-08": 3,
+   "2026-07-21": 1,
+   "2026-07-29": 3,
+   "2026-08-11": 3,
+   "2026-07-16": 3,
+   "2026-07-24": 2,
+   "2026-08-12": 3,
+   "2026-08-09": 1,
+   "2026-07-15": 1,
+   "2026-07-22": 3,
+   "2026-08-07": 1,
+   "2026-07-27": 3,
+   "2026-07-23": 3,
+   "2026-07-25": 2,
+   "2026-07-19": 1,
+   "2026-07-30": 1
+  },
+  "seed_output": [
+   {
+    "night": "2026-07-27",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-29",
+    "exit": 0,
+    "jobs": "[jobs] inserted 3 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   },
+   {
+    "night": "2026-07-30",
+    "exit": 0,
+    "jobs": "[jobs] inserted 1 new row(s) (0 rejected on ZTF quality flags, not to be downloaded), skipped 0 already-present"
+   }
+  ]
+ }
+]

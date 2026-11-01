@@ -1,0 +1,94 @@
+{
+ "with_without_ml": [
+  {
+   "way": "artefact filters only",
+   "real_kept": 47,
+   "real_total": 51,
+   "others": 2028
+  },
+  {
+   "way": "+ braai \u2265 0.5 on each detection",
+   "real_kept": 36,
+   "real_total": 51,
+   "others": 1
+  },
+  {
+   "way": "+ within-night linking",
+   "real_kept": 47,
+   "real_total": 51,
+   "others": 77
+  },
+  {
+   "way": "+ linking + braai on the tracklet",
+   "real_kept": 39,
+   "real_total": 51,
+   "others": 0
+  }
+ ],
+ "funnel": {
+  "(3200) Phaethon campaign: 7 nights, 34 frames": [
+   {
+    "stage": "all detections",
+    "candidates": 28550,
+    "real_kept": 51,
+    "real_total": 51
+   },
+   {
+    "stage": "pass artefact filters",
+    "candidates": 2075,
+    "real_kept": 47,
+    "real_total": 51
+   },
+   {
+    "stage": "in a within-night tracklet",
+    "candidates": 124,
+    "real_kept": 47,
+    "real_total": 51
+   },
+   {
+    "stage": "in a braai-'high' tracklet",
+    "candidates": 39,
+    "real_kept": 39,
+    "real_total": 51
+   }
+  ]
+ },
+ "finetune": {
+  "pretrained": {
+   "injected_recall": 0.38979118329466356,
+   "operational_auc": 0.923457701169658,
+   "real_kept_at_1pct": 0.714
+  },
+  "finetuned": {
+   "injected_recall": 0.962877030162413,
+   "operational_auc": 0.9187163325592784,
+   "real_kept_at_1pct": 0.905
+  }
+ },
+ "astrometry": {
+  "neo_mpc_median": 0.3305606692370239,
+  "neo_jpl_median": 0.2990786625142443,
+  "sn_median": 0.2822771211163454,
+  "n": [
+   78,
+   78,
+   129
+  ]
+ },
+ "tiers": {
+  "neo": {
+   "confirmed": 0,
+   "likely": 6,
+   "weak": 9,
+   "not_recovered": 0,
+   "not_observable": 5
+  },
+  "sn": {
+   "confirmed": 20,
+   "likely": 0,
+   "weak": 0,
+   "not_recovered": 0,
+   "not_observable": 0
+  }
+ }
+}

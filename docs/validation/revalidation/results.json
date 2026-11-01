@@ -1,0 +1,6458 @@
+[
+ {
+  "kind": "neo",
+  "target": "2026 KH1",
+  "tier": "weak",
+  "score": 40.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "6/6 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.273,
+     "jpl": 0.273
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.366,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "6/6",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.001,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 249,
+    "night": "2026-06-04",
+    "obs_utc": "2026-06-04T09:47:34",
+    "pred_ra": 280.34120511394883,
+    "pred_dec": -19.561449714699954,
+    "candidate_id": 2066782,
+    "sep_arcsec": 0.554573629787046,
+    "sep_jpl_arcsec": 0.5545590318460127,
+    "mpc_mag": 18.453
+   },
+   {
+    "job_id": 250,
+    "night": "2026-06-04",
+    "obs_utc": "2026-06-04T10:32:59",
+    "pred_ra": 280.36963982628214,
+    "pred_dec": -19.506097361728393,
+    "candidate_id": 2467710,
+    "sep_arcsec": 0.11615166918962716,
+    "sep_jpl_arcsec": 0.11624379559011519,
+    "mpc_mag": 18.453
+   },
+   {
+    "job_id": 252,
+    "night": "2026-06-05",
+    "obs_utc": "2026-06-05T09:39:52",
+    "pred_ra": 281.30461331802303,
+    "pred_dec": -17.83808693932252,
+    "candidate_id": 2091212,
+    "sep_arcsec": 0.24260115293147766,
+    "sep_jpl_arcsec": 0.24251672277156885,
+    "mpc_mag": 18.488
+   },
+   {
+    "job_id": 251,
+    "night": "2026-06-05",
+    "obs_utc": "2026-06-05T10:29:53",
+    "pred_ra": 281.33397461587157,
+    "pred_dec": -17.778482413756674,
+    "candidate_id": 2113963,
+    "sep_arcsec": 0.30404061159571244,
+    "sep_jpl_arcsec": 0.3040444053531861,
+    "mpc_mag": 18.488
+   },
+   {
+    "job_id": 253,
+    "night": "2026-06-08",
+    "obs_utc": "2026-06-08T08:00:41",
+    "pred_ra": 283.83065620381126,
+    "pred_dec": -13.008361106628525,
+    "candidate_id": 2097915,
+    "sep_arcsec": 0.22174500644901024,
+    "sep_jpl_arcsec": 0.2222328804986875,
+    "mpc_mag": 18.615
+   },
+   {
+    "job_id": 254,
+    "night": "2026-06-08",
+    "obs_utc": "2026-06-08T11:44:58",
+    "pred_ra": 283.93897153692393,
+    "pred_dec": -12.763349968780139,
+    "candidate_id": 2117550,
+    "sep_arcsec": 0.7785578055581516,
+    "sep_jpl_arcsec": 0.7788137409415103,
+    "mpc_mag": 18.615
+   }
+  ],
+  "nights_observable": [
+   "2026-06-04",
+   "2026-06-05",
+   "2026-06-08"
+  ],
+  "nights_recovered": [
+   "2026-06-04",
+   "2026-06-05",
+   "2026-06-08"
+  ],
+  "candidate_ids": [
+   2066782,
+   2091212,
+   2097915,
+   2113963,
+   2117550,
+   2467710
+  ],
+  "frames": {
+   "detected": 6,
+   "no_valid_reference": 1
+  },
+  "mpc_exposures": 7,
+  "mpc_exposures_on_frames": 6,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026kh1",
+  "published": {
+   "rank": 17,
+   "designation": "2026 KH1",
+   "pha": "N",
+   "n_i41_obs": 0,
+   "n_i41_nights": 0,
+   "nights": [
+    "2026-06-04",
+    "2026-06-05",
+    "2026-06-08"
+   ],
+   "min_v": 18.38,
+   "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_KH1.json",
+   "orbit_class": "AMO",
+   "H": "21.30",
+   "first_obs": "2026-05-19",
+   "astrometry_reference": "JPL Horizons orbit (ZTF did not report this object to the MPC)"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 KX",
+  "tier": "likely",
+  "score": 50.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "9/10 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.293,
+     "jpl": 0.293
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.224,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "6/9",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 257,
+    "night": "2026-06-13",
+    "obs_utc": "2026-06-13T04:45:12",
+    "pred_ra": 200.47928194431987,
+    "pred_dec": 1.8621198255590883,
+    "candidate_id": 2489146,
+    "sep_arcsec": 0.12033427199990501,
+    "sep_jpl_arcsec": 0.12051862920577225,
+    "mpc_mag": 18.454
+   },
+   {
+    "job_id": 256,
+    "night": "2026-06-13",
+    "obs_utc": "2026-06-13T06:15:06",
+    "pred_ra": 200.60997609401707,
+    "pred_dec": 1.9885907665474118,
+    "candidate_id": 2573464,
+    "sep_arcsec": 0.17617339290637232,
+    "sep_jpl_arcsec": 0.17623086301559118,
+    "mpc_mag": 18.454
+   },
+   {
+    "job_id": 258,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T04:29:07",
+    "pred_ra": 202.641492794585,
+    "pred_dec": 3.8620255485174644,
+    "candidate_id": 2529423,
+    "sep_arcsec": 0.18484657828334905,
+    "sep_jpl_arcsec": 0.18486733861369964,
+    "mpc_mag": 18.453
+   },
+   {
+    "job_id": 259,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T04:41:35",
+    "pred_ra": 202.65976003925311,
+    "pred_dec": 3.8794601540966664,
+    "candidate_id": 2498495,
+    "sep_arcsec": 0.29287562550960083,
+    "sep_jpl_arcsec": 0.29286032936215217,
+    "mpc_mag": 18.453
+   },
+   {
+    "job_id": 263,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T05:06:09",
+    "pred_ra": 202.6958025139867,
+    "pred_dec": 3.913814235013323,
+    "candidate_id": 2514243,
+    "sep_arcsec": 0.4405303434981244,
+    "sep_jpl_arcsec": 0.4404993376710673,
+    "mpc_mag": 18.453
+   },
+   {
+    "job_id": 262,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T05:20:12",
+    "pred_ra": 202.7164188641929,
+    "pred_dec": 3.9334328587027754,
+    "candidate_id": 2542810,
+    "sep_arcsec": 0.2944105268513938,
+    "sep_jpl_arcsec": 0.294435159575066,
+    "mpc_mag": 18.453
+   },
+   {
+    "job_id": 260,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T06:16:47",
+    "pred_ra": 202.7998001851942,
+    "pred_dec": 4.012478587191131,
+    "candidate_id": 2584160,
+    "sep_arcsec": 0.3245374131200366,
+    "sep_jpl_arcsec": 0.3246773490223523,
+    "mpc_mag": 18.453
+   },
+   {
+    "job_id": 264,
+    "night": "2026-06-15",
+    "obs_utc": "2026-06-15T04:41:20",
+    "pred_ra": 204.86825033521708,
+    "pred_dec": 5.882576070710877,
+    "candidate_id": 2557312,
+    "sep_arcsec": 0.1487427555425228,
+    "sep_jpl_arcsec": 0.1487913140130756,
+    "mpc_mag": 18.458
+   },
+   {
+    "job_id": 266,
+    "night": "2026-06-15",
+    "obs_utc": "2026-06-15T05:04:32",
+    "pred_ra": 204.90263208458282,
+    "pred_dec": 5.914620401979753,
+    "candidate_id": 2165101,
+    "sep_arcsec": 0.5259101044308968,
+    "sep_jpl_arcsec": 0.5258661349824694,
+    "mpc_mag": 18.458
+   },
+   {
+    "job_id": 265,
+    "night": "2026-06-15",
+    "obs_utc": "2026-06-15T06:21:30",
+    "pred_ra": 205.01699889403662,
+    "pred_dec": 6.020658678466206,
+    "candidate_id": null,
+    "sep_arcsec": null,
+    "sep_jpl_arcsec": null,
+    "mpc_mag": 18.458
+   }
+  ],
+  "nights_observable": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "nights_recovered": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "candidate_ids": [
+   2165101,
+   2489146,
+   2498495,
+   2514243,
+   2529423,
+   2542810,
+   2557312,
+   2573464,
+   2584160
+  ],
+  "frames": {
+   "detected": 11
+  },
+  "mpc_exposures": 10,
+  "mpc_exposures_on_frames": 10,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026kx",
+  "published": {
+   "rank": 18,
+   "designation": "2026 KX",
+   "pha": "N",
+   "n_i41_obs": 0,
+   "n_i41_nights": 0,
+   "nights": [
+    "2026-06-13",
+    "2026-06-14",
+    "2026-06-15"
+   ],
+   "min_v": 18.453,
+   "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_KX.json",
+   "orbit_class": "AMO",
+   "H": "20.42",
+   "first_obs": "2026-05-18",
+   "astrometry_reference": "JPL Horizons orbit (ZTF did not report this object to the MPC)"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 LJ2",
+  "tier": "weak",
+  "score": 40.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "6/6 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.546,
+     "jpl": 0.352
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.203,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/6",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "asteroid_nearby_unconfirmed",
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 213,
+    "night": "2026-06-10",
+    "obs_utc": "2026-06-10T09:43:02",
+    "pred_ra": 308.8830870535689,
+    "pred_dec": 6.222800001384027,
+    "candidate_id": 2624790,
+    "sep_arcsec": 0.6789784500968639,
+    "sep_jpl_arcsec": 0.4752563389566115,
+    "mpc_mag": 20.46
+   },
+   {
+    "job_id": 211,
+    "night": "2026-06-10",
+    "obs_utc": "2026-06-10T10:08:01",
+    "pred_ra": 308.8891251002888,
+    "pred_dec": 6.2229560025911,
+    "candidate_id": 2589359,
+    "sep_arcsec": 0.27098120192150205,
+    "sep_jpl_arcsec": 0.29838459390051636,
+    "mpc_mag": 20.67
+   },
+   {
+    "job_id": 212,
+    "night": "2026-06-10",
+    "obs_utc": "2026-06-10T10:51:20",
+    "pred_ra": 308.8998041627315,
+    "pred_dec": 6.2231390027886375,
+    "candidate_id": 2595391,
+    "sep_arcsec": 0.08537488924318437,
+    "sep_jpl_arcsec": 0.03363064043707218,
+    "mpc_mag": 19.85
+   },
+   {
+    "job_id": 215,
+    "night": "2026-06-11",
+    "obs_utc": "2026-06-11T09:20:28",
+    "pred_ra": 309.2497919294874,
+    "pred_dec": 6.223078001390838,
+    "candidate_id": 2605914,
+    "sep_arcsec": 0.7786946278823272,
+    "sep_jpl_arcsec": 0.4068102482092305,
+    "mpc_mag": 20.0
+   },
+   {
+    "job_id": 216,
+    "night": "2026-06-11",
+    "obs_utc": "2026-06-11T10:10:41",
+    "pred_ra": 309.2622131611289,
+    "pred_dec": 6.222832999057086,
+    "candidate_id": 2173892,
+    "sep_arcsec": 0.7538926352511429,
+    "sep_jpl_arcsec": 0.4060869366776634,
+    "mpc_mag": 21.58
+   },
+   {
+    "job_id": 214,
+    "night": "2026-06-11",
+    "obs_utc": "2026-06-11T10:57:16",
+    "pred_ra": 309.2740040763457,
+    "pred_dec": 6.222763999553231,
+    "candidate_id": 2184319,
+    "sep_arcsec": 0.41230214921011044,
+    "sep_jpl_arcsec": 0.19258587946113193,
+    "mpc_mag": 20.32
+   }
+  ],
+  "nights_observable": [
+   "2026-06-10",
+   "2026-06-11"
+  ],
+  "nights_recovered": [
+   "2026-06-10",
+   "2026-06-11"
+  ],
+  "candidate_ids": [
+   2173892,
+   2184319,
+   2589359,
+   2595391,
+   2605914,
+   2624790
+  ],
+  "frames": {
+   "detected": 6
+  },
+  "mpc_exposures": 6,
+  "mpc_exposures_on_frames": 6,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026lj2",
+  "published": {
+   "rank": 7,
+   "designation": "2026 LJ2",
+   "pha": "N",
+   "n_i41_nights": 2,
+   "n_i41_obs": 6,
+   "median_i41_mag": 20.39,
+   "nights": [
+    "2026-06-10",
+    "2026-06-11"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_LJ2.json",
+   "orbit_class": "AMO",
+   "H": "18.89",
+   "first_obs": "2026-06-08"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 LN2",
+  "tier": "weak",
+  "score": 40.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "3/3 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.361,
+     "jpl": 0.244
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.139,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "2/3",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.01,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 217,
+    "night": "2026-06-10",
+    "obs_utc": "2026-06-10T09:25:41",
+    "pred_ra": 304.873963,
+    "pred_dec": 4.131133,
+    "candidate_id": 2201931,
+    "sep_arcsec": 0.10770878555594375,
+    "sep_jpl_arcsec": 0.24444090638852384,
+    "mpc_mag": 19.95
+   },
+   {
+    "job_id": 218,
+    "night": "2026-06-11",
+    "obs_utc": "2026-06-11T10:57:16",
+    "pred_ra": 305.66175011687767,
+    "pred_dec": 2.969157786726017,
+    "candidate_id": 2643838,
+    "sep_arcsec": 0.6169429353795555,
+    "sep_jpl_arcsec": 0.14426064374254197,
+    "mpc_mag": 20.19
+   },
+   {
+    "job_id": 219,
+    "night": "2026-06-11",
+    "obs_utc": "2026-06-11T10:58:37",
+    "pred_ra": 305.6622752046984,
+    "pred_dec": 2.9681996264742327,
+    "candidate_id": 2649435,
+    "sep_arcsec": 0.36135848327003856,
+    "sep_jpl_arcsec": 0.383320981018404,
+    "mpc_mag": 20.14
+   }
+  ],
+  "nights_observable": [
+   "2026-06-10",
+   "2026-06-11"
+  ],
+  "nights_recovered": [
+   "2026-06-10",
+   "2026-06-11"
+  ],
+  "candidate_ids": [
+   2201931,
+   2643838,
+   2649435
+  ],
+  "frames": {
+   "detected": 3
+  },
+  "mpc_exposures": 3,
+  "mpc_exposures_on_frames": 3,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026ln2",
+  "published": {
+   "rank": 8,
+   "designation": "2026 LN2",
+   "pha": "N",
+   "n_i41_nights": 2,
+   "n_i41_obs": 3,
+   "median_i41_mag": 20.14,
+   "nights": [
+    "2026-06-10",
+    "2026-06-11"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_LN2.json",
+   "orbit_class": "AMO",
+   "H": "21.88",
+   "first_obs": "2026-04-23"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 MF",
+  "tier": "likely",
+  "score": 55.6,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "3/3 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.439,
+     "jpl": 0.136
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.256,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "3/3",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 223,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T08:31:20",
+    "pred_ra": 268.58729242120893,
+    "pred_dec": -26.910664355677497,
+    "candidate_id": 3264877,
+    "sep_arcsec": 0.30969822969605515,
+    "sep_jpl_arcsec": 0.14089131050904813,
+    "mpc_mag": 17.65
+   },
+   {
+    "job_id": 224,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T08:32:42",
+    "pred_ra": 268.5844972944543,
+    "pred_dec": -26.90830409306388,
+    "candidate_id": 2654611,
+    "sep_arcsec": 0.4952257637820659,
+    "sep_jpl_arcsec": 0.08729981780997828,
+    "mpc_mag": 17.78
+   },
+   {
+    "job_id": 225,
+    "night": "2026-06-14",
+    "obs_utc": "2026-06-14T09:02:45",
+    "pred_ra": 268.5239043797099,
+    "pred_dec": -26.851622355200945,
+    "candidate_id": 2670993,
+    "sep_arcsec": 0.4393071961575938,
+    "sep_jpl_arcsec": 0.13622397609409664,
+    "mpc_mag": 17.22
+   }
+  ],
+  "nights_observable": [
+   "2026-06-14"
+  ],
+  "nights_recovered": [
+   "2026-06-14"
+  ],
+  "candidate_ids": [
+   2654611,
+   2670993,
+   3264877
+  ],
+  "frames": {
+   "detected": 3
+  },
+  "mpc_exposures": 3,
+  "mpc_exposures_on_frames": 3,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026mf",
+  "published": {
+   "rank": 14,
+   "designation": "2026 MF",
+   "pha": "N",
+   "n_i41_nights": 1,
+   "n_i41_obs": 3,
+   "median_i41_mag": 17.65,
+   "nights": [
+    "2026-06-14"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MF.json",
+   "orbit_class": "APO",
+   "H": "20.73",
+   "first_obs": "2026-06-14"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 MH3",
+  "tier": "weak",
+  "score": 40.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "6/7 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.749,
+     "jpl": 0.649
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.171,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/5",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 202,
+    "night": "2026-06-23",
+    "obs_utc": "2026-06-23T09:18:19",
+    "pred_ra": 326.6736548149642,
+    "pred_dec": 6.713658182128971,
+    "candidate_id": 2702160,
+    "sep_arcsec": 0.8662367493401767,
+    "sep_jpl_arcsec": 0.6687180025221532,
+    "mpc_mag": 20.33
+   },
+   {
+    "job_id": 202,
+    "night": "2026-06-23",
+    "obs_utc": "2026-06-23T09:19:00",
+    "pred_ra": 326.6736548149642,
+    "pred_dec": 6.713658182128971,
+    "candidate_id": 2702160,
+    "sep_arcsec": 0.8662367493401767,
+    "sep_jpl_arcsec": 0.6687180025221532,
+    "mpc_mag": 19.79
+   },
+   {
+    "job_id": 200,
+    "night": "2026-06-23",
+    "obs_utc": "2026-06-23T10:04:40",
+    "pred_ra": 326.7339254470103,
+    "pred_dec": 6.750347268505609,
+    "candidate_id": 2681228,
+    "sep_arcsec": 0.9406953919857747,
+    "sep_jpl_arcsec": 0.6640004505605486,
+    "mpc_mag": 21.32
+   },
+   {
+    "job_id": 204,
+    "night": "2026-06-23",
+    "obs_utc": "2026-06-23T10:29:19",
+    "pred_ra": 326.7658704471696,
+    "pred_dec": 6.769535667931429,
+    "candidate_id": null,
+    "sep_arcsec": null,
+    "sep_jpl_arcsec": null,
+    "mpc_mag": 21.41
+   },
+   {
+    "job_id": 199,
+    "night": "2026-06-23",
+    "obs_utc": "2026-06-23T10:57:54",
+    "pred_ra": 326.80277139172654,
+    "pred_dec": 6.792450242891768,
+    "candidate_id": 2731941,
+    "sep_arcsec": 0.33224217208809353,
+    "sep_jpl_arcsec": 0.10452109586450038,
+    "mpc_mag": 21.56
+   },
+   {
+    "job_id": 201,
+    "night": "2026-06-23",
+    "obs_utc": "2026-06-23T11:11:29",
+    "pred_ra": 326.820412818211,
+    "pred_dec": 6.803388887280944,
+    "candidate_id": 2742402,
+    "sep_arcsec": 0.15956149177242326,
+    "sep_jpl_arcsec": 0.4741933763295617,
+    "mpc_mag": 21.36
+   },
+   {
+    "job_id": 205,
+    "night": "2026-06-24",
+    "obs_utc": "2026-06-24T10:12:15",
+    "pred_ra": 328.721908,
+    "pred_dec": 7.928297,
+    "candidate_id": 2687642,
+    "sep_arcsec": 0.6325841214575394,
+    "sep_jpl_arcsec": 0.6348948794383772,
+    "mpc_mag": 20.66
+   }
+  ],
+  "nights_observable": [
+   "2026-06-23",
+   "2026-06-24"
+  ],
+  "nights_recovered": [
+   "2026-06-23",
+   "2026-06-24"
+  ],
+  "candidate_ids": [
+   2681228,
+   2687642,
+   2702160,
+   2731941,
+   2742402
+  ],
+  "frames": {
+   "detected": 7
+  },
+  "mpc_exposures": 7,
+  "mpc_exposures_on_frames": 7,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026mh3",
+  "published": {
+   "rank": 4,
+   "designation": "2026 MH3",
+   "pha": "N",
+   "n_i41_nights": 2,
+   "n_i41_obs": 7,
+   "median_i41_mag": 21.32,
+   "nights": [
+    "2026-06-23",
+    "2026-06-24"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MH3.json",
+   "orbit_class": "APO",
+   "H": "21.89",
+   "first_obs": "2026-06-20"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 MJ2",
+  "tier": "weak",
+  "score": 40.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "2/3 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.594,
+     "jpl": 0.135
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.392,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "1/2",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 206,
+    "night": "2026-06-19",
+    "obs_utc": "2026-06-19T10:01:17",
+    "pred_ra": 316.907928899417,
+    "pred_dec": -22.106024956443555,
+    "candidate_id": null,
+    "sep_arcsec": null,
+    "sep_jpl_arcsec": null,
+    "mpc_mag": 21.53
+   },
+   {
+    "job_id": 207,
+    "night": "2026-06-19",
+    "obs_utc": "2026-06-19T11:02:38",
+    "pred_ra": 316.9361921297603,
+    "pred_dec": -22.118264056191343,
+    "candidate_id": 2754916,
+    "sep_arcsec": 0.6048364816758032,
+    "sep_jpl_arcsec": 0.14725462876062903,
+    "mpc_mag": 21.27
+   },
+   {
+    "job_id": 208,
+    "night": "2026-06-21",
+    "obs_utc": "2026-06-21T10:32:24",
+    "pred_ra": 318.317642,
+    "pred_dec": -22.700497,
+    "candidate_id": 2747157,
+    "sep_arcsec": 0.5824324803919423,
+    "sep_jpl_arcsec": 0.12239190050663508,
+    "mpc_mag": 20.05
+   }
+  ],
+  "nights_observable": [
+   "2026-06-19",
+   "2026-06-21"
+  ],
+  "nights_recovered": [
+   "2026-06-19",
+   "2026-06-21"
+  ],
+  "candidate_ids": [
+   2747157,
+   2754916
+  ],
+  "frames": {
+   "detected": 3
+  },
+  "mpc_exposures": 3,
+  "mpc_exposures_on_frames": 3,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026mj2",
+  "published": {
+   "rank": 5,
+   "designation": "2026 MJ2",
+   "pha": "N",
+   "n_i41_nights": 2,
+   "n_i41_obs": 3,
+   "median_i41_mag": 21.27,
+   "nights": [
+    "2026-06-19",
+    "2026-06-21"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MJ2.json",
+   "orbit_class": "AMO",
+   "H": "20.51",
+   "first_obs": "2026-06-19"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 MM",
+  "tier": "likely",
+  "score": 70.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "11/11 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.304,
+     "jpl": 0.304
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.423,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "7/10",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 0.581,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": true,
+    "value": {
+     "tracklets": 1,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [
+     "low"
+    ],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": true,
+    "value": 87.0,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 268,
+    "night": "2026-07-27",
+    "obs_utc": "2026-07-27T09:30:52",
+    "pred_ra": 357.85924068615105,
+    "pred_dec": -12.006723279519456,
+    "candidate_id": 2815824,
+    "sep_arcsec": 0.11670872755208343,
+    "sep_jpl_arcsec": 0.11669016308703382,
+    "mpc_mag": 19.012
+   },
+   {
+    "job_id": 267,
+    "night": "2026-07-27",
+    "obs_utc": "2026-07-27T09:54:13",
+    "pred_ra": 357.8676998188024,
+    "pred_dec": -12.01846814949134,
+    "candidate_id": 3180650,
+    "sep_arcsec": 0.22529942415420784,
+    "sep_jpl_arcsec": 0.22525489481204675,
+    "mpc_mag": 19.012
+   },
+   {
+    "job_id": 269,
+    "night": "2026-07-27",
+    "obs_utc": "2026-07-27T10:59:28",
+    "pred_ra": 357.891203202901,
+    "pred_dec": -12.051205092085738,
+    "candidate_id": 3150778,
+    "sep_arcsec": 0.30392026404794703,
+    "sep_jpl_arcsec": 0.30392068502539615,
+    "mpc_mag": 19.012
+   },
+   {
+    "job_id": 271,
+    "night": "2026-07-29",
+    "obs_utc": "2026-07-29T08:33:32",
+    "pred_ra": 358.91368618879795,
+    "pred_dec": -13.419086526565012,
+    "candidate_id": 2227158,
+    "sep_arcsec": 0.6981609691939397,
+    "sep_jpl_arcsec": 0.698164289804987,
+    "mpc_mag": 19.007
+   },
+   {
+    "job_id": 271,
+    "night": "2026-07-29",
+    "obs_utc": "2026-07-29T08:34:13",
+    "pred_ra": 358.91368618879795,
+    "pred_dec": -13.419086526565012,
+    "candidate_id": 2227158,
+    "sep_arcsec": 0.6981609691939397,
+    "sep_jpl_arcsec": 0.698164289804987,
+    "mpc_mag": 19.007
+   },
+   {
+    "job_id": 272,
+    "night": "2026-07-29",
+    "obs_utc": "2026-07-29T09:10:56",
+    "pred_ra": 358.92647107114885,
+    "pred_dec": -13.437887871866463,
+    "candidate_id": 2810168,
+    "sep_arcsec": 0.736034761482007,
+    "sep_jpl_arcsec": 0.7360408777953941,
+    "mpc_mag": 19.007
+   },
+   {
+    "job_id": 270,
+    "night": "2026-07-29",
+    "obs_utc": "2026-07-29T09:59:53",
+    "pred_ra": 358.9430893143164,
+    "pred_dec": -13.462474507860433,
+    "candidate_id": 2782649,
+    "sep_arcsec": 0.44528863871990515,
+    "sep_jpl_arcsec": 0.4452814171572133,
+    "mpc_mag": 19.007
+   },
+   {
+    "job_id": 275,
+    "night": "2026-07-29",
+    "obs_utc": "2026-07-29T10:32:57",
+    "pred_ra": 358.9542368747661,
+    "pred_dec": -13.47902682781945,
+    "candidate_id": 3164199,
+    "sep_arcsec": 0.43644547719767,
+    "sep_jpl_arcsec": 0.436439481589409,
+    "mpc_mag": 19.007
+   },
+   {
+    "job_id": 274,
+    "night": "2026-07-29",
+    "obs_utc": "2026-07-29T10:35:40",
+    "pred_ra": 358.9551624618003,
+    "pred_dec": -13.480402389562338,
+    "candidate_id": 2770614,
+    "sep_arcsec": 0.2140151412632253,
+    "sep_jpl_arcsec": 0.21401454926111235,
+    "mpc_mag": 19.007
+   },
+   {
+    "job_id": 277,
+    "night": "2026-08-04",
+    "obs_utc": "2026-08-04T08:56:02",
+    "pred_ra": 1.7336741876624924,
+    "pred_dec": -17.69422718033465,
+    "candidate_id": 2777258,
+    "sep_arcsec": 0.22246919625363445,
+    "sep_jpl_arcsec": 0.2225642786552171,
+    "mpc_mag": 19.011
+   },
+   {
+    "job_id": 276,
+    "night": "2026-08-04",
+    "obs_utc": "2026-08-04T11:22:55",
+    "pred_ra": 1.7725557489504238,
+    "pred_dec": -17.765583583308054,
+    "candidate_id": 2833682,
+    "sep_arcsec": 0.15619401649489195,
+    "sep_jpl_arcsec": 0.15618620339955386,
+    "mpc_mag": 19.011
+   }
+  ],
+  "nights_observable": [
+   "2026-07-27",
+   "2026-07-29",
+   "2026-08-04"
+  ],
+  "nights_recovered": [
+   "2026-07-27",
+   "2026-07-29",
+   "2026-08-04"
+  ],
+  "candidate_ids": [
+   2227158,
+   2770614,
+   2777258,
+   2782649,
+   2810168,
+   2815824,
+   2833682,
+   3150778,
+   3164199,
+   3180650
+  ],
+  "frames": {
+   "detected": 11,
+   "no_valid_reference": 1
+  },
+  "mpc_exposures": 12,
+  "mpc_exposures_on_frames": 11,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026mm",
+  "published": {
+   "rank": 19,
+   "designation": "2026 MM",
+   "pha": "N",
+   "n_i41_obs": 0,
+   "n_i41_nights": 0,
+   "nights": [
+    "2026-07-27",
+    "2026-07-29",
+    "2026-08-04"
+   ],
+   "min_v": 19.005,
+   "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_MM.json",
+   "orbit_class": "AMO",
+   "H": "19.09",
+   "first_obs": "2026-03-18",
+   "astrometry_reference": "JPL Horizons orbit (ZTF did not report this object to the MPC)"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 MV1",
+  "tier": "weak",
+  "score": 40.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "7/7 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.481,
+     "jpl": 0.18
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.079,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/7",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 189,
+    "night": "2026-06-19",
+    "obs_utc": "2026-06-19T10:30:50",
+    "pred_ra": 305.26687447133946,
+    "pred_dec": 4.44296687646397,
+    "candidate_id": 2834493,
+    "sep_arcsec": 0.5499677498050228,
+    "sep_jpl_arcsec": 0.15403832198394185,
+    "mpc_mag": 20.4
+   },
+   {
+    "job_id": 188,
+    "night": "2026-06-19",
+    "obs_utc": "2026-06-19T10:40:32",
+    "pred_ra": 305.27462448598914,
+    "pred_dec": 4.444777879887267,
+    "candidate_id": 2859170,
+    "sep_arcsec": 0.4811516391771131,
+    "sep_jpl_arcsec": 0.05120602074743881,
+    "mpc_mag": 19.37
+   },
+   {
+    "job_id": 190,
+    "night": "2026-06-21",
+    "obs_utc": "2026-06-21T09:27:06",
+    "pred_ra": 307.6165535496597,
+    "pred_dec": 4.928752908064967,
+    "candidate_id": 2848564,
+    "sep_arcsec": 0.6838777847761129,
+    "sep_jpl_arcsec": 0.17962926455845352,
+    "mpc_mag": 19.97
+   },
+   {
+    "job_id": 191,
+    "night": "2026-06-21",
+    "obs_utc": "2026-06-21T10:25:32",
+    "pred_ra": 307.6636869059723,
+    "pred_dec": 4.938374979812148,
+    "candidate_id": 2883036,
+    "sep_arcsec": 0.2700393063783102,
+    "sep_jpl_arcsec": 0.301878743276496,
+    "mpc_mag": 19.36
+   },
+   {
+    "job_id": 192,
+    "night": "2026-06-21",
+    "obs_utc": "2026-06-21T10:50:04",
+    "pred_ra": 307.68345440566566,
+    "pred_dec": 4.942619087096937,
+    "candidate_id": 3207048,
+    "sep_arcsec": 0.2455779704637893,
+    "sep_jpl_arcsec": 0.07578861106885479,
+    "mpc_mag": 19.17
+   },
+   {
+    "job_id": 194,
+    "night": "2026-06-22",
+    "obs_utc": "2026-06-22T09:56:48",
+    "pred_ra": 308.8703042757572,
+    "pred_dec": 5.170764052596055,
+    "candidate_id": 2853055,
+    "sep_arcsec": 0.5891933954490238,
+    "sep_jpl_arcsec": 0.40548681816141596,
+    "mpc_mag": 20.07
+   },
+   {
+    "job_id": 193,
+    "night": "2026-06-22",
+    "obs_utc": "2026-06-22T10:45:54",
+    "pred_ra": 308.91051217336843,
+    "pred_dec": 5.178433033067112,
+    "candidate_id": 2257069,
+    "sep_arcsec": 0.0887445386543477,
+    "sep_jpl_arcsec": 0.29977273112797226,
+    "mpc_mag": 19.58
+   }
+  ],
+  "nights_observable": [
+   "2026-06-19",
+   "2026-06-21",
+   "2026-06-22"
+  ],
+  "nights_recovered": [
+   "2026-06-19",
+   "2026-06-21",
+   "2026-06-22"
+  ],
+  "candidate_ids": [
+   2257069,
+   2834493,
+   2848564,
+   2853055,
+   2859170,
+   2883036,
+   3207048
+  ],
+  "frames": {
+   "detected": 7
+  },
+  "mpc_exposures": 7,
+  "mpc_exposures_on_frames": 7,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026mv1",
+  "published": {
+   "rank": 2,
+   "designation": "2026 MV1",
+   "pha": "N",
+   "n_i41_nights": 4,
+   "n_i41_obs": 8,
+   "median_i41_mag": 19.77,
+   "nights": [
+    "2026-06-19",
+    "2026-06-21",
+    "2026-06-22"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MV1.json",
+   "orbit_class": "AMO",
+   "H": "20.90",
+   "first_obs": "2026-06-19"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 MW1",
+  "tier": "likely",
+  "score": 71.4,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "1/1 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.542,
+     "jpl": 0.752
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.054,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "1/1",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": true,
+    "value": {
+     "tracklets": 0,
+     "trails": 1
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": null,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": null,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 222,
+    "night": "2026-06-19",
+    "obs_utc": "2026-06-19T11:20:25",
+    "pred_ra": 26.718017,
+    "pred_dec": 31.458625,
+    "candidate_id": 2887804,
+    "sep_arcsec": 0.5418978227143375,
+    "sep_jpl_arcsec": 0.7515843216500196,
+    "mpc_mag": 19.67
+   }
+  ],
+  "nights_observable": [
+   "2026-06-19"
+  ],
+  "nights_recovered": [
+   "2026-06-19"
+  ],
+  "candidate_ids": [
+   2887804
+  ],
+  "frames": {
+   "detected": 1
+  },
+  "mpc_exposures": 1,
+  "mpc_exposures_on_frames": 1,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026mw1",
+  "published": {
+   "rank": 13,
+   "designation": "2026 MW1",
+   "pha": "Y",
+   "n_i41_nights": 1,
+   "n_i41_obs": 1,
+   "median_i41_mag": 19.67,
+   "nights": [
+    "2026-06-19"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_MW1.json",
+   "orbit_class": "APO",
+   "H": "21.98",
+   "first_obs": "2026-06-19"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 NB",
+  "tier": "not_observable",
+  "score": null,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": null,
+    "value": "0/0 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": null,
+    "value": {
+     "mpc": null,
+     "jpl": null
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": null,
+    "value": null,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": null,
+    "value": "0/0",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": null,
+    "value": null,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": null,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": null,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": null,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": null,
+    "value": [],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [],
+  "nights_observable": [],
+  "nights_recovered": [],
+  "candidate_ids": [],
+  "frames": {},
+  "mpc_exposures": 2,
+  "mpc_exposures_on_frames": 0,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026nb",
+  "published": {
+   "rank": 12,
+   "designation": "2026 NB",
+   "pha": "N",
+   "n_i41_nights": 1,
+   "n_i41_obs": 2,
+   "median_i41_mag": 20.5,
+   "nights": [
+    "2026-07-03"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_NB.json",
+   "orbit_class": "APO",
+   "H": "21.95",
+   "first_obs": "2026-07-03"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 NC1",
+  "tier": "likely",
+  "score": 50.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "8/9 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.237,
+     "jpl": 0.237
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.276,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "8/8",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 0.999,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 279,
+    "night": "2026-07-08",
+    "obs_utc": "2026-07-08T07:30:44",
+    "pred_ra": 302.82693619758015,
+    "pred_dec": -15.550485188701504,
+    "candidate_id": 2279508,
+    "sep_arcsec": 0.32887916638595416,
+    "sep_jpl_arcsec": 0.3292320202697591,
+    "mpc_mag": 19.071
+   },
+   {
+    "job_id": 280,
+    "night": "2026-07-08",
+    "obs_utc": "2026-07-08T09:53:42",
+    "pred_ra": 302.8254135647846,
+    "pred_dec": -15.836332154810188,
+    "candidate_id": 2923257,
+    "sep_arcsec": 0.187996742623578,
+    "sep_jpl_arcsec": 0.18792400213516303,
+    "mpc_mag": 19.071
+   },
+   {
+    "job_id": 281,
+    "night": "2026-07-08",
+    "obs_utc": "2026-07-08T10:55:02",
+    "pred_ra": 302.8249507134738,
+    "pred_dec": -15.95844499396224,
+    "candidate_id": 3217121,
+    "sep_arcsec": 0.45806435603790835,
+    "sep_jpl_arcsec": 0.4583433696528068,
+    "mpc_mag": 19.071
+   },
+   {
+    "job_id": 282,
+    "night": "2026-07-09",
+    "obs_utc": "2026-07-09T07:59:51",
+    "pred_ra": 302.89048339962795,
+    "pred_dec": -18.464390138260157,
+    "candidate_id": 2906446,
+    "sep_arcsec": 0.21814902530163813,
+    "sep_jpl_arcsec": 0.2178612015599143,
+    "mpc_mag": 19.033
+   },
+   {
+    "job_id": 284,
+    "night": "2026-07-09",
+    "obs_utc": "2026-07-09T09:55:56",
+    "pred_ra": 302.88843378798634,
+    "pred_dec": -18.692117292513963,
+    "candidate_id": 2309072,
+    "sep_arcsec": 0.18174963965587654,
+    "sep_jpl_arcsec": 0.18170809140206978,
+    "mpc_mag": 19.033
+   },
+   {
+    "job_id": 283,
+    "night": "2026-07-09",
+    "obs_utc": "2026-07-09T10:10:12",
+    "pred_ra": 302.8882098986935,
+    "pred_dec": -18.72000042902686,
+    "candidate_id": 2272651,
+    "sep_arcsec": 0.548523411970874,
+    "sep_jpl_arcsec": 0.548554490481024,
+    "mpc_mag": 19.033
+   },
+   {
+    "job_id": 286,
+    "night": "2026-07-10",
+    "obs_utc": "2026-07-10T08:01:24",
+    "pred_ra": 302.945408727388,
+    "pred_dec": -21.2640511713494,
+    "candidate_id": null,
+    "sep_arcsec": null,
+    "sep_jpl_arcsec": null,
+    "mpc_mag": 19.014
+   },
+   {
+    "job_id": 287,
+    "night": "2026-07-10",
+    "obs_utc": "2026-07-10T09:04:58",
+    "pred_ra": 302.9438674773723,
+    "pred_dec": -21.385923491098755,
+    "candidate_id": 2927229,
+    "sep_arcsec": 0.2336565980109882,
+    "sep_jpl_arcsec": 0.23376950474841415,
+    "mpc_mag": 19.014
+   },
+   {
+    "job_id": 285,
+    "night": "2026-07-10",
+    "obs_utc": "2026-07-10T10:09:22",
+    "pred_ra": 302.94236986013544,
+    "pred_dec": -21.508956232602436,
+    "candidate_id": 2288182,
+    "sep_arcsec": 0.23998574279237136,
+    "sep_jpl_arcsec": 0.24005286016334132,
+    "mpc_mag": 19.014
+   }
+  ],
+  "nights_observable": [
+   "2026-07-08",
+   "2026-07-09",
+   "2026-07-10"
+  ],
+  "nights_recovered": [
+   "2026-07-08",
+   "2026-07-09",
+   "2026-07-10"
+  ],
+  "candidate_ids": [
+   2272651,
+   2279508,
+   2288182,
+   2309072,
+   2906446,
+   2923257,
+   2927229,
+   3217121
+  ],
+  "frames": {
+   "detected": 9
+  },
+  "mpc_exposures": 9,
+  "mpc_exposures_on_frames": 9,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026nc1",
+  "published": {
+   "rank": 20,
+   "designation": "2026 NC1",
+   "pha": "N",
+   "n_i41_obs": 0,
+   "n_i41_nights": 0,
+   "nights": [
+    "2026-07-08",
+    "2026-07-09",
+    "2026-07-10"
+   ],
+   "min_v": 19.014,
+   "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_NC1.json",
+   "orbit_class": "AMO",
+   "H": "21.95",
+   "first_obs": "2026-07-08",
+   "astrometry_reference": "JPL Horizons orbit (ZTF did not report this object to the MPC)"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 ND2",
+  "tier": "likely",
+  "score": 50.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "9/9 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.275,
+     "jpl": 0.275
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.342,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "7/8",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 240,
+    "night": "2026-07-17",
+    "obs_utc": "2026-07-17T07:31:46",
+    "pred_ra": 298.43234609459705,
+    "pred_dec": -25.558799806081545,
+    "candidate_id": 2966891,
+    "sep_arcsec": 0.3759809965521336,
+    "sep_jpl_arcsec": 0.3756774078478436,
+    "mpc_mag": 18.433
+   },
+   {
+    "job_id": 242,
+    "night": "2026-07-17",
+    "obs_utc": "2026-07-17T08:02:35",
+    "pred_ra": 298.4351595930913,
+    "pred_dec": -25.5028481044655,
+    "candidate_id": 2941743,
+    "sep_arcsec": 0.27519881114833106,
+    "sep_jpl_arcsec": 0.2750003147767633,
+    "mpc_mag": 18.433
+   },
+   {
+    "job_id": 239,
+    "night": "2026-07-17",
+    "obs_utc": "2026-07-17T08:31:13",
+    "pred_ra": 298.4377761420296,
+    "pred_dec": -25.450657871304106,
+    "candidate_id": 2345916,
+    "sep_arcsec": 0.1177468147561487,
+    "sep_jpl_arcsec": 0.11782903499991985,
+    "mpc_mag": 18.433
+   },
+   {
+    "job_id": 241,
+    "night": "2026-07-17",
+    "obs_utc": "2026-07-17T09:01:18",
+    "pred_ra": 298.44056254608154,
+    "pred_dec": -25.39560359839135,
+    "candidate_id": 2315664,
+    "sep_arcsec": 0.32328360626638886,
+    "sep_jpl_arcsec": 0.3230434141403168,
+    "mpc_mag": 18.433
+   },
+   {
+    "job_id": 243,
+    "night": "2026-07-21",
+    "obs_utc": "2026-07-21T08:57:30",
+    "pred_ra": 299.40284787820343,
+    "pred_dec": -13.418561344311499,
+    "candidate_id": 2974674,
+    "sep_arcsec": 0.20319391088465827,
+    "sep_jpl_arcsec": 0.20319110705623225,
+    "mpc_mag": 18.245
+   },
+   {
+    "job_id": 243,
+    "night": "2026-07-21",
+    "obs_utc": "2026-07-21T08:58:10",
+    "pred_ra": 299.40284787820343,
+    "pred_dec": -13.418561344311499,
+    "candidate_id": 2974674,
+    "sep_arcsec": 0.20319391088465827,
+    "sep_jpl_arcsec": 0.20319110705623225,
+    "mpc_mag": 18.245
+   },
+   {
+    "job_id": 247,
+    "night": "2026-07-22",
+    "obs_utc": "2026-07-22T07:26:33",
+    "pred_ra": 299.64973550602394,
+    "pred_dec": -10.210429825494616,
+    "candidate_id": 2951797,
+    "sep_arcsec": 0.37650401969832226,
+    "sep_jpl_arcsec": 0.3764111661594058,
+    "mpc_mag": 18.318
+   },
+   {
+    "job_id": 248,
+    "night": "2026-07-22",
+    "obs_utc": "2026-07-22T08:02:48",
+    "pred_ra": 299.65367670277766,
+    "pred_dec": -10.122287229433928,
+    "candidate_id": 2329158,
+    "sep_arcsec": 0.4163242022422465,
+    "sep_jpl_arcsec": 0.41642239453132407,
+    "mpc_mag": 18.318
+   },
+   {
+    "job_id": 246,
+    "night": "2026-07-22",
+    "obs_utc": "2026-07-22T09:04:24",
+    "pred_ra": 299.66047977235746,
+    "pred_dec": -9.972174431852542,
+    "candidate_id": 2975922,
+    "sep_arcsec": 0.24000610885854803,
+    "sep_jpl_arcsec": 0.2402183649627725,
+    "mpc_mag": 18.318
+   }
+  ],
+  "nights_observable": [
+   "2026-07-17",
+   "2026-07-21",
+   "2026-07-22"
+  ],
+  "nights_recovered": [
+   "2026-07-17",
+   "2026-07-21",
+   "2026-07-22"
+  ],
+  "candidate_ids": [
+   2315664,
+   2329158,
+   2345916,
+   2941743,
+   2951797,
+   2966891,
+   2974674,
+   2975922
+  ],
+  "frames": {
+   "detected": 9,
+   "no_valid_reference": 1
+  },
+  "mpc_exposures": 10,
+  "mpc_exposures_on_frames": 9,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026nd2",
+  "published": {
+   "rank": 16,
+   "designation": "2026 ND2",
+   "pha": "N",
+   "n_i41_obs": 0,
+   "n_i41_nights": 0,
+   "nights": [
+    "2026-07-17",
+    "2026-07-21",
+    "2026-07-22"
+   ],
+   "min_v": 18.055,
+   "truth_file": "docs/validation/revalidation/truth/neo_jpl_2026_ND2.json",
+   "orbit_class": "AMO",
+   "H": "21.93",
+   "first_obs": "2026-07-09",
+   "astrometry_reference": "JPL Horizons orbit (ZTF did not report this object to the MPC)"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 NV1",
+  "tier": "weak",
+  "score": 30.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "2/2 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.578,
+     "jpl": 0.856
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": false,
+    "value": 2.843,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "1/2",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 209,
+    "night": "2026-07-10",
+    "obs_utc": "2026-07-10T10:23:40",
+    "pred_ra": 342.117696,
+    "pred_dec": -20.0468,
+    "candidate_id": 2364818,
+    "sep_arcsec": 0.7504027480965358,
+    "sep_jpl_arcsec": 0.35185375990240453,
+    "mpc_mag": 24.53
+   },
+   {
+    "job_id": 210,
+    "night": "2026-07-11",
+    "obs_utc": "2026-07-11T09:26:55",
+    "pred_ra": 343.148558,
+    "pred_dec": -19.534553,
+    "candidate_id": 2999051,
+    "sep_arcsec": 0.4061722448904934,
+    "sep_jpl_arcsec": 1.3603916841598143,
+    "mpc_mag": 18.67
+   }
+  ],
+  "nights_observable": [
+   "2026-07-10",
+   "2026-07-11"
+  ],
+  "nights_recovered": [
+   "2026-07-10",
+   "2026-07-11"
+  ],
+  "candidate_ids": [
+   2364818,
+   2999051
+  ],
+  "frames": {
+   "detected": 2
+  },
+  "mpc_exposures": 2,
+  "mpc_exposures_on_frames": 2,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026nv1",
+  "published": {
+   "rank": 6,
+   "designation": "2026 NV1",
+   "pha": "N",
+   "n_i41_nights": 2,
+   "n_i41_obs": 2,
+   "median_i41_mag": 21.6,
+   "nights": [
+    "2026-07-10",
+    "2026-07-11"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_NV1.json",
+   "orbit_class": "AMO",
+   "H": "21.44",
+   "first_obs": "2026-06-16"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 OA4",
+  "tier": "not_observable",
+  "score": null,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": null,
+    "value": "0/0 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": null,
+    "value": {
+     "mpc": null,
+     "jpl": null
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": null,
+    "value": null,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": null,
+    "value": "0/0",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": null,
+    "value": null,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": null,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": null,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": null,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": null,
+    "value": [],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [],
+  "nights_observable": [],
+  "nights_recovered": [],
+  "candidate_ids": [],
+  "frames": {},
+  "mpc_exposures": 12,
+  "mpc_exposures_on_frames": 0,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026oa4",
+  "published": {
+   "rank": 1,
+   "designation": "2026 OA4",
+   "pha": "N",
+   "n_i41_nights": 3,
+   "n_i41_obs": 12,
+   "median_i41_mag": 20.22,
+   "nights": [
+    "2026-07-22",
+    "2026-07-23",
+    "2026-07-24"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_OA4.json",
+   "orbit_class": "APO",
+   "H": "21.25",
+   "first_obs": "2026-07-22"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 OP4",
+  "tier": "weak",
+  "score": 40.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "3/3 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.489,
+     "jpl": 0.473
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.216,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "3/3",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": false,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 195,
+    "night": "2026-07-27",
+    "obs_utc": "2026-07-27T08:50:52",
+    "pred_ra": 357.35781317320277,
+    "pred_dec": -16.682086066259462,
+    "candidate_id": 3055164,
+    "sep_arcsec": 0.1828598225593316,
+    "sep_jpl_arcsec": 0.44933269681634475,
+    "mpc_mag": 20.8
+   },
+   {
+    "job_id": 196,
+    "night": "2026-07-27",
+    "obs_utc": "2026-07-27T11:01:34",
+    "pred_ra": 357.4084961770828,
+    "pred_dec": -16.70147506774377,
+    "candidate_id": 2392734,
+    "sep_arcsec": 0.8480263180796417,
+    "sep_jpl_arcsec": 0.47347722335231723,
+    "mpc_mag": 21.06
+   },
+   {
+    "job_id": 198,
+    "night": "2026-07-29",
+    "obs_utc": "2026-07-29T09:59:55",
+    "pred_ra": 358.552429,
+    "pred_dec": -17.137167,
+    "candidate_id": 3022347,
+    "sep_arcsec": 0.4891924152602264,
+    "sep_jpl_arcsec": 0.5926117213422473,
+    "mpc_mag": 20.16
+   }
+  ],
+  "nights_observable": [
+   "2026-07-27",
+   "2026-07-29"
+  ],
+  "nights_recovered": [
+   "2026-07-27",
+   "2026-07-29"
+  ],
+  "candidate_ids": [
+   2392734,
+   3022347,
+   3055164
+  ],
+  "frames": {
+   "detected": 4
+  },
+  "mpc_exposures": 3,
+  "mpc_exposures_on_frames": 3,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026op4",
+  "published": {
+   "rank": 3,
+   "designation": "2026 OP4",
+   "pha": "N",
+   "n_i41_nights": 2,
+   "n_i41_obs": 3,
+   "median_i41_mag": 20.8,
+   "nights": [
+    "2026-07-27",
+    "2026-07-29"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_OP4.json",
+   "orbit_class": "AMO",
+   "H": "19.71",
+   "first_obs": "2026-07-26"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 PA10",
+  "tier": "not_observable",
+  "score": null,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": null,
+    "value": "0/0 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": null,
+    "value": {
+     "mpc": null,
+     "jpl": null
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": null,
+    "value": null,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": null,
+    "value": "0/0",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": null,
+    "value": null,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": null,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": null,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": null,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": null,
+    "value": [],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [],
+  "nights_observable": [],
+  "nights_recovered": [],
+  "candidate_ids": [],
+  "frames": {},
+  "mpc_exposures": 2,
+  "mpc_exposures_on_frames": 0,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026pa10",
+  "published": {
+   "rank": 11,
+   "designation": "2026 PA10",
+   "pha": "N",
+   "n_i41_nights": 1,
+   "n_i41_obs": 2,
+   "median_i41_mag": 21.19,
+   "nights": [
+    "2026-08-15"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_PA10.json",
+   "orbit_class": "AMO",
+   "H": "20.91",
+   "first_obs": "2026-08-12"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "2026 PM10",
+  "tier": "weak",
+  "score": 44.4,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "2/2 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": {
+     "mpc": 0.368,
+     "jpl": 0.656
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": true,
+    "value": 0.482,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "1/2",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": false,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": false,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": false,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": false,
+    "value": [
+     "unmatched"
+    ],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [
+   {
+    "job_id": 221,
+    "night": "2026-08-15",
+    "obs_utc": "2026-08-15T09:01:12",
+    "pred_ra": 345.51582079090275,
+    "pred_dec": -21.751891745390974,
+    "candidate_id": 3064653,
+    "sep_arcsec": 0.45791664148600353,
+    "sep_jpl_arcsec": 0.9854747046548337,
+    "mpc_mag": 20.3
+   },
+   {
+    "job_id": 220,
+    "night": "2026-08-15",
+    "obs_utc": "2026-08-15T10:03:10",
+    "pred_ra": 345.53909584098295,
+    "pred_dec": -21.780232806371583,
+    "candidate_id": 2398262,
+    "sep_arcsec": 0.2790327466899593,
+    "sep_jpl_arcsec": 0.3265759885202482,
+    "mpc_mag": 21.14
+   }
+  ],
+  "nights_observable": [
+   "2026-08-15"
+  ],
+  "nights_recovered": [
+   "2026-08-15"
+  ],
+  "candidate_ids": [
+   2398262,
+   3064653
+  ],
+  "frames": {
+   "detected": 2
+  },
+  "mpc_exposures": 2,
+  "mpc_exposures_on_frames": 2,
+  "jpl_error": null,
+  "campaign": "reval-neo-2026pm10",
+  "published": {
+   "rank": 10,
+   "designation": "2026 PM10",
+   "pha": "N",
+   "n_i41_nights": 1,
+   "n_i41_obs": 2,
+   "median_i41_mag": 20.72,
+   "nights": [
+    "2026-08-15"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_2026_PM10.json",
+   "orbit_class": "AMO",
+   "H": "21.47",
+   "first_obs": "2026-08-13"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "310737",
+  "tier": "not_observable",
+  "score": null,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": null,
+    "value": "0/0 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": null,
+    "value": {
+     "mpc": null,
+     "jpl": null
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": null,
+    "value": null,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": null,
+    "value": "0/0",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": null,
+    "value": null,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": null,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": null,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": null,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": null,
+    "value": [],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [],
+  "nights_observable": [],
+  "nights_recovered": [],
+  "candidate_ids": [],
+  "frames": {
+   "detected": 3
+  },
+  "mpc_exposures": 4,
+  "mpc_exposures_on_frames": 0,
+  "jpl_error": null,
+  "campaign": "reval-neo-310737",
+  "published": {
+   "rank": 15,
+   "designation": "310737",
+   "pha": "N",
+   "n_i41_nights": 1,
+   "n_i41_obs": 4,
+   "median_i41_mag": 19.47,
+   "nights": [
+    "2026-06-25"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_310737.json",
+   "orbit_class": "AMO",
+   "H": "17.92",
+   "first_obs": "2002-05-30"
+  }
+ },
+ {
+  "kind": "neo",
+  "target": "530520",
+  "tier": "not_observable",
+  "score": null,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": null,
+    "value": "0/0 MPC exposures",
+    "rule": "detection within 3.0\" in >= 50% of the MPC I41 exposures we processed"
+   },
+   {
+    "check": "astrometry",
+    "passed": null,
+    "value": {
+     "mpc": null,
+     "jpl": null
+    },
+    "rule": "median offset <= 1.0\" to the published MPC positions or to the JPL orbit (Horizons)"
+   },
+   {
+    "check": "photometry",
+    "passed": null,
+    "value": null,
+    "rule": "median |our mag - MPC mag| <= 0.5"
+   },
+   {
+    "check": "passes_filters",
+    "passed": null,
+    "value": "0/0",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": null,
+    "value": null,
+    "rule": "median braai score >= 0.5 (per detection)"
+   },
+   {
+    "check": "motion_detected",
+    "passed": null,
+    "value": {
+     "tracklets": 0,
+     "trails": 0
+    },
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+   },
+   {
+    "check": "trail_rate",
+    "passed": null,
+    "value": null,
+    "rule": "trail rate within 25% of the MPC rate"
+   },
+   {
+    "check": "tracklet_braai_tier",
+    "passed": null,
+    "value": [],
+    "rule": "a tracklet in the braai 'high' confidence tier"
+   },
+   {
+    "check": "cross_night_arc",
+    "passed": null,
+    "value": 0,
+    "rule": "tracklets of >= 2 nights linked into one arc"
+   },
+   {
+    "check": "digest2_neo",
+    "passed": null,
+    "value": null,
+    "rule": "digest2 NEO score >= 65.0 (NEOCP threshold)"
+   },
+   {
+    "check": "catalog_identified",
+    "passed": null,
+    "value": [],
+    "rule": "cross-reference matched it to a catalogued asteroid by position AND motion (SkyBoT)"
+   }
+  ],
+  "per_frame": [],
+  "nights_observable": [],
+  "nights_recovered": [],
+  "candidate_ids": [],
+  "frames": {},
+  "mpc_exposures": 8,
+  "mpc_exposures_on_frames": 0,
+  "jpl_error": null,
+  "campaign": "reval-neo-530520",
+  "published": {
+   "rank": 9,
+   "designation": "530520",
+   "pha": "Y",
+   "n_i41_nights": 2,
+   "n_i41_obs": 8,
+   "median_i41_mag": 18.27,
+   "nights": [
+    "2026-06-08",
+    "2026-06-09"
+   ],
+   "truth_file": "docs/validation/revalidation/truth/neo_530520.json",
+   "orbit_class": "APO",
+   "H": "21.85",
+   "first_obs": "2011-06-09"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2024aijq",
+  "tier": "confirmed",
+  "score": 87.5,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "8/8 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.466,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": 0.213,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "8/8",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 0.999,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": false,
+    "value": 8,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-02",
+   "2026-07-03",
+   "2026-07-04"
+  ],
+  "nights_recovered": [
+   "2026-07-02",
+   "2026-07-03",
+   "2026-07-04"
+  ],
+  "candidate_ids": [
+   919353,
+   943194,
+   954083,
+   928807,
+   914087,
+   965493,
+   916081,
+   938630
+  ],
+  "frames": {
+   "detected": 8
+  },
+  "per_frame": [
+   {
+    "job_id": 180,
+    "night": "2026-07-02",
+    "filtercode": "zi",
+    "candidate_id": 919353,
+    "sep_arcsec": 0.5606094408569429,
+    "mag": 18.4179,
+    "rb": 1.0
+   },
+   {
+    "job_id": 181,
+    "night": "2026-07-02",
+    "filtercode": "zr",
+    "candidate_id": 943194,
+    "sep_arcsec": 0.4838619327406558,
+    "mag": 18.6759,
+    "rb": 0.9968571662902832
+   },
+   {
+    "job_id": 182,
+    "night": "2026-07-03",
+    "filtercode": "zr",
+    "candidate_id": 954083,
+    "sep_arcsec": 0.16481325386878534,
+    "mag": 18.4393,
+    "rb": 1.0
+   },
+   {
+    "job_id": 183,
+    "night": "2026-07-03",
+    "filtercode": "zi",
+    "candidate_id": 928807,
+    "sep_arcsec": 0.48700576009716695,
+    "mag": 18.4092,
+    "rb": 1.0
+   },
+   {
+    "job_id": 184,
+    "night": "2026-07-03",
+    "filtercode": "zg",
+    "candidate_id": 914087,
+    "sep_arcsec": 0.2866205302337612,
+    "mag": 18.7367,
+    "rb": 4.092610197403701e-06
+   },
+   {
+    "job_id": 186,
+    "night": "2026-07-04",
+    "filtercode": "zr",
+    "candidate_id": 965493,
+    "sep_arcsec": 0.44816740507663744,
+    "mag": 18.434,
+    "rb": 1.0
+   },
+   {
+    "job_id": 185,
+    "night": "2026-07-04",
+    "filtercode": "zg",
+    "candidate_id": 916081,
+    "sep_arcsec": 0.0785822888791528,
+    "mag": 19.8264,
+    "rb": 0.8154266476631165
+   },
+   {
+    "job_id": 187,
+    "night": "2026-07-04",
+    "filtercode": "zi",
+    "candidate_id": 938630,
+    "sep_arcsec": 1.3790332207580651,
+    "mag": 18.2938,
+    "rb": 0.9989643096923828
+   }
+  ],
+  "brightest_mag": 18.434,
+  "campaign": "reval-sn-sn2024aijq",
+  "published": {
+   "rank": 20,
+   "ztf_id": "ZTF23aamwcid",
+   "iau_name": "SN2024aijq",
+   "ra_deg": 234.061375,
+   "dec_deg": -3.250056,
+   "bts_peak_utc": "2026-07-03T06:28:48",
+   "bts_peak_mag": 18.2212,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2024aijq",
+   "type": "SN II",
+   "redshift": "0.02",
+   "host": "PGC185117",
+   "discovery_utc": "2024-06-26 07:35:11.999",
+   "discovery_mag": "19.0189"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026ejy",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "5/5 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.257,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.043,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "3/5",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": false
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-12",
+   "2026-06-14",
+   "2026-06-16"
+  ],
+  "nights_recovered": [
+   "2026-06-12",
+   "2026-06-14",
+   "2026-06-16"
+  ],
+  "candidate_ids": [
+   975367,
+   1000771,
+   988960,
+   1012920,
+   983955
+  ],
+  "frames": {
+   "detected": 5
+  },
+  "per_frame": [
+   {
+    "job_id": 73,
+    "night": "2026-06-12",
+    "filtercode": "zg",
+    "candidate_id": 975367,
+    "sep_arcsec": 0.3988126499936723,
+    "mag": 16.8859,
+    "rb": 1.0
+   },
+   {
+    "job_id": 75,
+    "night": "2026-06-14",
+    "filtercode": "zr",
+    "candidate_id": 1000771,
+    "sep_arcsec": 0.294433796513628,
+    "mag": 16.1918,
+    "rb": 1.0
+   },
+   {
+    "job_id": 74,
+    "night": "2026-06-14",
+    "filtercode": "zi",
+    "candidate_id": 988960,
+    "sep_arcsec": 0.19067402961528798,
+    "mag": 16.5544,
+    "rb": 1.0
+   },
+   {
+    "job_id": 76,
+    "night": "2026-06-16",
+    "filtercode": "zr",
+    "candidate_id": 1012920,
+    "sep_arcsec": 0.25704600916832926,
+    "mag": 16.1541,
+    "rb": 1.0
+   },
+   {
+    "job_id": 77,
+    "night": "2026-06-16",
+    "filtercode": "zg",
+    "candidate_id": 983955,
+    "sep_arcsec": 0.24354480165351475,
+    "mag": 16.9532,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 16.154,
+  "campaign": "reval-sn-sn2026ejy",
+  "published": {
+   "rank": 2,
+   "ztf_id": "ZTF26aaiedvz",
+   "iau_name": "SN2026ejy",
+   "ra_deg": 242.501125,
+   "dec_deg": 0.705722,
+   "bts_peak_utc": "2026-06-14T06:43:12",
+   "bts_peak_mag": 16.1974,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026ejy",
+   "type": "SN II",
+   "redshift": "0.006",
+   "host": "NGC6070",
+   "discovery_utc": "2026-02-25 04:19:50.880",
+   "discovery_mag": "18.55"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026jfz",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "5/5 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.166,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.029,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/5",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "nights_recovered": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "candidate_ids": [
+   1027033,
+   1052402,
+   1043463,
+   1058817,
+   1068180
+  ],
+  "frames": {
+   "detected": 5
+  },
+  "per_frame": [
+   {
+    "job_id": 176,
+    "night": "2026-06-13",
+    "filtercode": "zi",
+    "candidate_id": 1027033,
+    "sep_arcsec": 0.3113444375905202,
+    "mag": 18.491,
+    "rb": 1.0
+   },
+   {
+    "job_id": 175,
+    "night": "2026-06-13",
+    "filtercode": "zr",
+    "candidate_id": 1052402,
+    "sep_arcsec": 0.38526307900969703,
+    "mag": 18.1813,
+    "rb": 0.9881311655044556
+   },
+   {
+    "job_id": 177,
+    "night": "2026-06-14",
+    "filtercode": "zi",
+    "candidate_id": 1043463,
+    "sep_arcsec": 0.11296600766130455,
+    "mag": 18.2674,
+    "rb": 1.0
+   },
+   {
+    "job_id": 178,
+    "night": "2026-06-14",
+    "filtercode": "zr",
+    "candidate_id": 1058817,
+    "sep_arcsec": 0.11537065955859893,
+    "mag": 18.2903,
+    "rb": 0.9780778884887695
+   },
+   {
+    "job_id": 179,
+    "night": "2026-06-15",
+    "filtercode": "zr",
+    "candidate_id": 1068180,
+    "sep_arcsec": 0.16622521762666229,
+    "mag": 18.535,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 18.181,
+  "campaign": "reval-sn-sn2026jfz",
+  "published": {
+   "rank": 19,
+   "ztf_id": "ZTF26aaskotz",
+   "iau_name": "SN2026jfz",
+   "ra_deg": 306.257292,
+   "dec_deg": -18.455306,
+   "bts_peak_utc": "2026-06-14T11:45:36",
+   "bts_peak_mag": 18.2104,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026jfz",
+   "type": "SN II",
+   "redshift": "0.023066",
+   "host": "PGC187197",
+   "discovery_utc": "2026-04-08 12:09:49.999",
+   "discovery_mag": "19.5206"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026nhq",
+  "tier": "confirmed",
+  "score": 75.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "5/5 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.208,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.204,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/5",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.022,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": false
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": false,
+    "value": 5,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-05-31",
+   "2026-06-01",
+   "2026-06-02"
+  ],
+  "nights_recovered": [
+   "2026-05-31",
+   "2026-06-01",
+   "2026-06-02"
+  ],
+  "candidate_ids": [
+   1087789,
+   1082803,
+   1075416,
+   1090687,
+   1094399
+  ],
+  "frames": {
+   "detected": 5
+  },
+  "per_frame": [
+   {
+    "job_id": 129,
+    "night": "2026-05-31",
+    "filtercode": "zr",
+    "candidate_id": 1087789,
+    "sep_arcsec": 0.20803073328331506,
+    "mag": 17.8244,
+    "rb": 0.5459078550338745
+   },
+   {
+    "job_id": 128,
+    "night": "2026-05-31",
+    "filtercode": "zr",
+    "candidate_id": 1082803,
+    "sep_arcsec": 0.5343055422995064,
+    "mag": 17.7295,
+    "rb": 0.022159958258271217
+   },
+   {
+    "job_id": 130,
+    "night": "2026-06-01",
+    "filtercode": "zi",
+    "candidate_id": 1075416,
+    "sep_arcsec": 0.24934712658851904,
+    "mag": 18.5777,
+    "rb": 0.0017701983451843262
+   },
+   {
+    "job_id": 131,
+    "night": "2026-06-01",
+    "filtercode": "zr",
+    "candidate_id": 1090687,
+    "sep_arcsec": 0.17019747741442323,
+    "mag": 17.6924,
+    "rb": 0.2990368604660034
+   },
+   {
+    "job_id": 132,
+    "night": "2026-06-02",
+    "filtercode": "zr",
+    "candidate_id": 1094399,
+    "sep_arcsec": 0.19221208865996875,
+    "mag": 17.9657,
+    "rb": 0.015324899926781654
+   }
+  ],
+  "brightest_mag": 17.692,
+  "campaign": "reval-sn-sn2026nhq",
+  "published": {
+   "rank": 11,
+   "ztf_id": "ZTF26aaxudmz",
+   "iau_name": "SN2026nhq",
+   "ra_deg": 5.162417,
+   "dec_deg": 10.353083,
+   "bts_peak_utc": "2026-06-01T11:16:48",
+   "bts_peak_mag": 17.8958,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026nhq",
+   "type": "SN Ia",
+   "redshift": "0.045",
+   "host": "SDSS J002039.01+102111.4",
+   "discovery_utc": "2026-05-21 11:28:48.999",
+   "discovery_mag": "18.1607"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026nlu",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "4/4 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.269,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.35,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "4/4",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-12",
+   "2026-06-15",
+   "2026-06-16"
+  ],
+  "nights_recovered": [
+   "2026-06-12",
+   "2026-06-15",
+   "2026-06-16"
+  ],
+  "candidate_ids": [
+   1099567,
+   1100614,
+   1113492,
+   1107495
+  ],
+  "frames": {
+   "detected": 4
+  },
+  "per_frame": [
+   {
+    "job_id": 100,
+    "night": "2026-06-12",
+    "filtercode": "zg",
+    "candidate_id": 1099567,
+    "sep_arcsec": 0.28980594332089676,
+    "mag": 17.1281,
+    "rb": 1.0
+   },
+   {
+    "job_id": 102,
+    "night": "2026-06-15",
+    "filtercode": "zg",
+    "candidate_id": 1100614,
+    "sep_arcsec": 0.2617314560896797,
+    "mag": 17.3725,
+    "rb": 1.0
+   },
+   {
+    "job_id": 101,
+    "night": "2026-06-15",
+    "filtercode": "zr",
+    "candidate_id": 1113492,
+    "sep_arcsec": 0.14559271817953973,
+    "mag": 17.3722,
+    "rb": 1.0
+   },
+   {
+    "job_id": 103,
+    "night": "2026-06-16",
+    "filtercode": "zi",
+    "candidate_id": 1107495,
+    "sep_arcsec": 0.2766727019338124,
+    "mag": 17.7826,
+    "rb": 0.9998144507408142
+   }
+  ],
+  "brightest_mag": 17.128,
+  "campaign": "reval-sn-sn2026nlu",
+  "published": {
+   "rank": 6,
+   "ztf_id": "ZTF26aayhboi",
+   "iau_name": "SN2026nlu",
+   "ra_deg": 351.253917,
+   "dec_deg": 14.981778,
+   "bts_peak_utc": "2026-06-12T10:19:12",
+   "bts_peak_mag": 17.4781,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026nlu",
+   "type": "SN Ia",
+   "redshift": "0.0421",
+   "host": "PGC1472076",
+   "discovery_utc": "2026-05-23 11:25:12.999",
+   "discovery_mag": "19.5934"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026ofv",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "4/4 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.214,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.194,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "2/4",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-10",
+   "2026-06-11",
+   "2026-06-12"
+  ],
+  "nights_recovered": [
+   "2026-06-10",
+   "2026-06-11",
+   "2026-06-12"
+  ],
+  "candidate_ids": [
+   3114525,
+   3247982,
+   3238834,
+   3129018
+  ],
+  "frames": {
+   "detected": 4
+  },
+  "per_frame": [
+   {
+    "job_id": 235,
+    "night": "2026-06-10",
+    "filtercode": "zg",
+    "candidate_id": 3114525,
+    "sep_arcsec": 0.35913478995885745,
+    "mag": 18.1551,
+    "rb": 1.0
+   },
+   {
+    "job_id": 236,
+    "night": "2026-06-10",
+    "filtercode": "zr",
+    "candidate_id": 3247982,
+    "sep_arcsec": 0.20262894389237532,
+    "mag": 18.2833,
+    "rb": 1.0
+   },
+   {
+    "job_id": 237,
+    "night": "2026-06-11",
+    "filtercode": "zi",
+    "candidate_id": 3238834,
+    "sep_arcsec": 0.12273162308126996,
+    "mag": 18.4447,
+    "rb": 1.0
+   },
+   {
+    "job_id": 238,
+    "night": "2026-06-12",
+    "filtercode": "zg",
+    "candidate_id": 3129018,
+    "sep_arcsec": 0.22449601825823903,
+    "mag": 17.9822,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 17.982,
+  "campaign": "reval-sn-sn2026ofv",
+  "published": {
+   "rank": 18,
+   "ztf_id": "ZTF26aazplvq",
+   "iau_name": "SN2026ofv",
+   "ra_deg": 240.975875,
+   "dec_deg": -22.945056,
+   "bts_peak_utc": "2026-06-12T06:28:48",
+   "bts_peak_mag": 18.1759,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026ofv",
+   "type": "SN Ia-91T-like",
+   "redshift": "",
+   "host": "ESO516-006",
+   "discovery_utc": "2026-06-04 08:02:53.998",
+   "discovery_mag": "19.4176"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026ogm",
+  "tier": "confirmed",
+  "score": 87.5,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "7/7 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.141,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": 0.06,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "6/7",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": false,
+    "value": 5,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-16",
+   "2026-06-17",
+   "2026-06-18"
+  ],
+  "nights_recovered": [
+   "2026-06-16",
+   "2026-06-17",
+   "2026-06-18"
+  ],
+  "candidate_ids": [
+   1120740,
+   2425082,
+   1128195,
+   1135690,
+   1137445,
+   1115092,
+   1132778
+  ],
+  "frames": {
+   "detected": 7
+  },
+  "per_frame": [
+   {
+    "job_id": 152,
+    "night": "2026-06-16",
+    "filtercode": "zi",
+    "candidate_id": 1120740,
+    "sep_arcsec": 1.6059690013675612,
+    "mag": 18.5774,
+    "rb": 0.042554907500743866
+   },
+   {
+    "job_id": 154,
+    "night": "2026-06-17",
+    "filtercode": "zg",
+    "candidate_id": 2425082,
+    "sep_arcsec": 0.07769605386401895,
+    "mag": 18.0797,
+    "rb": 1.0
+   },
+   {
+    "job_id": 153,
+    "night": "2026-06-17",
+    "filtercode": "zi",
+    "candidate_id": 1128195,
+    "sep_arcsec": 1.3245691980070615,
+    "mag": 18.3726,
+    "rb": 0.9999998807907104
+   },
+   {
+    "job_id": 155,
+    "night": "2026-06-17",
+    "filtercode": "zr",
+    "candidate_id": 1135690,
+    "sep_arcsec": 0.14128747853822385,
+    "mag": 18.1559,
+    "rb": 1.0
+   },
+   {
+    "job_id": 158,
+    "night": "2026-06-18",
+    "filtercode": "zr",
+    "candidate_id": 1137445,
+    "sep_arcsec": 0.11017492079898407,
+    "mag": 18.0143,
+    "rb": 1.0
+   },
+   {
+    "job_id": 157,
+    "night": "2026-06-18",
+    "filtercode": "zg",
+    "candidate_id": 1115092,
+    "sep_arcsec": 0.10851788874306029,
+    "mag": 17.9512,
+    "rb": 1.0
+   },
+   {
+    "job_id": 156,
+    "night": "2026-06-18",
+    "filtercode": "zi",
+    "candidate_id": 1132778,
+    "sep_arcsec": 0.25049301128894197,
+    "mag": 18.8062,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 18.014,
+  "campaign": "reval-sn-sn2026ogm",
+  "published": {
+   "rank": 14,
+   "ztf_id": "ZTF26aazqoiv",
+   "iau_name": "SN2026ogm",
+   "ra_deg": 341.558333,
+   "dec_deg": 3.997639,
+   "bts_peak_utc": "2026-06-17T11:02:24",
+   "bts_peak_mag": 17.9536,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026ogm",
+   "type": "SN Ia",
+   "redshift": "0.059",
+   "host": "PGC1261964",
+   "discovery_utc": "2026-06-04 10:14:58.001",
+   "discovery_mag": "18.9981"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026ohw",
+  "tier": "confirmed",
+  "score": 87.5,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "10/10 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.4,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.15,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "10/10",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": false,
+    "value": 10,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "nights_recovered": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "candidate_ids": [
+   1226164,
+   1185950,
+   1235346,
+   1246053,
+   1202191,
+   1219259,
+   1146880,
+   1161695,
+   1170290,
+   1257426
+  ],
+  "frames": {
+   "detected": 10
+  },
+  "per_frame": [
+   {
+    "job_id": 134,
+    "night": "2026-06-13",
+    "filtercode": "zr",
+    "candidate_id": 1226164,
+    "sep_arcsec": 0.3652239347483507,
+    "mag": 17.7976,
+    "rb": 1.0
+   },
+   {
+    "job_id": 133,
+    "night": "2026-06-13",
+    "filtercode": "zi",
+    "candidate_id": 1185950,
+    "sep_arcsec": 0.7383428790156246,
+    "mag": 18.7453,
+    "rb": 1.0
+   },
+   {
+    "job_id": 135,
+    "night": "2026-06-14",
+    "filtercode": "zr",
+    "candidate_id": 1235346,
+    "sep_arcsec": 0.7001773138228482,
+    "mag": 17.771,
+    "rb": 1.0
+   },
+   {
+    "job_id": 137,
+    "night": "2026-06-14",
+    "filtercode": "zr",
+    "candidate_id": 1246053,
+    "sep_arcsec": 0.3031252443540051,
+    "mag": 17.9952,
+    "rb": 1.0
+   },
+   {
+    "job_id": 139,
+    "night": "2026-06-14",
+    "filtercode": "zi",
+    "candidate_id": 1202191,
+    "sep_arcsec": 0.3189640933642901,
+    "mag": 18.8533,
+    "rb": 1.0
+   },
+   {
+    "job_id": 140,
+    "night": "2026-06-14",
+    "filtercode": "zi",
+    "candidate_id": 1219259,
+    "sep_arcsec": 0.4544799166724094,
+    "mag": 18.6757,
+    "rb": 0.00017938987002708018
+   },
+   {
+    "job_id": 136,
+    "night": "2026-06-14",
+    "filtercode": "zg",
+    "candidate_id": 1146880,
+    "sep_arcsec": 0.15554185290287803,
+    "mag": 17.7658,
+    "rb": 1.0
+   },
+   {
+    "job_id": 138,
+    "night": "2026-06-14",
+    "filtercode": "zg",
+    "candidate_id": 1161695,
+    "sep_arcsec": 0.5848367790644435,
+    "mag": 17.892,
+    "rb": 1.0
+   },
+   {
+    "job_id": 141,
+    "night": "2026-06-15",
+    "filtercode": "zg",
+    "candidate_id": 1170290,
+    "sep_arcsec": 0.43501209391343465,
+    "mag": 17.7589,
+    "rb": 1.0
+   },
+   {
+    "job_id": 142,
+    "night": "2026-06-15",
+    "filtercode": "zr",
+    "candidate_id": 1257426,
+    "sep_arcsec": 0.36453477683878205,
+    "mag": 17.8092,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 17.759,
+  "campaign": "reval-sn-sn2026ohw",
+  "published": {
+   "rank": 12,
+   "ztf_id": "ZTF25aboeejj",
+   "iau_name": "SN2026ohw",
+   "ra_deg": 337.159417,
+   "dec_deg": 0.265861,
+   "bts_peak_utc": "2026-06-14T10:48:00",
+   "bts_peak_mag": 17.9093,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026ohw",
+   "type": "SN Ia",
+   "redshift": "0.05847534",
+   "host": null,
+   "discovery_utc": "2026-06-04 10:10:53.999",
+   "discovery_mag": "19.2163"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026omv",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "7/7 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.255,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": 0.056,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "6/7",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-19",
+   "2026-06-21",
+   "2026-06-23"
+  ],
+  "nights_recovered": [
+   "2026-06-19",
+   "2026-06-21",
+   "2026-06-23"
+  ],
+  "candidate_ids": [
+   1262514,
+   1260268,
+   1308274,
+   1318486,
+   1274925,
+   1294813,
+   1328510
+  ],
+  "frames": {
+   "detected": 7
+  },
+  "per_frame": [
+   {
+    "job_id": 85,
+    "night": "2026-06-19",
+    "filtercode": "zi",
+    "candidate_id": 1262514,
+    "sep_arcsec": 0.1849146694432955,
+    "mag": 17.0264,
+    "rb": 1.0
+   },
+   {
+    "job_id": 87,
+    "night": "2026-06-19",
+    "filtercode": "zg",
+    "candidate_id": 1260268,
+    "sep_arcsec": 0.40908674768772063,
+    "mag": 17.2395,
+    "rb": 1.0
+   },
+   {
+    "job_id": 86,
+    "night": "2026-06-19",
+    "filtercode": "zr",
+    "candidate_id": 1308274,
+    "sep_arcsec": 0.2547257161362611,
+    "mag": 16.9401,
+    "rb": 1.0
+   },
+   {
+    "job_id": 89,
+    "night": "2026-06-21",
+    "filtercode": "zr",
+    "candidate_id": 1318486,
+    "sep_arcsec": 0.30217603022256756,
+    "mag": 16.8702,
+    "rb": 1.0
+   },
+   {
+    "job_id": 88,
+    "night": "2026-06-21",
+    "filtercode": "zi",
+    "candidate_id": 1274925,
+    "sep_arcsec": 0.2940672652339159,
+    "mag": 17.0238,
+    "rb": 1.0
+   },
+   {
+    "job_id": 90,
+    "night": "2026-06-23",
+    "filtercode": "zi",
+    "candidate_id": 1294813,
+    "sep_arcsec": 0.04298608242432388,
+    "mag": 17.0059,
+    "rb": 1.0
+   },
+   {
+    "job_id": 91,
+    "night": "2026-06-23",
+    "filtercode": "zr",
+    "candidate_id": 1328510,
+    "sep_arcsec": 0.09496818926244895,
+    "mag": 16.8071,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 16.807,
+  "campaign": "reval-sn-sn2026omv",
+  "published": {
+   "rank": 4,
+   "ztf_id": "ZTF26abahbox",
+   "iau_name": "SN2026omv",
+   "ra_deg": 312.028625,
+   "dec_deg": -8.501694,
+   "bts_peak_utc": "2026-06-23T11:45:36",
+   "bts_peak_mag": 16.7512,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026omv",
+   "type": "SN Ia",
+   "redshift": "0.020127",
+   "host": "PGC162657",
+   "discovery_utc": "2026-06-07 09:13:26.000",
+   "discovery_mag": "18.7477"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026ori",
+  "tier": "confirmed",
+  "score": 75.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "6/6 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.29,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.259,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": false,
+    "value": "2/6",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": false
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-10",
+   "2026-06-12",
+   "2026-06-14"
+  ],
+  "nights_recovered": [
+   "2026-06-10",
+   "2026-06-12",
+   "2026-06-14"
+  ],
+  "candidate_ids": [
+   1392384,
+   1335175,
+   1361448,
+   1342872,
+   1381737,
+   1351558
+  ],
+  "frames": {
+   "detected": 6
+  },
+  "per_frame": [
+   {
+    "job_id": 159,
+    "night": "2026-06-10",
+    "filtercode": "zr",
+    "candidate_id": 1392384,
+    "sep_arcsec": 0.2977630402257158,
+    "mag": 18.3371,
+    "rb": 3.8155118176064207e-08
+   },
+   {
+    "job_id": 160,
+    "night": "2026-06-10",
+    "filtercode": "zg",
+    "candidate_id": 1335175,
+    "sep_arcsec": 0.18384707399980102,
+    "mag": 17.8765,
+    "rb": 4.1605979106407176e-08
+   },
+   {
+    "job_id": 161,
+    "night": "2026-06-10",
+    "filtercode": "zi",
+    "candidate_id": 1361448,
+    "sep_arcsec": 0.42887278357499514,
+    "mag": 18.6986,
+    "rb": 2.847645191650372e-06
+   },
+   {
+    "job_id": 162,
+    "night": "2026-06-12",
+    "filtercode": "zg",
+    "candidate_id": 1342872,
+    "sep_arcsec": 0.17478008104667175,
+    "mag": 17.7995,
+    "rb": 1.2893726974994024e-08
+   },
+   {
+    "job_id": 164,
+    "night": "2026-06-14",
+    "filtercode": "zi",
+    "candidate_id": 1381737,
+    "sep_arcsec": 0.2822771211163454,
+    "mag": 19.1907,
+    "rb": 4.428621593888238e-07
+   },
+   {
+    "job_id": 163,
+    "night": "2026-06-14",
+    "filtercode": "zg",
+    "candidate_id": 1351558,
+    "sep_arcsec": 0.6100749737017049,
+    "mag": 17.8304,
+    "rb": 2.3134822946246913e-09
+   }
+  ],
+  "brightest_mag": 17.799,
+  "campaign": "reval-sn-sn2026ori",
+  "published": {
+   "rank": 15,
+   "ztf_id": "ZTF26aazqndj",
+   "iau_name": "SN2026ori",
+   "ra_deg": 335.989167,
+   "dec_deg": -15.950944,
+   "bts_peak_utc": "2026-06-12T10:19:12",
+   "bts_peak_mag": 18.0583,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026ori",
+   "type": "SN Ia",
+   "redshift": "0.069765",
+   "host": null,
+   "discovery_utc": "2026-06-08 08:10:45.120",
+   "discovery_mag": "18.404"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026ovp",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "9/9 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.327,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": 0.024,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/9",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-20",
+   "2026-06-21",
+   "2026-06-22"
+  ],
+  "nights_recovered": [
+   "2026-06-20",
+   "2026-06-21",
+   "2026-06-22"
+  ],
+  "candidate_ids": [
+   1467063,
+   1403232,
+   1430152,
+   1409390,
+   1482517,
+   1440966,
+   1418672,
+   1496534,
+   1455601
+  ],
+  "frames": {
+   "detected": 9
+  },
+  "per_frame": [
+   {
+    "job_id": 143,
+    "night": "2026-06-20",
+    "filtercode": "zr",
+    "candidate_id": 1467063,
+    "sep_arcsec": 0.3236968120385768,
+    "mag": 18.107,
+    "rb": 1.0
+   },
+   {
+    "job_id": 145,
+    "night": "2026-06-20",
+    "filtercode": "zg",
+    "candidate_id": 1403232,
+    "sep_arcsec": 0.5285991383148411,
+    "mag": 17.9873,
+    "rb": 1.0
+   },
+   {
+    "job_id": 144,
+    "night": "2026-06-20",
+    "filtercode": "zi",
+    "candidate_id": 1430152,
+    "sep_arcsec": 0.31664401196648473,
+    "mag": 18.7835,
+    "rb": 0.9999964237213135
+   },
+   {
+    "job_id": 148,
+    "night": "2026-06-21",
+    "filtercode": "zg",
+    "candidate_id": 1409390,
+    "sep_arcsec": 0.4968883380953989,
+    "mag": 17.9443,
+    "rb": 1.0
+   },
+   {
+    "job_id": 147,
+    "night": "2026-06-21",
+    "filtercode": "zr",
+    "candidate_id": 1482517,
+    "sep_arcsec": 0.33268922621736574,
+    "mag": 18.0929,
+    "rb": 1.0
+   },
+   {
+    "job_id": 146,
+    "night": "2026-06-21",
+    "filtercode": "zi",
+    "candidate_id": 1440966,
+    "sep_arcsec": 0.5137268768693601,
+    "mag": 18.8789,
+    "rb": 1.0
+   },
+   {
+    "job_id": 150,
+    "night": "2026-06-22",
+    "filtercode": "zg",
+    "candidate_id": 1418672,
+    "sep_arcsec": 0.2968475394303557,
+    "mag": 17.9595,
+    "rb": 1.0
+   },
+   {
+    "job_id": 151,
+    "night": "2026-06-22",
+    "filtercode": "zr",
+    "candidate_id": 1496534,
+    "sep_arcsec": 0.326761854466839,
+    "mag": 18.1577,
+    "rb": 1.0
+   },
+   {
+    "job_id": 149,
+    "night": "2026-06-22",
+    "filtercode": "zi",
+    "candidate_id": 1455601,
+    "sep_arcsec": 0.2646771848268921,
+    "mag": 18.9463,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 17.944,
+  "campaign": "reval-sn-sn2026ovp",
+  "published": {
+   "rank": 13,
+   "ztf_id": "ZTF26abaodln",
+   "iau_name": "SN2026ovp",
+   "ra_deg": 323.766125,
+   "dec_deg": 2.940056,
+   "bts_peak_utc": "2026-06-21T09:21:36",
+   "bts_peak_mag": 17.9199,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026ovp",
+   "type": "SN Ia",
+   "redshift": "0.07",
+   "host": null,
+   "discovery_utc": "2026-06-08 09:49:58.002",
+   "discovery_mag": "20.269"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026ovz",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "9/9 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.257,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.078,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/9",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "nights_recovered": [
+   "2026-06-13",
+   "2026-06-14",
+   "2026-06-15"
+  ],
+  "candidate_ids": [
+   889191,
+   883530,
+   886745,
+   898969,
+   894684,
+   904732,
+   910877,
+   911781,
+   909418
+  ],
+  "frames": {
+   "detected": 9
+  },
+  "per_frame": [
+   {
+    "job_id": 66,
+    "night": "2026-06-13",
+    "filtercode": "zr",
+    "candidate_id": 889191,
+    "sep_arcsec": 0.26398292676191004,
+    "mag": 15.5708,
+    "rb": 0.9999995231628418
+   },
+   {
+    "job_id": 64,
+    "night": "2026-06-13",
+    "filtercode": "zr",
+    "candidate_id": 883530,
+    "sep_arcsec": 0.27866159137885244,
+    "mag": 15.6491,
+    "rb": 1.0
+   },
+   {
+    "job_id": 65,
+    "night": "2026-06-13",
+    "filtercode": "zr",
+    "candidate_id": 886745,
+    "sep_arcsec": 0.1634340470061631,
+    "mag": 15.6471,
+    "rb": 1.0
+   },
+   {
+    "job_id": 68,
+    "night": "2026-06-14",
+    "filtercode": "zr",
+    "candidate_id": 898969,
+    "sep_arcsec": 0.20341837516264116,
+    "mag": 15.5518,
+    "rb": 1.0
+   },
+   {
+    "job_id": 67,
+    "night": "2026-06-14",
+    "filtercode": "zr",
+    "candidate_id": 894684,
+    "sep_arcsec": 0.31963415625871283,
+    "mag": 15.5672,
+    "rb": 1.0
+   },
+   {
+    "job_id": 69,
+    "night": "2026-06-14",
+    "filtercode": "zr",
+    "candidate_id": 904732,
+    "sep_arcsec": 0.2565786818953971,
+    "mag": 15.6104,
+    "rb": 1.0
+   },
+   {
+    "job_id": 71,
+    "night": "2026-06-15",
+    "filtercode": "zr",
+    "candidate_id": 910877,
+    "sep_arcsec": 0.16068321619984532,
+    "mag": 15.5383,
+    "rb": 1.0
+   },
+   {
+    "job_id": 72,
+    "night": "2026-06-15",
+    "filtercode": "zr",
+    "candidate_id": 911781,
+    "sep_arcsec": 0.3736148364982787,
+    "mag": 15.5699,
+    "rb": 1.0
+   },
+   {
+    "job_id": 70,
+    "night": "2026-06-15",
+    "filtercode": "zr",
+    "candidate_id": 909418,
+    "sep_arcsec": 0.20911052532253377,
+    "mag": 15.5692,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 15.538,
+  "campaign": "reval-sn-sn2026ovz",
+  "published": {
+   "rank": 1,
+   "ztf_id": "ZTF26abbazdw",
+   "iau_name": "SN2026ovz",
+   "ra_deg": 30.610875,
+   "dec_deg": 32.072667,
+   "bts_peak_utc": "2026-06-15T11:16:48",
+   "bts_peak_mag": 15.6159,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026ovz",
+   "type": "SN II",
+   "redshift": "0.017569",
+   "host": "NGC0789",
+   "discovery_utc": "2026-06-10 11:23:57.001",
+   "discovery_mag": "16.1125"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026qbu",
+  "tier": "confirmed",
+  "score": 87.5,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "8/8 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.217,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.141,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/8",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": false,
+    "value": 2,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-04",
+   "2026-07-05",
+   "2026-07-06"
+  ],
+  "nights_recovered": [
+   "2026-07-04",
+   "2026-07-05",
+   "2026-07-06"
+  ],
+  "candidate_ids": [
+   1573744,
+   1501455,
+   1541625,
+   1515914,
+   1584703,
+   1560076,
+   1523647,
+   1593628
+  ],
+  "frames": {
+   "detected": 8
+  },
+  "per_frame": [
+   {
+    "job_id": 92,
+    "night": "2026-07-04",
+    "filtercode": "zr",
+    "candidate_id": 1573744,
+    "sep_arcsec": 0.16995302959240757,
+    "mag": 16.9605,
+    "rb": 1.0
+   },
+   {
+    "job_id": 93,
+    "night": "2026-07-04",
+    "filtercode": "zg",
+    "candidate_id": 1501455,
+    "sep_arcsec": 0.1528706198998458,
+    "mag": 17.4432,
+    "rb": 1.0
+   },
+   {
+    "job_id": 94,
+    "night": "2026-07-05",
+    "filtercode": "zi",
+    "candidate_id": 1541625,
+    "sep_arcsec": 0.07794472240058714,
+    "mag": 17.1331,
+    "rb": 1.0
+   },
+   {
+    "job_id": 96,
+    "night": "2026-07-05",
+    "filtercode": "zg",
+    "candidate_id": 1515914,
+    "sep_arcsec": 1.2703011858405782,
+    "mag": 17.5799,
+    "rb": 1.0
+   },
+   {
+    "job_id": 95,
+    "night": "2026-07-05",
+    "filtercode": "zr",
+    "candidate_id": 1584703,
+    "sep_arcsec": 0.2225379505129091,
+    "mag": 16.9128,
+    "rb": 1.0
+   },
+   {
+    "job_id": 98,
+    "night": "2026-07-06",
+    "filtercode": "zi",
+    "candidate_id": 1560076,
+    "sep_arcsec": 0.2183334300153885,
+    "mag": 17.3003,
+    "rb": 0.999998927116394
+   },
+   {
+    "job_id": 99,
+    "night": "2026-07-06",
+    "filtercode": "zg",
+    "candidate_id": 1523647,
+    "sep_arcsec": 0.2165810392635377,
+    "mag": 17.6711,
+    "rb": 1.0
+   },
+   {
+    "job_id": 97,
+    "night": "2026-07-06",
+    "filtercode": "zr",
+    "candidate_id": 1593628,
+    "sep_arcsec": 0.5884318197714377,
+    "mag": 16.9047,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 16.905,
+  "campaign": "reval-sn-sn2026qbu",
+  "published": {
+   "rank": 5,
+   "ztf_id": "ZTF26abdukrq",
+   "iau_name": "SN2026qbu",
+   "ra_deg": 210.76925,
+   "dec_deg": 8.948028,
+   "bts_peak_utc": "2026-07-05T06:00:00",
+   "bts_peak_mag": 17.046,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026qbu",
+   "type": "SN Ia",
+   "redshift": "0.02",
+   "host": "PGC050048",
+   "discovery_utc": "2026-06-25 06:27:06.998",
+   "discovery_mag": "18.5459"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026qdd",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "8/8 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.266,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.382,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "4/8",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-09",
+   "2026-07-10",
+   "2026-07-11"
+  ],
+  "nights_recovered": [
+   "2026-07-09",
+   "2026-07-10",
+   "2026-07-11"
+  ],
+  "candidate_ids": [
+   1636763,
+   1665887,
+   1606962,
+   1620626,
+   1648899,
+   1681601,
+   1693091,
+   1625643
+  ],
+  "frames": {
+   "detected": 8
+  },
+  "per_frame": [
+   {
+    "job_id": 121,
+    "night": "2026-07-09",
+    "filtercode": "zi",
+    "candidate_id": 1636763,
+    "sep_arcsec": 0.5213599697170251,
+    "mag": 18.5706,
+    "rb": 0.11554452031850815
+   },
+   {
+    "job_id": 120,
+    "night": "2026-07-09",
+    "filtercode": "zr",
+    "candidate_id": 1665887,
+    "sep_arcsec": 0.2439762583185071,
+    "mag": 18.011,
+    "rb": 1.0
+   },
+   {
+    "job_id": 122,
+    "night": "2026-07-09",
+    "filtercode": "zg",
+    "candidate_id": 1606962,
+    "sep_arcsec": 0.1565347418437068,
+    "mag": 17.8151,
+    "rb": 1.0
+   },
+   {
+    "job_id": 125,
+    "night": "2026-07-10",
+    "filtercode": "zg",
+    "candidate_id": 1620626,
+    "sep_arcsec": 0.23260801315426088,
+    "mag": 17.771,
+    "rb": 1.0
+   },
+   {
+    "job_id": 123,
+    "night": "2026-07-10",
+    "filtercode": "zi",
+    "candidate_id": 1648899,
+    "sep_arcsec": 0.2903657510695327,
+    "mag": 18.804,
+    "rb": 0.07693226635456085
+   },
+   {
+    "job_id": 124,
+    "night": "2026-07-10",
+    "filtercode": "zr",
+    "candidate_id": 1681601,
+    "sep_arcsec": 0.19238664160975205,
+    "mag": 17.9914,
+    "rb": 1.0
+   },
+   {
+    "job_id": 126,
+    "night": "2026-07-11",
+    "filtercode": "zr",
+    "candidate_id": 1693091,
+    "sep_arcsec": 0.28801506587602316,
+    "mag": 18.0327,
+    "rb": 1.0
+   },
+   {
+    "job_id": 127,
+    "night": "2026-07-11",
+    "filtercode": "zg",
+    "candidate_id": 1625643,
+    "sep_arcsec": 0.295814233036281,
+    "mag": 17.3773,
+    "rb": 0.9999842643737793
+   }
+  ],
+  "brightest_mag": 17.377,
+  "campaign": "reval-sn-sn2026qdd",
+  "published": {
+   "rank": 10,
+   "ztf_id": "ZTF26abeccxr",
+   "iau_name": "SN2026qdd",
+   "ra_deg": 312.374917,
+   "dec_deg": -18.730333,
+   "bts_peak_utc": "2026-07-11T10:04:48",
+   "bts_peak_mag": 17.7589,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026qdd",
+   "type": "SN Ia",
+   "redshift": "0.0639776",
+   "host": null,
+   "discovery_utc": "2026-06-25 09:58:19.001",
+   "discovery_mag": "19.7176"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026qtn",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "7/7 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.301,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.317,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "4/7",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-11",
+   "2026-07-13",
+   "2026-07-15"
+  ],
+  "nights_recovered": [
+   "2026-07-11",
+   "2026-07-13",
+   "2026-07-15"
+  ],
+  "candidate_ids": [
+   1725006,
+   1747609,
+   1702500,
+   1765765,
+   1780671,
+   1713457,
+   1735291
+  ],
+  "frames": {
+   "detected": 7
+  },
+  "per_frame": [
+   {
+    "job_id": 78,
+    "night": "2026-07-11",
+    "filtercode": "zi",
+    "candidate_id": 1725006,
+    "sep_arcsec": 0.19626125715485393,
+    "mag": 17.635,
+    "rb": 1.0
+   },
+   {
+    "job_id": 79,
+    "night": "2026-07-11",
+    "filtercode": "zr",
+    "candidate_id": 1747609,
+    "sep_arcsec": 0.23604280260357183,
+    "mag": 16.8539,
+    "rb": 1.0
+   },
+   {
+    "job_id": 80,
+    "night": "2026-07-13",
+    "filtercode": "zg",
+    "candidate_id": 1702500,
+    "sep_arcsec": 0.3550704172198691,
+    "mag": 16.3756,
+    "rb": 1.0
+   },
+   {
+    "job_id": 81,
+    "night": "2026-07-13",
+    "filtercode": "zr",
+    "candidate_id": 1765765,
+    "sep_arcsec": 0.35407931681914745,
+    "mag": 16.6744,
+    "rb": 1.0
+   },
+   {
+    "job_id": 83,
+    "night": "2026-07-15",
+    "filtercode": "zr",
+    "candidate_id": 1780671,
+    "sep_arcsec": 0.1398435001879228,
+    "mag": 16.863,
+    "rb": 1.0
+   },
+   {
+    "job_id": 82,
+    "night": "2026-07-15",
+    "filtercode": "zg",
+    "candidate_id": 1713457,
+    "sep_arcsec": 0.30091512338039633,
+    "mag": 16.7307,
+    "rb": 1.0
+   },
+   {
+    "job_id": 84,
+    "night": "2026-07-15",
+    "filtercode": "zi",
+    "candidate_id": 1735291,
+    "sep_arcsec": 0.5122120172864718,
+    "mag": 17.5967,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 16.376,
+  "campaign": "reval-sn-sn2026qtn",
+  "published": {
+   "rank": 3,
+   "ztf_id": "ZTF26abemvlk",
+   "iau_name": "SN2026qtn",
+   "ra_deg": 351.6825,
+   "dec_deg": 4.710972,
+   "bts_peak_utc": "2026-07-13T10:33:36",
+   "bts_peak_mag": 16.6933,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026qtn",
+   "type": "SN Ia-91T-like",
+   "redshift": "0.035",
+   "host": "PGC2817364",
+   "discovery_utc": "2026-06-28 07:23:55.392",
+   "discovery_mag": "18.426"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026qtz",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "6/6 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.458,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.104,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "4/6",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-10",
+   "2026-07-11",
+   "2026-07-12"
+  ],
+  "nights_recovered": [
+   "2026-07-10",
+   "2026-07-11",
+   "2026-07-12"
+  ],
+  "candidate_ids": [
+   1784943,
+   1828822,
+   1797403,
+   1813840,
+   1810147,
+   1845654
+  ],
+  "frames": {
+   "detected": 6
+  },
+  "per_frame": [
+   {
+    "job_id": 114,
+    "night": "2026-07-10",
+    "filtercode": "zg",
+    "candidate_id": 1784943,
+    "sep_arcsec": 0.41843329038569116,
+    "mag": 17.7767,
+    "rb": 1.0
+   },
+   {
+    "job_id": 116,
+    "night": "2026-07-11",
+    "filtercode": "zr",
+    "candidate_id": 1828822,
+    "sep_arcsec": 0.505594259152406,
+    "mag": 17.5846,
+    "rb": 1.0
+   },
+   {
+    "job_id": 115,
+    "night": "2026-07-11",
+    "filtercode": "zg",
+    "candidate_id": 1797403,
+    "sep_arcsec": 0.4968824359775604,
+    "mag": 17.5878,
+    "rb": 1.0
+   },
+   {
+    "job_id": 117,
+    "night": "2026-07-11",
+    "filtercode": "zi",
+    "candidate_id": 1813840,
+    "sep_arcsec": 0.306960089449841,
+    "mag": 18.5529,
+    "rb": 0.9725277423858643
+   },
+   {
+    "job_id": 118,
+    "night": "2026-07-12",
+    "filtercode": "zg",
+    "candidate_id": 1810147,
+    "sep_arcsec": 0.401497127846592,
+    "mag": 17.6953,
+    "rb": 1.0
+   },
+   {
+    "job_id": 119,
+    "night": "2026-07-12",
+    "filtercode": "zr",
+    "candidate_id": 1845654,
+    "sep_arcsec": 0.5041524133621135,
+    "mag": 17.754,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 17.588,
+  "campaign": "reval-sn-sn2026qtz",
+  "published": {
+   "rank": 9,
+   "ztf_id": "ZTF26abekljt",
+   "iau_name": "SN2026qtz",
+   "ra_deg": 234.628667,
+   "dec_deg": 3.505389,
+   "bts_peak_utc": "2026-07-11T05:16:48",
+   "bts_peak_mag": 17.6917,
+   "bts_peak_filter": "g",
+   "tns_url": "https://www.wis-tns.org/object/2026qtz",
+   "type": "SN Ia",
+   "redshift": "0.043",
+   "host": null,
+   "discovery_utc": "2026-06-28 06:04:16.003",
+   "discovery_mag": "19.8214"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026reb",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "6/6 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.226,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.211,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "5/6",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-13",
+   "2026-07-14",
+   "2026-07-15"
+  ],
+  "nights_recovered": [
+   "2026-07-13",
+   "2026-07-14",
+   "2026-07-15"
+  ],
+  "candidate_ids": [
+   1854377,
+   1905978,
+   1878706,
+   1916045,
+   1863364,
+   1892994
+  ],
+  "frames": {
+   "detected": 6
+  },
+  "per_frame": [
+   {
+    "job_id": 165,
+    "night": "2026-07-13",
+    "filtercode": "zg",
+    "candidate_id": 1854377,
+    "sep_arcsec": 0.10219256511221463,
+    "mag": 18.2141,
+    "rb": 1.0
+   },
+   {
+    "job_id": 166,
+    "night": "2026-07-13",
+    "filtercode": "zr",
+    "candidate_id": 1905978,
+    "sep_arcsec": 0.0857905271922862,
+    "mag": 17.9992,
+    "rb": 1.0
+   },
+   {
+    "job_id": 167,
+    "night": "2026-07-14",
+    "filtercode": "zi",
+    "candidate_id": 1878706,
+    "sep_arcsec": 0.4598609939879708,
+    "mag": 17.9837,
+    "rb": 1.0
+   },
+   {
+    "job_id": 169,
+    "night": "2026-07-15",
+    "filtercode": "zr",
+    "candidate_id": 1916045,
+    "sep_arcsec": 1.0145564757034065,
+    "mag": 17.8481,
+    "rb": 1.0
+   },
+   {
+    "job_id": 168,
+    "night": "2026-07-15",
+    "filtercode": "zg",
+    "candidate_id": 1863364,
+    "sep_arcsec": 0.26167995852715875,
+    "mag": 18.1878,
+    "rb": 1.0
+   },
+   {
+    "job_id": 170,
+    "night": "2026-07-15",
+    "filtercode": "zi",
+    "candidate_id": 1892994,
+    "sep_arcsec": 0.1898314630339664,
+    "mag": 18.1207,
+    "rb": 1.0
+   }
+  ],
+  "brightest_mag": 17.848,
+  "campaign": "reval-sn-sn2026reb",
+  "published": {
+   "rank": 16,
+   "ztf_id": "ZTF26abenjab",
+   "iau_name": "SN2026reb",
+   "ra_deg": 2.489875,
+   "dec_deg": 0.099944,
+   "bts_peak_utc": "2026-07-13T11:02:24",
+   "bts_peak_mag": 18.0587,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026reb",
+   "type": "SN IIn",
+   "redshift": "0.055",
+   "host": "SDSS J000957.55+000602.0",
+   "discovery_utc": "2026-07-01 10:40:19.004",
+   "discovery_mag": "18.7482"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026rhk",
+  "tier": "confirmed",
+  "score": 75.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "5/6 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.368,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.062,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": false,
+    "value": "2/5",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": false
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-01",
+   "2026-07-03",
+   "2026-07-04"
+  ],
+  "nights_recovered": [
+   "2026-07-01",
+   "2026-07-03",
+   "2026-07-04"
+  ],
+  "candidate_ids": [
+   2426058,
+   1943400,
+   2438237,
+   2448606,
+   3146172
+  ],
+  "frames": {
+   "detected": 6
+  },
+  "per_frame": [
+   {
+    "job_id": 171,
+    "night": "2026-07-01",
+    "filtercode": "zi",
+    "candidate_id": 2426058,
+    "sep_arcsec": 0.6643207901452094,
+    "mag": 17.2485,
+    "rb": 5.887160897666277e-11
+   },
+   {
+    "job_id": 174,
+    "night": "2026-07-03",
+    "filtercode": "zr",
+    "candidate_id": 1943400,
+    "sep_arcsec": 0.295218506680948,
+    "mag": 18.1085,
+    "rb": 4.3345849132236935e-10
+   },
+   {
+    "job_id": 173,
+    "night": "2026-07-03",
+    "filtercode": "zg",
+    "candidate_id": null,
+    "sep_arcsec": null,
+    "mag": null,
+    "rb": null
+   },
+   {
+    "job_id": 172,
+    "night": "2026-07-03",
+    "filtercode": "zi",
+    "candidate_id": 2438237,
+    "sep_arcsec": 0.19568820709475732,
+    "mag": 18.4373,
+    "rb": 4.380058615745296e-15
+   },
+   {
+    "job_id": 234,
+    "night": "2026-07-04",
+    "filtercode": "zr",
+    "candidate_id": 2448606,
+    "sep_arcsec": 0.36821545640157977,
+    "mag": 18.0746,
+    "rb": 2.2198246713012182e-11
+   },
+   {
+    "job_id": 233,
+    "night": "2026-07-04",
+    "filtercode": "zi",
+    "candidate_id": 3146172,
+    "sep_arcsec": 0.6158504493071573,
+    "mag": 18.0784,
+    "rb": 1.6903501981382213e-13
+   }
+  ],
+  "brightest_mag": 18.075,
+  "campaign": "reval-sn-sn2026rhk",
+  "published": {
+   "rank": 17,
+   "ztf_id": "ZTF26abenfrj",
+   "iau_name": "SN2026rhk",
+   "ra_deg": 250.115542,
+   "dec_deg": 14.656917,
+   "bts_peak_utc": "2026-07-04T05:31:12",
+   "bts_peak_mag": 18.1372,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026rhk",
+   "type": "SN Ia",
+   "redshift": "0.052",
+   "host": null,
+   "discovery_utc": "2026-07-01 10:21:24.001",
+   "discovery_mag": "18.4238"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026rik",
+  "tier": "confirmed",
+  "score": 75.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "3/3 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.129,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.535,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": false,
+    "value": "1/3",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": false,
+    "value": 0.003,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": false
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-13",
+   "2026-07-14",
+   "2026-07-15"
+  ],
+  "nights_recovered": [
+   "2026-07-13",
+   "2026-07-14",
+   "2026-07-15"
+  ],
+  "candidate_ids": [
+   1949226,
+   1962806,
+   1970967
+  ],
+  "frames": {
+   "detected": 3
+  },
+  "per_frame": [
+   {
+    "job_id": 104,
+    "night": "2026-07-13",
+    "filtercode": "zr",
+    "candidate_id": 1949226,
+    "sep_arcsec": 0.21443835575470954,
+    "mag": 17.3347,
+    "rb": 3.0253868317231536e-05
+   },
+   {
+    "job_id": 105,
+    "night": "2026-07-14",
+    "filtercode": "zr",
+    "candidate_id": 1962806,
+    "sep_arcsec": 0.12942724644059245,
+    "mag": 16.953,
+    "rb": 0.9582419395446777
+   },
+   {
+    "job_id": 106,
+    "night": "2026-07-15",
+    "filtercode": "zr",
+    "candidate_id": 1970967,
+    "sep_arcsec": 0.07122715735798979,
+    "mag": 17.5461,
+    "rb": 0.0030804204288870096
+   }
+  ],
+  "brightest_mag": 16.953,
+  "campaign": "reval-sn-sn2026rik",
+  "published": {
+   "rank": 7,
+   "ztf_id": "ZTF26abetlox",
+   "iau_name": "SN2026rik",
+   "ra_deg": 41.976333,
+   "dec_deg": 36.700556,
+   "bts_peak_utc": "2026-07-13T11:31:12",
+   "bts_peak_mag": 17.4881,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026rik",
+   "type": "SN Ia",
+   "redshift": "0.05",
+   "host": null,
+   "discovery_utc": "2026-07-03 10:15:44.000",
+   "discovery_mag": "17.8788"
+  }
+ },
+ {
+  "kind": "sn",
+  "target": "SN2026uzr",
+  "tier": "confirmed",
+  "score": 100.0,
+  "checks": [
+   {
+    "check": "recovered",
+    "passed": true,
+    "value": "7/7 frames",
+    "rule": "detection within 2.0\" of the TNS position in >= 50% of processed frames"
+   },
+   {
+    "check": "astrometry",
+    "passed": true,
+    "value": 0.166,
+    "rule": "median offset to TNS <= 1.0\""
+   },
+   {
+    "check": "photometry_vs_peak",
+    "passed": true,
+    "value": -0.035,
+    "rule": "our brightest diff mag in the peak's band within 0.75 mag of the BTS peak"
+   },
+   {
+    "check": "passes_filters",
+    "passed": true,
+    "value": "7/7",
+    "rule": "H1 artefact filters keep >= half of its detections"
+   },
+   {
+    "check": "braai_real",
+    "passed": true,
+    "value": 1.0,
+    "rule": "median braai score >= 0.5"
+   },
+   {
+    "check": "persistent_fixed_position",
+    "passed": true,
+    "value": {
+     "nights": 3,
+     "stationary_flag": true
+    },
+    "rule": "at the same position on >= 2 nights, or proven stationary within a night"
+   },
+   {
+    "check": "not_a_star",
+    "passed": true,
+    "value": 0,
+    "rule": "no Gaia star at the position (a variable star would be one)"
+   },
+   {
+    "check": "not_a_moving_object",
+    "passed": true,
+    "value": 0,
+    "rule": "not cross-matched to a known asteroid"
+   }
+  ],
+  "nights_observable": [
+   "2026-07-27",
+   "2026-07-29",
+   "2026-07-30"
+  ],
+  "nights_recovered": [
+   "2026-07-27",
+   "2026-07-29",
+   "2026-07-30"
+  ],
+  "candidate_ids": [
+   2037900,
+   2006384,
+   2452343,
+   2051826,
+   2021809,
+   1990785,
+   2029423
+  ],
+  "frames": {
+   "detected": 7
+  },
+  "per_frame": [
+   {
+    "job_id": 108,
+    "night": "2026-07-27",
+    "filtercode": "zr",
+    "candidate_id": 2037900,
+    "sep_arcsec": 0.12075769270093879,
+    "mag": 17.5508,
+    "rb": 1.0
+   },
+   {
+    "job_id": 109,
+    "night": "2026-07-27",
+    "filtercode": "zi",
+    "candidate_id": 2006384,
+    "sep_arcsec": 0.14343562080427985,
+    "mag": 17.8968,
+    "rb": 0.9999998807907104
+   },
+   {
+    "job_id": 107,
+    "night": "2026-07-27",
+    "filtercode": "zg",
+    "candidate_id": 2452343,
+    "sep_arcsec": 0.1657450042507918,
+    "mag": 17.7897,
+    "rb": 1.0
+   },
+   {
+    "job_id": 110,
+    "night": "2026-07-29",
+    "filtercode": "zr",
+    "candidate_id": 2051826,
+    "sep_arcsec": 0.14218139752780612,
+    "mag": 17.5197,
+    "rb": 1.0
+   },
+   {
+    "job_id": 111,
+    "night": "2026-07-29",
+    "filtercode": "zi",
+    "candidate_id": 2021809,
+    "sep_arcsec": 1.0692635980081036,
+    "mag": 17.7657,
+    "rb": 0.0013171302853152156
+   },
+   {
+    "job_id": 112,
+    "night": "2026-07-29",
+    "filtercode": "zg",
+    "candidate_id": 1990785,
+    "sep_arcsec": 0.19074271775293455,
+    "mag": 17.6731,
+    "rb": 1.0
+   },
+   {
+    "job_id": 113,
+    "night": "2026-07-30",
+    "filtercode": "zi",
+    "candidate_id": 2029423,
+    "sep_arcsec": 0.6944550625359687,
+    "mag": 17.8911,
+    "rb": 0.9999991655349731
+   }
+  ],
+  "brightest_mag": 17.52,
+  "campaign": "reval-sn-sn2026uzr",
+  "published": {
+   "rank": 8,
+   "ztf_id": "ZTF26abhmoum",
+   "iau_name": "SN2026uzr",
+   "ra_deg": 29.352708,
+   "dec_deg": 29.462917,
+   "bts_peak_utc": "2026-07-29T08:52:48",
+   "bts_peak_mag": 17.5548,
+   "bts_peak_filter": "r",
+   "tns_url": "https://www.wis-tns.org/object/2026uzr",
+   "type": "SN Ia",
+   "redshift": "0.043",
+   "host": "PGC007356",
+   "discovery_utc": "2026-07-16 10:23:32.004",
+   "discovery_mag": "19.8094"
+  }
+ }
+]

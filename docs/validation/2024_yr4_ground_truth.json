@@ -1,0 +1,32 @@
+{
+  "designation": "2024 YR4",
+  "notes": "NEO with a temporarily elevated (later ruled out after follow-up astrometry) Earth-impact probability in late 2024/early 2025 - a genuinely newsworthy recent case, not an arbitrary pick.",
+  "source": "MPC Observations API (https://data.minorplanetcenter.net/api/get-obs), OBS80 format, queried 2026-10-30",
+  "patch_id": "yr4-2024-validation",
+  "field": 415,
+  "ccdid": 16,
+  "qid": 1,
+  "observations": [
+    {
+      "mjd": 60671.421285,
+      "ra_deg": 132.984067,
+      "dec_deg": 0.507861,
+      "mag": 16.87,
+      "band": "i",
+      "filtercode": "zi",
+      "obscode": "I41",
+      "obs80_line": "     K24Y04R ZC2024 12 27.42128508 51 56.176+00 30 28.30         16.87iU~8eeHI41"
+    },
+    {
+      "mjd": 60671.421632,
+      "ra_deg": 132.981604,
+      "dec_deg": 0.509200,
+      "mag": 16.87,
+      "band": "i",
+      "filtercode": "zi",
+      "obscode": "I41",
+      "obs80_line": "     K24Y04R ZC2024 12 27.42163208 51 55.585+00 30 33.12         16.87iU~8eeHI41"
+    }
+  ],
+  "caveat": "These are the ONLY two ZTF (I41) astrometric observations in 2024 YR4's entire MPC record - other nights in the downloaded 13-frame set (same field/ccdid/qid, 2024-12-20 through 2025-01-04) are real ZTF frames at the same fixed survey pointing, but do NOT have a corresponding MPC-confirmed ZTF detection (other observatories covered those nights instead). Only the 2024-12-27 observations above are claimed as ground truth."
+}

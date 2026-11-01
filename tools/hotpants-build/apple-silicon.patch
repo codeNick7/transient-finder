@@ -1,0 +1,111 @@
+diff --git a/Makefile b/Makefile
+index 7e86f33..03244b6 100644
+--- a/Makefile
++++ b/Makefile
+@@ -4,8 +4,8 @@
+ # THE STANDARD PLACES
+ # 
+ 
+-CFITSIOINCDIR =  ../../cfitsio/include
+-LIBDIR        =  ../../cfitsio/lib
++CFITSIOINCDIR = /opt/homebrew/opt/cfitsio/include
++LIBDIR        = /opt/homebrew/opt/cfitsio/lib
+ 
+ #
+ #
+@@ -20,14 +20,14 @@ LIBDIR        =  ../../cfitsio/lib
+ # LIBS  = -L$(LIBDIR) -lm -lcfitsio -lefence
+ 
+ # for profiling with gprof
+-# COPTS = -pg -fprofile-arcs -funroll-loops -O3 -ansi -pedantic-errors -Wall -I$(CFITSIOINCDIR) 
++# COPTS = -pg -fprofile-arcs -funroll-loops -O3 -ansi -Wno-error=strict-prototypes -Wall -I$(CFITSIOINCDIR) 
+ 
+ # for gdbugging
+-#COPTS = -g3 -funroll-loops -O3 -ansi -pedantic-errors -Wall -I$(CFITSIOINCDIR) 
++#COPTS = -g3 -funroll-loops -O3 -ansi -Wno-error=strict-prototypes -Wall -I$(CFITSIOINCDIR) 
+ 
+ # standard usage
+ # recently added -std=c99 after a bug report
+-COPTS = -funroll-loops -O3 -ansi -std=c99 -pedantic-errors -Wall -I$(CFITSIOINCDIR) -D_GNU_SOURCE
++COPTS = -funroll-loops -O3 -ansi -std=c99 -Wno-error=strict-prototypes -Wall -I$(CFITSIOINCDIR) -D_GNU_SOURCE
+ LIBS  = -L$(LIBDIR) -lm -lcfitsio
+ 
+ # compiler
+diff --git a/alard.c b/alard.c
+index 2467b9f..ed22731 100644
+--- a/alard.c
++++ b/alard.c
+@@ -1,7 +1,7 @@
+ #include<stdio.h>
+ #include<string.h>
+ #include<math.h>
+-#include<malloc.h>
++#include<stdlib.h>
+ #include<stdlib.h>
+ #include<fitsio.h>
+ 
+diff --git a/extractkern.c b/extractkern.c
+index 9857930..cc7ce2e 100644
+--- a/extractkern.c
++++ b/extractkern.c
+@@ -2,7 +2,7 @@
+ #include<string.h>
+ #include<strings.h>
+ #include<math.h>
+-#include<malloc.h>
++#include<stdlib.h>
+ #include<stdlib.h>
+ #include<fitsio.h>
+ 
+diff --git a/extractkernOnes.c b/extractkernOnes.c
+index d693fac..97da25f 100644
+--- a/extractkernOnes.c
++++ b/extractkernOnes.c
+@@ -2,7 +2,7 @@
+ #include<string.h>
+ #include<strings.h>
+ #include<math.h>
+-#include<malloc.h>
++#include<stdlib.h>
+ #include<stdlib.h>
+ #include<fitsio.h>
+ 
+diff --git a/functions.c b/functions.c
+index 1dab79c..dec1b19 100644
+--- a/functions.c
++++ b/functions.c
+@@ -1,7 +1,7 @@
+ #include<stdio.h>
+ #include<string.h>
+ #include<math.h>
+-#include<malloc.h>
++#include<stdlib.h>
+ #include<stdlib.h>
+ #include<fitsio.h>
+ #include<ctype.h>
+diff --git a/main.c b/main.c
+index 2d8d44c..855088b 100644
+--- a/main.c
++++ b/main.c
+@@ -1,7 +1,7 @@
+ #include<stdio.h>
+ #include<string.h>
+ #include<math.h>
+-#include<malloc.h>
++#include<stdlib.h>
+ #include<stdlib.h>
+ #include<fitsio.h>
+ #include<ctype.h>
+diff --git a/maskim.c b/maskim.c
+index e5c25a2..6d76f2d 100644
+--- a/maskim.c
++++ b/maskim.c
+@@ -3,7 +3,7 @@
+ #include<string.h>
+ #include<strings.h>
+ #include<math.h>
+-#include<malloc.h>
++#include<stdlib.h>
+ #include<stdlib.h>
+ #include<fitsio.h>
+ 

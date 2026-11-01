@@ -1,0 +1,53 @@
+# Transient-finder — pinned direct dependencies, verified working together on this machine
+# (Apple Silicon macOS, Python 3.12) as of 2026-10-30. Install into the project's .venv only:
+#   .venv/bin/pip install -r requirements.txt
+#
+# Do not let an unpinned reinstall silently resolve to different versions — see the
+# tensorflow/tensorflow-metal pin below for why this already bit us once.
+
+# --- ML / classifier stack (braai primary, MeerCRAB fallback) ---
+# HARD PIN, do not bump without re-verifying tensorflow-metal compatibility first:
+# tensorflow-metal 1.2.0 fails to even import against tensorflow>=2.20 (dlopen error,
+# ABI mismatch — the Metal plugin hasn't caught up). Confirmed working range is 2.17-2.19.
+# tf-keras's own version must match tensorflow's.
+tensorflow==2.19.1
+tf-keras==2.19.0
+tensorflow-metal==1.2.0       # Apple Silicon GPU plugin; optional (CPU alone is fast enough
+                               # for braai's 312K-param model) but keep installed + pinned
+h5py==3.14.0                  # legacy HDF5 weight loading for braai/MeerCRAB
+
+# --- classical detection / linking / scoring ---
+digest2==2.8.2                 # NEO-likelihood tracklet scorer (Smithsonian/mpc-public)
+find-asteroids==0.1.3          # cross-night linker — see docs/plan Phase 3 re: mandatory
+                                # pre-flight memory sizing before every real invocation
+reproject==0.21.0              # WCS alignment for reference-template build (replaces SWarp)
+astroscrappy==1.3.0            # L.A.Cosmic cosmic-ray detection (van Dokkum 2001), BSD-3 — H1 filter
+scikit-image==0.26.0           # probabilistic Hough line transform for satellite streaks (section S), BSD-3
+
+# --- data ingestion (Phase 1) ---
+alerce==2.3.1                  # ALeRCE ZTF broker client — cone search / object discovery
+requests==2.34.2               # IRSA HTTP metadata query + FITS download
+PyYAML==6.0.3                  # config/project_config.yaml loading
+
+# --- cross-referencing (Phase 6) ---
+astroquery==0.4.11             # SkyBoT (asteroids/comets) + Gaia DR3 (stars) cone search
+skyfield==1.55                 # CelesTrak TLE propagation (satellites)
+
+# --- dashboard (Phase 7) ---
+streamlit==1.66.1               # review dashboard: progress view + candidate gallery + approve/
+                                 # reject (the fine-tuning labeling mechanism, per docs/research)
+streamlit-autorefresh==1.0.1    # live-updating progress view
+pillow==13.0.0                   # candidate-position circle marker on tracklet progression
+                                  # images (already a transitive dep via streamlit/matplotlib/
+                                  # reproject, now a direct one too)
+
+# --- scientific stack (pulled transitively by the above but pinned explicitly for stability) ---
+astropy==8.0.2
+numpy==2.1.3
+scipy==1.18.1
+scikit-learn==1.9.1
+numba==0.68.1
+llvmlite==0.50.0
+joblib==1.6.0
+lxml==6.1.3
+mcd-regression==0.1.1          # find-asteroids dependency

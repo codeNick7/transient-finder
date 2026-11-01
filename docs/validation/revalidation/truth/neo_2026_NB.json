@@ -1,0 +1,31 @@
+{
+ "object": "2026 NB",
+ "source": "https://data.minorplanetcenter.net/api/get-obs OBS80, obscode I41 only",
+ "retrieved_utc": "2026-11-01T06:56:06",
+ "nights": [
+  "2026-07-03"
+ ],
+ "n_observations": 2,
+ "observations": [
+  {
+   "utc": "2026-07-03T07:23:07.008",
+   "mjd": 61224.30772,
+   "ra_deg": 282.218596,
+   "dec_deg": 38.028353,
+   "mag": 19.98,
+   "band": "r",
+   "obscode": "I41",
+   "obs80": "     K26N00B 0C2026 07 03.30772018 48 52.463+38 01 42.07         19.98rUEN010I41"
+  },
+  {
+   "utc": "2026-07-03T08:17:19.363",
+   "mjd": 61224.345363,
+   "ra_deg": 282.2278,
+   "dec_deg": 37.956722,
+   "mag": 21.02,
+   "band": "g",
+   "obscode": "I41",
+   "obs80": "     K26N00B 0C2026 07 03.34536318 48 54.672+37 57 24.20         21.02gUEN010I41"
+  }
+ ]
+}

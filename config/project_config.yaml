@@ -1,0 +1,248 @@
+# Transient-finder project configuration
+# Decided 2026-10-30 — see docs/plan/implementation_plan.md and docs/research/transient_hunter_plan.md
+# for the reasoning behind each value. Edit values here, not in code, when tuning.
+
+database:
+  # SQLite job/candidate store. Internal disk (not raw_data_root) — small, needs to survive
+  # external-drive unmount/disconnect. Relative to repo root.
+  path: data/transient_finder.db
+
+storage:
+  # Raw FITS/cutouts/difference images (~40-80 MB per frame): put this on a disk with room, set
+  # in config/local.yaml (git-ignored, merged over this file), e.g.
+  #   storage: {raw_data_root: /Volumes/BigDisk/transient-finder-raw}
+  # A relative path is relative to the repository. If an absolute path is unmounted the pipeline
+  # fails loudly - it never falls back to another disk.
+  raw_data_root: raw
+
+  # Default retention window for raw FITS/cutouts/difference images. Approved candidates'
+  # metadata (SQLite rows) is kept forever regardless of this setting — only the large binary
+  # files on disk are subject to retention.
+  retention_days: 30
+
+  # Pre-flight free-space guard (mirrors the find-asteroids memory pre-flight check pattern) —
+  # refuse to start a new download/write once free space on raw_data_root drops below this,
+  # rather than silently filling the drive.
+  min_free_space_gb: 20
+
+cross_reference:
+  # SkyBoT SEARCH radius is deliberately wide, separate from the MATCH threshold — real finding
+  # (docs/plan Phase 6, using 2024 YR4 as ground truth): a fast/close-approach NEO's true
+  # position can differ from SkyBoT's ephemeris prediction by ~250" (real orbit-fit residual
+  # during close approach, not a bug) - a fixed 3" search would have missed it entirely.
+  skybot_search_radius_arcsec: 300
+  # Matching radii for candidate -> known-object cross-referencing (docs/research §5a).
+  # Not guessed: SkyBoT/Gaia figure adopts ZTF's own published alert-stream convention
+  # (Masci 2018, 3" match radius); TLE figure is a conservative ceiling over published
+  # measured LEO TLE propagation errors (~2-tens of arcmin).
+  skybot_match_radius_arcsec: 3
+  gaia_radius_arcsec: 3
+  # Gaia positions are J2016.0; a high-proper-motion star can DRIFT into the match circle by the
+  # frame's epoch (amendment T3). The query radius is widened by this rate x |epoch - 2016| so it
+  # is still retrieved, then every star is propagated to the frame epoch before matching.
+  # 10.4"/yr ~ Barnard's star, the largest known stellar proper motion.
+  gaia_max_proper_motion_arcsec_per_yr: 10.4
+  tle_radius_arcmin: 10
+  # --- A7 batched cross-referencing (transient_finder/crossref/batch.py) ---
+  # SkyBoT positions are 2-6" off for well-known objects (A5) -> 10" (A5 recall 97.8% at 10"), not 3".
+  known_object_match_radius_arcsec: 10
+  # motion agreement for known_asteroid: tracklet |dv| <= n_sigma * hypot(our sigma_v, frac x speed);
+  # measured SkyBoT-vs-tracklet agreement 0.2-1.1% (Phaethon, Philippina, 1999 XG134)
+  motion_n_sigma: 5
+  skybot_rate_frac_error: 0.01
+  # trails (180-deg ambiguous): axis error 1.4 deg median / 7.3 p90 (H5 injection)
+  trail_max_angle_deg: 10
+  trail_max_rate_frac: 0.25
+  obscode: "I41"
+  # Palomar Observatory's real geodetic position (docs/plan Phase 6) - used as the SkyBoT
+  # `location` and the TLE/skyfield observer site. Verified against USGS GPS station PMOB,
+  # Wikipedia, and Caltech's own operational laser-guide-star reference (used here as most
+  # directly authoritative).
+  observer:
+    lat_deg: 33.35619
+    lon_deg: -116.86464
+    elevation_m: 1675.18
+
+celestrak:
+  tle_cache_path: data/celestrak_tle_cache.json
+  # Hard CelesTrak rate-limit rule (docs/research §5): >1 request per window on the bulk
+  # endpoint returns HTTP 403, >50 errors in 2 hours gets the IP firewalled. Enforced in code
+  # (transient_finder/crossref/tle_client.py), not just documented here.
+  min_refresh_hours: 2
+
+satellites:
+  # Timeline rule (amendment T3): an orbital element set is used only for observations within
+  # this many days of its own epoch; otherwise the satellite check is "not_applicable". PROVISIONAL
+  # (3 days, approved as a proposal in the amendment) - to be justified from published SGP4
+  # error-growth figures in amendment step S1 before satellite identification relies on it.
+  # JUSTIFIED (S1, 2026-10-31): SGP4+TLE error ~1-3 km at element epoch, growing ~1 km/day (Levit &
+  # Marshall 2011, Adv. Space Res. 47:1107, arXiv:1002.2277) -> <= ~6 km at 3 days, almost all along-track.
+  max_tle_age_days: 3
+  # S5 identification of streaks (transient_finder/streaks/identify.py). Along-track error only slides a
+  # satellite along its own path (6 km ~ 1 s of LEO motion): generous along-track slack, tight
+  # cross-track / direction tolerances (cross-track error ~1 km -> < 7' at >= 500 km range).
+  along_track_slack_s: 60
+  max_cross_track_arcmin: 10.0
+  max_angle_diff_deg: 3.0
+  sample_s: 1.0
+
+find_asteroids:
+  # Mandatory pre-flight memory sizing gate (docs/plan Phase 3) — refuse to run
+  # find-asteroids.search() if the estimated Hough array would exceed this.
+  max_estimated_ram_gb: 2
+
+digest2:
+  obscode: "I41"   # Palomar Mountain--ZTF, confirmed against MPC's ObsCodes.html (Phase 0)
+  # MPC's historical NEOCP posting threshold on noid.NEO (docs/plan Phase 4) — this has
+  # reportedly drifted over time (ADES-format changes shifted some tracklets across it), so
+  # treat this as a starting point to revisit against real labeled tracklets, not gospel.
+  neo_score_threshold: 65
+
+quality:
+  # Frame-quality gate (amendment A3.3). Frames with ZTF's own reject bits are always refused
+  # (INFOBITS bit 25 = "likely unusable, e.g. clouds/moonlight"; bits 2,6,7,8,10,12-20 =
+  # ZTF-fatal - Explanatory Supplement §10.4). The two cuts below are PROJECT choices and are
+  # DISABLED (null) until the user picks values. Real data for reference (21 frames, 2026-10-30):
+  # seeing 1.5-5.4" (only job 20 > 5", which ZTF itself flags with bit 3), MAGLIM 19.2-21.8.
+  # Set 2026-10-31 (user approved) to ZTF's OWN thresholds, not invented ones: 5.0" = ZTF science
+  # INFOBITS bit 3 ("IMAGE SEEING (FWHM) is > 5.0\""), 17.5 = bits 4/5 ("MAGLIM ... is < 17.5 mag").
+  max_seeing_arcsec: 5.0
+  min_maglim: 17.5
+  # User decision 2026-10-31: a frame whose ONLY ZTF flag is bit 25 (photometric calibration
+  # unreliable) is used for astrometry; its photometry is marked unreliable. ZTF-fatal bits
+  # (2,6,7,8,10,12-20) still reject.
+  allow_bit25_for_astrometry: true
+  # User decision 2026-10-31: ZTF bit 26 (undefined in the Explanatory Supplement and cautionary
+  # notes) is treated like bit 25 "until we decide": astrometry only, photometry unreliable.
+  # Any OTHER undocumented bit is still refused.
+  allow_bit26_for_astrometry: true
+
+ingestion:
+  # Download attempts per job before it is marked 'failed' (amendment A3.1); each attempt
+  # already retries transient HTTP errors internally (transient_finder/retry.py).
+  max_attempts: 3
+
+detection:
+  # Hard limits on the external tools (amendment A4 incident 2026-10-31: HOTPANTS spun 8 h on one
+  # frame that takes ~6-12 s normally). On timeout the tool is killed and the job is marked error.
+  hotpants_timeout_s: 300
+  sextractor_timeout_s: 300
+
+filtering:
+  # Classical false-positive filters (amendment H1; transient_finder/filtering/filters.py).
+  # Remove a name from `enabled` to switch that filter off.
+  enabled: [edge, bad_pixels, sextractor_flags, low_snr, cosmic_ray, satellite_mask, satellite_streak,
+            dipole, too_sharp, bright_star, psf_shape]
+  # --- ZTF's own published values (Explanatory Supplement §9 alert-packet cuts) ---
+  min_snr: 5.0
+  max_nbad: 4
+  max_fwhm_px: 7.0
+  max_elong: 1.6          # above this an otherwise-clean source is a TRAIL candidate (H5), not rejected
+  # --- SExtractor FLAGS rejected: 4 saturated | 8 truncated | 16 | 32 corrupted | 64 | 128 overflow ---
+  sextractor_reject_flags: 252
+  # --- derived from our own pipeline ---
+  # HOTPANTS kernel footprint: half width 10 px (-r default), 14.1 px on the diagonal. Pixels closer
+  # than this to unusable data were convolved with a partial kernel (real leak: 2-12 px, H1 incident).
+  edge_margin_px: 15
+  max_cr_pixels: 0        # astroscrappy (L.A.Cosmic) cosmic-ray pixels allowed in the 3x3 core
+  # --- calibrated by injection into real difference images (scripts/calibrate_filters.py,
+  #     docs/validation/filter_calibration.json, 2026-10-31: 8,100 point sources + 2,700 trails in
+  #     all 54 frames). Each value keeps >= 99% of recovered genuine sources in EVERY campaign (the most
+  #     permissive per-campaign value; pooled values in brackets). ---
+  min_sumrat: 0.21        # [pooled 0.42; per campaign test-patch-1 0.21, yr4 0.46, Phaethon 0.60]
+  max_nneg: 13            # [pooled 11; 13 / 10 / 10]
+  min_fwhm_ratio: 0.475   # FWHM_IMAGE / seeing [pooled 0.80; 0.475 / 0.78 / 0.83]
+  max_trail_b_ratio: 1.79 # B_IMAGE / seeing sigma of injected trails [pooled 1.62; 1.79 / 1.63 / 1.37]
+  # Trail moment length / seeing above which an elongated source is a TRAIL: the 99th percentile for
+  # injected genuine POINT sources [pooled 2.01; test-patch-1 2.51, yr4 2.10, Phaethon 1.40].
+  # Real 2024 YR4 = 2.80. Shorter elongated sources stay point sources (not rejected).
+  min_trail_len_seeing: 2.5
+  # [[G_max, radius_arcsec], ...] around Gaia stars: where candidate density stays > 2x the frame
+  # background (scripts/measure_star_halos.py, docs/validation/star_halos.json, 54 frames, 30k stars),
+  # made monotonic (a brighter star never gets a smaller zone; raw G 8-9 = 20" from only 37 stars).
+  bright_star_radii: [[8, 60.0], [9, 40.0], [10, 40.0], [11, 13.0], [12, 13.0], [13, 10.0], [14, 4.0], [15, 4.0], [16, 4.0]]
+  bright_star_g_max: 16.0 # stars considered for exclusion zones
+  gaia_g_max: 21.0        # depth of the per-quadrant Gaia query (also used by A7 star matching)
+
+linking:
+  # Within-night constant-velocity linker (amendment A6.1; transient_finder/linking/intra_night.py).
+  v_min_deg_day: 0.05
+  v_max_deg_day: 2.0          # Phaethon itself moves 1.21 deg/day (A5) - the plan's 1 deg/day would miss it
+  # Per-position error: ~FWHM / (2.35 * S/N) = 0.3-0.35" at the S/N 5 cut in our worst seeing
+  # (measured for bright sources: Phaethon vs MPC 0.09" median, Gaia stars 0.13" scatter).
+  sigma_pos_arcsec: 0.35
+  n_sigma: 5.0
+  min_link_radius_arcsec: 1.0
+  min_points: 3
+  max_rms_arcsec: 1.0
+  r_stationary_arcsec: 1.5
+  # A6.3 measured (H2, 2026-10-31): braai as a per-DETECTION pre-filter would lose real detections
+  # (Phaethon on the bit 25+26 frames 49/52/53 scores ~0; faint 1999 XG134 ~0 everywhere) -> off.
+  braai_min: null
+  # ...but at TRACKLET level it separates: every real Phaethon/Philippina nightly tracklet has >= 2
+  # members with rb >= 0.5, none of 26 unmatched tracklets has one. Used as a review tier only.
+  tracklet_braai_real: 0.5
+  high_confidence_min_real: 2
+  cross_night:
+    max_gap_days: 3.0
+    n_sigma: 5.0
+    floor_arcsec: 5.0
+    # measured: Phaethon's on-sky rate changes 3.6-5.6"/h per day (MPC truth, Jan 2021); 30 = ~5x margin.
+    # Closer NEOs accelerate more - raise it for those searches.
+    max_accel_arcsec_h_per_day: 30.0
+
+trails:
+  # Trailed sources (amendment H5; transient_finder/trails/). Fragment merging along the axis:
+  corridor_seeing: 1.0        # |offset across the axis| <= 1 x seeing FWHM
+  gap_seeing: 1.5             # gap between fragments along the axis <= 1.5 x seeing
+  round_elong: 1.6            # fragments at or below ZTF's elongation cut may be round
+  max_angle_diff_deg: 20.0    # elongated fragments must share the axis
+  max_trail_px: 200.0         # search radius around each seed
+  aperture_fwhm: 2.0
+  # SExtractor's isophotal moments read trails ~6% short (injection, 20 real frames, 774 trails:
+  # measured/true median 0.95 single-fragment, 0.93 merged, 10-45 px; real YR4 0.94) -> x 1/0.94
+  length_correction: 1.064          # stadium aperture radius = 2 x seeing FWHM, aperture-corrected on the frame's PSF
+  # fragments flagged for these are never merged into a trail (artifacts, not signal)
+  exclude_reasons: [bad_pixels, cosmic_ray, satellite_mask, edge]
+
+streaks:
+  # Satellite / aircraft / meteor streaks (amendment S; transient_finder/streaks/detect.py) on the
+  # difference image. Values from the S0 comparison (scripts/compare_streak_detectors.py,
+  # docs/validation/streak_detector_comparison.json, 2026-10-31).
+  # Length floor: real satellites cross the quadrant; even a GEO satellite drifts ~15"/s = ~445 px in
+  # 30 s. Every false streak in the 12 clean frames was 100-148 px long (besides column artifacts).
+  # Anything >= 200 px in 30 s moves > 24,000"/h: never an asteroid (YR4's trail: 10 px -> H5).
+  min_length_px: 200          # of the MERGED streak
+  hough_min_segment_px: 100   # pieces: a faint streak breaks into shorter segments (job 31's upper third)
+  # threshold / blob extent from a sweep (injected recall, false streaks on 12 clean frames, and the
+  # real job-31 streak's recovered length): 2.5 / 15 -> 18/36, 0 false, job 31 3,139 px (whole frame);
+  # 3.0 / 25 lost job 31's fading half (1,117 px): faint streaks threshold into short dashes.
+  background_block_px: 32    # large-scale background removed first (job 34: corner gradient -> 68 false streaks)
+  threshold_sigma: 2.5
+  min_blob_extent_px: 15      # connected regions smaller than this are point sources, not streak pieces
+  angle_step_deg: 0.5
+  hough_threshold: 10
+  line_gap_px: 30
+  merge_angle_deg: 2.0
+  merge_offset_px: 10.0       # vs the line re-fitted through all merged pieces
+  profile_half_width_px: 30   # must exceed the widest line the width cut judges (4 x seeing ~ 14 px FWHM)
+  seed: 0                     # probabilistic Hough is random: fixed seed = reproducible
+  max_width_seeing: 4.0       # real streaks 1.4-3.7 x seeing; false broad structures 4.2-12
+  min_line_snr: null
+  axis_aligned_tol_deg: 0.5   # exactly row/column-aligned lines are detector artifacts
+  mask_half_width_seeing: 2.0 # S4: candidates within (width/2 + this x seeing) of a streak are on_streak
+  # bright-star artifacts (bleed columns, residual spikes): reject a streak with more than this fraction of
+  # its footprint on ZTF saturated/halo/ghost bits (dilated). Measured: real streaks 0.00 (9/9), test-patch-1
+  # bleed-column artifacts 0.69-0.95 (7/7).
+  max_star_artifact_fraction: 0.3
+  star_artifact_dilate_px: 10
+
+pipeline:
+  # scripts/run_pipeline.py (amendment A10): per-campaign rotating logs + lock files live here
+  log_dir: logs
+
+validation:
+  # MPC astrometry of each campaign's target (used for automatic 'real' labels and H2 measurements)
+  mpc_truth:
+    phaethon-2021-01: docs/validation/phaethon_2021_01_ground_truth.json
+    yr4-2024-validation: docs/validation/2024_yr4_ground_truth.json
