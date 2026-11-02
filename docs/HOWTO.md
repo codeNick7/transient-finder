@@ -143,6 +143,10 @@ This re-runs the case study in the README from scratch:
 .venv/bin/python scripts/revalidate.py                    # tiers + checks -> results.json/.csv + the dashboard tab
 ```
 
+`run_revalidation_campaigns.py` skips the `identify` stage, which names satellites with
+Space-Track (each new night needs its own element-set history, and Space-Track allows fewer than
+300 requests an hour). Streaks are still detected and removed. Add `--with-identify` to name them.
+
 Published records (MPC observations, TNS pages) are cached under `<raw_data_root>/published_cache`.
 Delete that folder to query the services again.
 

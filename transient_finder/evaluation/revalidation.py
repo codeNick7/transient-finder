@@ -137,8 +137,12 @@ def assess_neo(conn: sqlite3.Connection, campaign_id: int, truth_path: Path, jpl
             m["sep_jpl_arcsec"] = float(SkyCoord(ref["ra_deg"], ref["dec_deg"], unit="deg").separation(here).arcsec)
             offsets_jpl.append(m["sep_jpl_arcsec"])
     med_jpl = round(statistics.median(offsets_jpl), 3) if offsets_jpl else None
-    rate_err = [abs(trails[m["candidate_id"]]["rate_arcsec_h"] / m["rate_arcsec_h"] - 1) for m in hit
-                if m["candidate_id"] in trails and m.get("rate_arcsec_h") and trails[m["candidate_id"]]["rate_arcsec_h"]]
+    rate_err_by_cand = {m["candidate_id"]: abs(trails[m["candidate_id"]]["rate_arcsec_h"] / m["rate_arcsec_h"] - 1) for m in hit
+                        if m["candidate_id"] in trails and m.get("rate_arcsec_h") and trails[m["candidate_id"]]["rate_arcsec_h"]}
+    rate_err = list(rate_err_by_cand.values())
+    # a trail is evidence of THIS object's motion unless its measured rate disagrees with the
+    # published one (no published rate - a single observation that night - leaves it credited)
+    trails_agreeing = {i: t for i, t in trails.items() if rate_err_by_cand.get(i, 0.0) <= TRAIL_RATE_MAX_FRAC}
     med_off = round(statistics.median(offsets), 3) if offsets else None
     passed_h1 = [i for i in cand_ids if (cands[i]["rejection_reason"] or "") == ""]
     tr = _tracklets_of(conn, cand_ids, "intra_night")
@@ -148,7 +152,7 @@ def assess_neo(conn: sqlite3.Connection, campaign_id: int, truth_path: Path, jpl
     mag_d = [abs(cands[m["candidate_id"]]["mag_auto"] - m["obs"]["mag"]) for m in hit
              if m["obs"].get("mag") is not None and cands[m["candidate_id"]]["mag_auto"] is not None]
     statuses = sorted({cands[i]["match_status"] or "none" for i in cand_ids})
-    moving = bool(tr) or bool(trails)
+    moving = bool(tr) or bool(trails_agreeing)
     frac = len(hit) / len(on_frames) if on_frames else None
     checks = [
         _check("recovered", (frac >= 0.5) if frac is not None else None, f"{len(hit)}/{len(on_frames)} MPC exposures",
@@ -162,8 +166,8 @@ def assess_neo(conn: sqlite3.Connection, campaign_id: int, truth_path: Path, jpl
                f"{len(passed_h1)}/{len(cand_ids)}", "H1 artefact filters keep >= half of its detections"),
         _check("braai_real", (statistics.median(rb) >= BRAAI_REAL_MIN) if rb else None,
                round(statistics.median(rb), 3) if rb else None, f"median braai score >= {BRAAI_REAL_MIN} (per detection)"),
-        _check("motion_detected", moving if on_frames else None, {"tracklets": len(tr), "trails": len(trails)},
-               "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"),
+        _check("motion_detected", moving if on_frames else None, {"tracklets": len(tr), "trails": len(trails_agreeing)},
+               "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"),
         _check("trail_rate", (max(rate_err) <= TRAIL_RATE_MAX_FRAC) if rate_err else None,
                round(max(rate_err), 4) if rate_err else None, f"trail rate within {TRAIL_RATE_MAX_FRAC:.0%} of the MPC rate"),
         _check("tracklet_braai_tier", any(t["confidence"] == "high" for t in tr) if tr else (None if trails else (False if on_frames else None)),
@@ -237,7 +241,10 @@ def assess_sn(conn: sqlite3.Connection, campaign_id: int, ra: float, dec: float,
                round(statistics.median(rb), 3) if rb else None, f"median braai score >= {BRAAI_REAL_MIN}"),
         _check("persistent_fixed_position", persistent if jobs else None, {"nights": len(nights_hit), "stationary_flag": stationary},
                "at the same position on >= 2 nights, or proven stationary within a night"),
-        _check("not_a_star", (not star) if hits else None, len(star), "no Gaia star at the position (a variable star would be one)"),
+        # Known limit: any Gaia DR3 source within the match radius counts, and Gaia also catalogues
+        # some compact galaxy nuclei, so a nuclear supernova could fail this check (none of the 20
+        # re-validated SNe did; our Gaia cache holds no galaxy-classification column to tell them apart).
+        _check("not_a_star", (not star) if hits else None, len(star), "no Gaia source at the position (a variable star would be one)"),
         _check("not_a_moving_object", (not mover) if hits else None, len(mover), "not cross-matched to a known asteroid"),
     ]
     score, tier = score_and_tier(checks, bool(jobs), bool(hits), checks[1]["passed"] is True, persistent)

@@ -62,3 +62,15 @@ def test_effective_infobits_combines_header_and_archive_real_disagreements():
     assert header_quality_problems(h2, cfg, None) == []                             # header alone: passes
     assert "undocumented bit(s) [26]" in header_quality_problems(h2, cfg, 100663296)[0]  # archive adds 26
     assert header_quality_problems(h2, {**cfg, "allow_bit26_for_astrometry": True}, 100663296) == []
+
+
+def test_metadata_quality_problems_matches_the_policy_and_tolerates_missing_infobits():
+    """One helper for IRSA search-metadata rows (seed_jobs and the re-validation scripts)."""
+    from transient_finder.quality import metadata_quality_problems
+    cfg = {"max_seeing_arcsec": 5.0, "min_maglim": 17.5, "allow_bit25_for_astrometry": True, "allow_bit26_for_astrometry": True}
+    assert metadata_quality_problems({"infobits": ""}, cfg) == []                       # unknown here: header decides later
+    assert metadata_quality_problems({"infobits": "0", "seeing": "2.1", "maglimit": "19.5"}, cfg) == []
+    assert metadata_quality_problems({"infobits": "0", "seeing": "6.0", "maglimit": "19.5"}, cfg)       # too poor seeing
+    assert metadata_quality_problems({"infobits": str(1 << 25), "seeing": "2", "maglimit": "19.5"}, cfg) == []
+    assert metadata_quality_problems({"infobits": str(1 << 25), "seeing": "2", "maglimit": "19.5"},
+                                     {**cfg, "allow_bit25_for_astrometry": False})

@@ -21,7 +21,7 @@ from transient_finder import campaigns
 from transient_finder import config as config_module
 from transient_finder import db
 from transient_finder.ingestion import alerce_client, irsa_client
-from transient_finder.quality import quality_problems
+from transient_finder.quality import metadata_quality_problems
 from transient_finder.timeline import TimeWindow, metadata_epoch
 
 # obsdate (IRSA's search column) is ~start of exposure, so a frame whose mid-exposure is just
@@ -74,15 +74,7 @@ def main():
         # ZTF's own quality flags from the search metadata (amendment A3.3): a frame ZTF marks
         # unusable is recorded as rejected and never downloaded. Missing metadata is not a
         # rejection - the header check at processing time is authoritative.
-        problems = []
-        if frame.get("infobits") not in (None, ""):
-            problems = quality_problems(
-                int(frame["infobits"]), float(frame.get("seeing") or 0.0),
-                float(frame["maglimit"]) if frame.get("maglimit") else None,
-                config.get("quality", {}).get("max_seeing_arcsec"),
-                config.get("quality", {}).get("min_maglim"),
-                bool(config.get("quality", {}).get("allow_bit25_for_astrometry", False)),
-                bool(config.get("quality", {}).get("allow_bit26_for_astrometry", False)))
+        problems = metadata_quality_problems(frame, config.get("quality", {}))
         url = irsa_client.frame_download_url(frame)
         obsmjd = float(frame["obsjd"]) - 2400000.5
         cur = conn.execute(

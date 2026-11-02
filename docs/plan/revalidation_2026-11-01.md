@@ -143,3 +143,14 @@ before that date.
   ensure_obscodes() (one MPC download, cached) + HOWTO one-time step. Re-run: 372 passed
   (HOTPANTS binary linked from the workspace build; building it is the HOWTO's separate step).
 - 2026-11-02: G4 committed locally (user pushes).
+- 2026-11-02 USER DECISIONS: keep the cosmic-ray filter as is; keep NEO linker limits (2 deg/day,
+  min 3 points/night, greedy); braai v1 stays NOT deployed; satellite identification stays skipped
+  for re-validation campaigns. README section 3 updated to record them. Next: review (code ->
+  docs -> results), user request.
+- 2026-11-02 REVIEW (user: code + docs + results). Fixed: trail motion credit requires an agreeing
+  rate (test + mutation); Gaia-galaxy limit of 'not_a_star' documented; seed_revalidation
+  --dry-run writes nothing; one metadata_quality_problems() helper (seed_jobs + both re-validation
+  scripts; test); docstring; HOWTO identify-skip note; README notes on 2026 NV1 (photometry
+  unreliable on both sides) and SN2024aijq (2-year gap); README results table now regenerated
+  between markers by revalidate.py. Re-score: tiers unchanged (only rule texts changed). Verified
+  all 4 'no public frames' NEOs over ~4 weeks. 375 tests pass.

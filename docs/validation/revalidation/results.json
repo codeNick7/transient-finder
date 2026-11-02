@@ -45,7 +45,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -239,7 +239,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -479,7 +479,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -669,7 +669,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -822,7 +822,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -972,7 +972,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -1171,7 +1171,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -1323,7 +1323,7 @@
      "tracklets": 1,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -1578,7 +1578,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -1782,7 +1782,7 @@
      "tracklets": 0,
      "trails": 1
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -1908,7 +1908,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -2012,7 +2012,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -2240,7 +2240,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -2469,7 +2469,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -2610,7 +2610,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -2716,7 +2716,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -2869,7 +2869,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -2973,7 +2973,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -3111,7 +3111,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -3217,7 +3217,7 @@
      "tracklets": 0,
      "trails": 0
     },
-    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail (fast movers)"
+    "rule": "its motion found by the pipeline: a within-night tracklet, or a measured trail whose rate agrees"
    },
    {
     "check": "trail_rate",
@@ -3325,7 +3325,7 @@
     "check": "not_a_star",
     "passed": false,
     "value": 8,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -3499,7 +3499,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -3643,7 +3643,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -3787,7 +3787,7 @@
     "check": "not_a_star",
     "passed": false,
     "value": 5,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -3931,7 +3931,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -4065,7 +4065,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -4199,7 +4199,7 @@
     "check": "not_a_star",
     "passed": false,
     "value": 5,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -4363,7 +4363,7 @@
     "check": "not_a_star",
     "passed": false,
     "value": 10,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -4557,7 +4557,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -4721,7 +4721,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -4875,7 +4875,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -5059,7 +5059,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -5243,7 +5243,7 @@
     "check": "not_a_star",
     "passed": false,
     "value": 2,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -5417,7 +5417,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -5591,7 +5591,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -5755,7 +5755,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -5909,7 +5909,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -6063,7 +6063,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -6216,7 +6216,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",
@@ -6340,7 +6340,7 @@
     "check": "not_a_star",
     "passed": true,
     "value": 0,
-    "rule": "no Gaia star at the position (a variable star would be one)"
+    "rule": "no Gaia source at the position (a variable star would be one)"
    },
    {
     "check": "not_a_moving_object",

@@ -93,6 +93,18 @@ def effective_infobits(header: fits.Header, archive_infobits: int | None) -> int
     return int(header["INFOBITS"]) | int(archive_infobits or 0)
 
 
+def metadata_quality_problems(frame: dict, quality_config: dict) -> list[str]:
+    """quality_problems() for an IRSA search-metadata row (before download). Missing INFOBITS is
+    not a rejection: the header check at processing time is authoritative."""
+    if frame.get("infobits") in (None, ""):
+        return []
+    q = quality_config or {}
+    return quality_problems(int(frame["infobits"]), float(frame.get("seeing") or 0.0),
+                            float(frame["maglimit"]) if frame.get("maglimit") else None,
+                            q.get("max_seeing_arcsec"), q.get("min_maglim"),
+                            bool(q.get("allow_bit25_for_astrometry", False)), bool(q.get("allow_bit26_for_astrometry", False)))
+
+
 def header_quality_problems(header: fits.Header, quality_config: dict, archive_infobits: int | None = None) -> list[str]:
     return quality_problems(effective_infobits(header, archive_infobits), float(header["SEEING"]), header.get("MAGLIM"),
                             quality_config.get("max_seeing_arcsec"), quality_config.get("min_maglim"),

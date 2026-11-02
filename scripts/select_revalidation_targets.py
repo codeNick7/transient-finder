@@ -2,13 +2,16 @@
 """Pick the 40 published objects to re-validate (plan revalidation_2026-11-01, R1) and record the
 selection, its rule and every source URL in docs/validation/revalidation/.
 
-NEOs (20): NEOs observed since --start (JPL SBDB last_obs, H <= --neo-h-max; optionally first
+NEOs with ZTF astrometry (--n-neo, default 20; 15 existed for Jun-Aug 2026): NEOs observed since --start (JPL SBDB last_obs, H <= --neo-h-max; optionally first
 observed since --neo-first-obs) that ZTF itself reported to the MPC (obscode I41) inside the
 public-ZTF window [--start, --end). Ranked by the number of I41 nights (capped at --max-nights:
 more nights than we process earn nothing), then the most recent discovery (SBDB first_obs),
 then PHA first, then brighter median I41 magnitude. (Measured 2026-11-01: only 13 NEOs first
-observed in 2026 have I41 astrometry in the window, so the default does not require it.) Each one gets a ground-truth file of its I41
-observations on the chosen nights (the format of the Phaethon/YR4 truth files).
+observed in 2026 have I41 astrometry in the window, so the default does not require it.) Each
+one gets a ground-truth file of its I41 observations on the chosen nights (Phaethon/YR4 format).
+
+NEOs ZTF did not report (--only neo-jpl, --n-neo-jpl, default 5; user decision 2026-11-01): see
+select_neos_jpl - placed on ZTF frames by their JPL orbit, truth = JPL Horizons.
 
 SNe (20): ZTF Bright Transient Survey objects whose TNS name is 'SN...' (spectroscopically
 classified on TNS), peak magnitude <= --sn-peak-mag-max, peak inside [--start, --sn-peak-end).
@@ -33,6 +36,7 @@ from astropy.time import Time
 from transient_finder import config as config_module
 from transient_finder.config import REPO_ROOT
 from transient_finder.ingestion import mpc_client, published_catalogs as pc
+from transient_finder.quality import metadata_quality_problems
 
 OUT = REPO_ROOT / "docs" / "validation" / "revalidation"
 CACHE = Path(config_module.load_config()["storage"]["raw_data_root"]) / "published_cache"
@@ -154,7 +158,7 @@ def jpl_frames_for_night(designation: str, night: str, q: dict) -> list[dict]:
         if not (mjd[0] <= t <= mjd[-1]):
             continue
         r, d = float(np.degrees(np.interp(t, mjd, ra)) % 360), float(np.interp(t, mjd, dec))
-        if frame_contains(f, r, d) and seed_good_frame(f, q):
+        if frame_contains(f, r, d) and not metadata_quality_problems(f, q):
             out.append({"obsjd": f["obsjd"], "filtercode": f["filtercode"], "field": f["field"], "maglimit": f.get("maglimit"),
                         "ra": round(r, 6), "dec": round(d, 6), "mid_mjd": t})
     # the object usually stays on one field during a night but IRSA was asked at ONE point: ask
@@ -165,7 +169,7 @@ def jpl_frames_for_night(designation: str, night: str, q: dict) -> list[dict]:
             if any(abs(t - o["mid_mjd"]) < 1e-6 for o in out) or not (mjd[0] <= t <= mjd[-1]):
                 continue
             r, d = float(np.degrees(np.interp(t, mjd, ra)) % 360), float(np.interp(t, mjd, dec))
-            if frame_contains(f, r, d) and seed_good_frame(f, q):
+            if frame_contains(f, r, d) and not metadata_quality_problems(f, q):
                 out.append({"obsjd": f["obsjd"], "filtercode": f["filtercode"], "field": f["field"], "maglimit": f.get("maglimit"),
                             "ra": round(r, 6), "dec": round(d, 6), "mid_mjd": t})
     return sorted(out, key=lambda o: o["mid_mjd"])
@@ -234,15 +238,6 @@ def select_neos_jpl(args) -> dict:
                                                  args.max_nights)),
             "sbdb_query_url": url, "pool_without_i41": len(cands), "bright_enough": len(bright),
             "checked": [t["designation"] for t in bright[:args.jpl_max_checked]], "selected": chosen}
-
-
-def seed_good_frame(f: dict, q: dict) -> bool:
-    from transient_finder.quality import quality_problems
-    if f.get("infobits") in (None, ""):
-        return True
-    return not quality_problems(int(f["infobits"]), float(f.get("seeing") or 0.0), float(f["maglimit"]) if f.get("maglimit") else None,
-                                q.get("max_seeing_arcsec"), q.get("min_maglim"), bool(q.get("allow_bit25_for_astrometry", False)),
-                                bool(q.get("allow_bit26_for_astrometry", False)))
 
 
 def select_sne(args) -> dict:

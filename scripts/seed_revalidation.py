@@ -28,7 +28,7 @@ from astropy.time import Time
 from transient_finder import config as config_module
 from transient_finder.config import REPO_ROOT
 from transient_finder.ingestion import irsa_client
-from transient_finder.quality import quality_problems
+from transient_finder.quality import metadata_quality_problems
 from transient_finder.timeline import metadata_epoch
 
 OUT = REPO_ROOT / "docs" / "validation" / "revalidation"
@@ -61,20 +61,21 @@ def neo_plan(t: dict) -> dict:
             "truth_file": t["truth_file"]}
 
 
-def neo_jpl_plan(t: dict) -> dict:
+def neo_jpl_plan(t: dict, write: bool = True) -> dict:
     """A NEO ZTF did not report (user decision 2026-11-01): cones at its JPL position on the frames
     selection found; truth = JPL Horizons at each of those frames' mid-exposure."""
     from transient_finder.ingestion import horizons_client
     frames = [f for n in t["nights"] for f in n["frames"]]
     rows = horizons_client.positions(t["designation"], [f["mid_mjd"] + 2400000.5 for f in frames])
     truth_file = OUT / "truth" / f"neo_jpl_{t['designation'].replace(' ', '_')}.json"
-    truth_file.parent.mkdir(parents=True, exist_ok=True)
     vmag = {n["night"]: n["vmag"] for n in t["nights"]}
     obs = [{"utc": Time(f["mid_mjd"], format="mjd").isot[:23], "mjd": f["mid_mjd"], "ra_deg": r["ra_deg"], "dec_deg": r["dec_deg"],
             "mag": vmag.get(Time(f["mid_mjd"], format="mjd").iso[:10]), "band": "V", "obscode": "JPL"} for f, r in zip(frames, rows)]
-    truth_file.write_text(json.dumps({"object": t["designation"], "source": f"{horizons_client.HORIZONS_URL} (site I41, at each frame's "
-                                      "mid-exposure); ZTF did not report this object to the MPC in the window",
-                                      "retrieved_utc": dt.datetime.utcnow().isoformat(timespec="seconds"), "observations": obs}, indent=1))
+    if write:
+        truth_file.parent.mkdir(parents=True, exist_ok=True)
+        truth_file.write_text(json.dumps({"object": t["designation"], "source": f"{horizons_client.HORIZONS_URL} (site I41, at each frame's "
+                                          "mid-exposure); ZTF did not report this object to the MPC in the window",
+                                          "retrieved_utc": dt.datetime.utcnow().isoformat(timespec="seconds"), "observations": obs}, indent=1))
     cones = []
     for n in t["nights"]:
         fr = n["frames"]
@@ -87,15 +88,6 @@ def neo_jpl_plan(t: dict) -> dict:
             "truth_file": str(truth_file.relative_to(REPO_ROOT))}
 
 
-def good_frame(f: dict, q: dict) -> bool:
-    if f.get("infobits") in (None, ""):
-        return True
-    return not quality_problems(int(f["infobits"]), float(f.get("seeing") or 0.0),
-                                float(f["maglimit"]) if f.get("maglimit") else None,
-                                q.get("max_seeing_arcsec"), q.get("min_maglim"),
-                                bool(q.get("allow_bit25_for_astrometry", False)), bool(q.get("allow_bit26_for_astrometry", False)))
-
-
 def sn_nights(ra: float, dec: float, peak_utc: str, data_end: str, q: dict, n: int) -> tuple[list[str], dict]:
     peak = Time(peak_utc)
     start = (peak - SN_SEARCH_DAYS).iso[:10]
@@ -103,7 +95,7 @@ def sn_nights(ra: float, dec: float, peak_utc: str, data_end: str, q: dict, n: i
     frames = irsa_client.search_science_frames(ra, dec, start, end)
     per = {}
     for f in frames:
-        if good_frame(f, q):
+        if not metadata_quality_problems(f, q):
             night = metadata_epoch(f["obsjd"], f["exptime"]).iso[:10]
             per[night] = per.get(night, 0) + 1
     nights = sorted(sorted(per, key=lambda x: (abs(Time(x).mjd + 0.3 - peak.mjd), x))[:n])
@@ -133,7 +125,8 @@ def main():
     if args.only in (None, "neo"):
         plans += [neo_plan(t) for t in json.loads((OUT / "neo_selection.json").read_text())["selected"]]
     if args.only in (None, "neo-jpl"):
-        plans += [neo_jpl_plan(t) for t in json.loads((OUT / "neo_jpl_selection.json").read_text())["selected"]]
+        plans += [neo_jpl_plan(t, write=not args.dry_run) for t in json.loads((OUT / "neo_jpl_selection.json").read_text())["selected"]
+                  if not args.campaigns or campaign_name("neo", t["designation"]) in args.campaigns]
     if args.only in (None, "sn"):
         plans += [sn_plan(s, args.data_end, q, args.max_nights) for s in json.loads((OUT / "sn_selection.json").read_text())["selected"]]
     if args.campaigns:

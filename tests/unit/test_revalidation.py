@@ -194,3 +194,17 @@ def test_sn_photometry_compares_only_the_peak_band(sn_env):
     assert ph(R.assess_sn(conn, cid, 30.0, 32.0, "x", 16.0))["passed"] is False          # all bands mixed
     r = R.assess_sn(conn, cid, 30.0, 32.0, "x", 16.0, "r")
     assert ph(r)["passed"] is True and r["brightest_mag"] == 16.1
+
+
+@pytest.mark.parametrize("trail_rate,credited", [(36.0, True), (90.0, False)])
+def test_a_trail_counts_as_motion_only_if_its_rate_agrees(neo_env, trail_rate, credited):
+    """The NEO moves ~35.9"/h; a trail measured at 90"/h is not this object's motion (review 2026-11-02)."""
+    conn, cid, path, jobs, obs = neo_env
+    conn.execute("DELETE FROM tracklet_members"); conn.execute("DELETE FROM tracklet_scores"); conn.execute("DELETE FROM tracklets")
+    c0, ra, dec = conn.execute("SELECT id, ra, dec FROM candidates ORDER BY id").fetchone()
+    tid = conn.execute("INSERT INTO trails (job_id, seed_candidate_id, ra, dec, length_px, rate_arcsec_h) VALUES (?, ?, ?, ?, 10, ?)",
+                       (jobs[0], c0, ra, dec, trail_rate)).lastrowid
+    conn.execute("INSERT INTO trail_members (trail_id, candidate_id) VALUES (?, ?)", (tid, c0))
+    conn.commit()
+    by = {c["check"]: c for c in R.assess_neo(conn, cid, path)["checks"]}
+    assert by["motion_detected"]["passed"] is credited and by["trail_rate"]["passed"] is credited
