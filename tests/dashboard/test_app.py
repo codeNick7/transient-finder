@@ -86,7 +86,7 @@ def test_approve_and_streak_confirm_buttons_write_labels(dash):
     assert conn.execute("SELECT user_label FROM streaks").fetchone()[0] == "confirmed"
 
 
-def test_revalidation_tab_shows_tiers_checks_and_frames(dash):
+def test_revalidation_tab_shows_tiers_checks_and_frames(dash, caplog):
     """R4: a recovered object (red circle + diff cutout) and a frame where nothing was detected."""
     conn, cands = dash
     cid = conn.execute("SELECT id FROM campaigns").fetchone()[0]
@@ -112,3 +112,6 @@ def test_revalidation_tab_shows_tiers_checks_and_frames(dash):
     shown = [str(d.value) for d in at.dataframe]
     assert any("braai_real" in s and "FAIL" in s for s in shown)
     assert not [m.value for m in at.markdown if m.value.startswith("frame ")]      # both frame images rendered
+    # no deprecated arguments, and every table column serialises to Arrow as is (user's server log, 2026-11-02)
+    assert not [r.getMessage() for r in caplog.records
+                if "use_container_width" in r.getMessage() or "Serialization of dataframe" in r.getMessage()]

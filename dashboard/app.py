@@ -294,6 +294,14 @@ RESULT_MARK = {True: "pass", False: "FAIL", None: "n/a"}
 REVAL_CUTOUT = 101
 
 
+def check_value_text(v) -> str:
+    """One text column: a check's value is a number, text, list, dict or None, and a mixed-type
+    column cannot be sent to the browser as Arrow (Streamlit then 'auto-fixes' it with a warning)."""
+    if v is None:
+        return "—"
+    return json.dumps(v) if isinstance(v, (dict, list)) else str(v)
+
+
 def reval_frame_images(conn, f, ra, dec):
     """Science cutout centred on the published (or predicted) position, red circle = our detection;
     plus the difference cutout at our detection."""
@@ -342,7 +350,7 @@ with tab_reval:
                        "tier": r["tier"], "score": r["score"],
                        "passed": " ".join(c["check"] for c in r["result"]["checks"] if c["passed"] is True),
                        "failed": " ".join(c["check"] for c in r["result"]["checks"] if c["passed"] is False)} for r in shown],
-                     hide_index=True, use_container_width=True)
+                     hide_index=True, width="stretch")
         if shown:
             pick = {f"{r['kind'].upper()} #{r['published'].get('rank')} {r['target']} · {r['tier']} · {r['score']}": r for r in shown}
             first = next((i for i, x in enumerate(shown) if x["result"].get("per_frame")), 0)   # open on one with frames
@@ -359,8 +367,8 @@ with tab_reval:
                             f"{res_r.get('nights_recovered')}")
             with right:
                 st.markdown("**Checks** (our measurement vs the rule)")
-                st.dataframe([{"check": c["check"], "result": RESULT_MARK[c["passed"]], "value": json.dumps(c["value"]) if isinstance(c["value"], (dict, list)) else c["value"],
-                               "rule": c["rule"]} for c in res_r["checks"]], hide_index=True, use_container_width=True)
+                st.dataframe([{"check": c["check"], "result": RESULT_MARK[c["passed"]], "value": check_value_text(c["value"]),
+                               "rule": c["rule"]} for c in res_r["checks"]], hide_index=True, width="stretch")
             frames = res_r.get("per_frame") or []
             if frames:
                 st.markdown("**Frames** - science image centred on the published position (NEO: MPC position moved to the frame's "
