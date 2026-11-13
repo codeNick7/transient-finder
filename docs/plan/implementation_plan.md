@@ -119,7 +119,7 @@ convention — don't create a separate status doc.
       correctness is confirmed on at least one full night of real multi-band data; 3 frames ran
       sequentially in well under a minute, no parallelism needed yet.
 
-## Phase 3 — Cross-night linking (find-asteroids) — DONE (2026-10-30), with one gap flagged open
+## Phase 3 — Cross-night linking (find-asteroids) — DONE (2026-10-30); its open gap closed by amendment A5/A6
 
 - [x] **Mandatory pre-flight sizing check built into the code path**, not a manual step:
       `transient_finder/linking/find_asteroids_client.py`'s `estimate_hough_bytes()` (the exact
@@ -167,6 +167,9 @@ convention — don't create a separate status doc.
       running this same real data through Phase 3 (cross-night linking) and Phase 4 (digest2
       scoring) to validate those stages against this same real object — only the Phase 2
       detection step has been checked against real ground truth so far.
+      *(Closed by amendment A5/A6: YR4 has only one ZTF frame (V10), so the linking and digest2
+      validation moved to (3200) Phaethon (D8): a tracklet on all 7 nights, one 6-night arc,
+      digest2 NEO score 100.)*
 
 ## Real-NEO validation dataset — (2024 YR4), acquired and initially checked (2026-10-30)
 
@@ -269,10 +272,11 @@ dataset's real IRSA coverage could support but hasn't been attempted yet.
         or of this validation effort.** Improving the reference-template quality (more frames per
         band, Phase 8 scale-out) is now identified as a concrete prerequisite for braai's scores
         to be trustworthy on this pipeline's actual output.
-- [ ] Bootstrap-via-heuristics TODO **superseded**: braai is immediately usable pretrained, so
-      the heuristic-pass fallback (meant only for "if no model exists") isn't needed.
-- [ ] Fine-tuning loop + wiring Streamlit approve/reject to labels — **deferred to Phase 7**, as
-      originally planned (the dashboard IS the labeling tool; no labels exist until it's built).
+- [x] ~~Bootstrap-via-heuristics TODO~~ **superseded, closed**: braai is immediately usable
+      pretrained, so the heuristic-pass fallback (meant only for "if no model exists") isn't needed.
+- [x] Fine-tuning loop + wiring Streamlit approve/reject to labels — **done later in amendment
+      H3/H4** (automatic labels + dashboard review queue; braai fine-tuned v1 evaluated and
+      **not deployed** by the pre-set rule, `models/braai_ft/v1/metrics.json`).
 - [x] `tensorflow-metal` installed + benchmarked vs. CPU — 2.3× GPU speedup, but CPU alone
       (~8,800 cutouts/sec) is already far beyond any realistic nightly volume for braai's small
       model. GPU is nice-to-have, not a bottleneck risk, for this specific model.
@@ -357,7 +361,8 @@ dataset's real IRSA coverage could support but hasn't been attempted yet.
       2024 YR4 candidate (id 96696, `rb_score=0.0001`) sorts to the very bottom of 12,500
       candidates and isn't reachable via pagination in the UI as built — the gallery is
       deliberately rb_score-ranked, not a general lookup-by-id tool; a direct-id search would be
-      a reasonable future addition, not attempted here.
+      a reasonable future addition, not attempted here. *(Later done: amendment A8.4, candidate
+      lookup by id.)*
 - [x] **Tracklet Progression tab added** (2026-10-30, user-requested): shows a tracklet's
       candidates in chronological order (not `rb_score`-ranked like Candidate Review) — a
       "blink" strip of diff-image cutouts across nights, each labeled with the exact real
@@ -381,7 +386,9 @@ dataset's real IRSA coverage could support but hasn't been attempted yet.
       after its tracklets have been linked will reproduce this same silent orphaning. A stable
       natural key (e.g. `(job_id, x_image, y_image)`) instead of the surrogate autoincrement id,
       or a referential-integrity check in `process_band.py` before it deletes candidates with
-      downstream references, would close this properly — not attempted here.
+      downstream references, would close this properly — not attempted here. *(Root cause
+      closed the same day by amendment A1: `downstream_references()` guard in
+      `scripts/process_band.py` + `tracklet_members` join table with foreign keys. See risk #16.)*
       **Verified visually with the real running server**: Playwright screenshot confirms real
       diff-image cutouts actually render (not just that DOM elements exist) with correct real
       timestamps (`2026-08-21 09:43:29 UTC`, etc.) in chronological order.
@@ -487,4 +494,4 @@ Ranked roughly by how much damage an unmitigated version could do.
 | 13 | **Cross-reference (SkyBoT/Gaia) latency makes unbounded real runs impractical** — measured ~2.7s/candidate (SkyBoT) and ~21s/candidate (Gaia synchronous TAP query); a 300s default astroquery timeout combined with our retry wrapper could also stall a run for ~15 min on one slow response (hit this live during Phase 6). | Phase 6, any real run at scale | Timeout capped to 30s in `skybot_client.py` (resolved). Batching/parallelization or an async query path for full-patch runs is a genuine Phase 8 scale concern, not yet solved — don't run `cross_reference.py` unbounded over thousands of real candidates without `--limit`/`--candidate-ids`. |
 | 14 | **CONFIRMED real (2026-10-30), not hypothetical: the find-asteroids memory pre-flight gate's "safe" window is scope-dependent, not universal.** A velocity/angle window proven safe on a 3-day real time baseline was refused at 218.7 GiB when re-run on the same patch's 5-frame/~15-day-baseline bands (Phase 8). | Phase 8, any wider real time baseline or patch | **This is the gate working as designed**, not a new risk — but it confirms a previously-"safe" CLI invocation must always be re-checked (not reused blindly) whenever the real time baseline or candidate volume changes, even for the same patch. Never copy a previously-safe `link_tracklets.py` command to a new real scope without letting the gate re-evaluate it. |
 | 15 | **CONFIRMED real (2026-10-30): `known_asteroid_distant` has weak discriminative power in asteroid-dense (ecliptic-adjacent) fields at the wide 300″ search radius.** Across 43 real candidates cross-referenced in Phase 6/8 (mostly known noise/artifacts, not real objects), **28 (65%)** came back `known_asteroid_distant`, surfacing 13 *different* real catalogued asteroids. The 300″ net needed to catch genuine close-approach ephemeris residuals (risk already noted in Phase 6 re: 2024 YR4) is wide enough that, near the ecliptic, most random points land near *some* real catalogued body regardless of whether the candidate itself is real. | Phase 6 onward, any ecliptic-adjacent field | Not resolved — flagged honestly, not papered over. `known_asteroid_distant` should be treated as a weak heuristic, not a strong identification, until combined with a velocity-consistency check (does the candidate's own multi-night motion trend match the matched object's predicted motion, not just a single-epoch proximity snapshot) — not yet built. |
-| 16 | **CONFIRMED real (2026-10-30): `tracklets.candidate_ids` references break silently if `process_band.py` ever reprocesses a band after its tracklets were already linked.** `process_band.py`'s idempotent re-run pattern issues fresh AUTOINCREMENT `candidates.id` values on every re-run; any `tracklets`/`tracklet_scores` row created before that still points at the old, now-deleted ids. Found by building the Tracklet Progression dashboard feature: 9 of 42 real tracklets had 0 of their referenced candidate ids still existing. | Any phase after Phase 3, whenever a band is reprocessed post-linking | Fixed *this instance* by deleting the 9 stale rows and re-running `link_tracklets.py`+`score_tracklets.py` (reproducible derived data, not a loss) — verified 0/42 dangling afterward. **Root cause not fixed**: a stable natural key (e.g. `(job_id, x_image, y_image)`) instead of the surrogate id, or a referential-integrity guard in `process_band.py`, would close this properly. Until then, re-running `link_tracklets.py`/`score_tracklets.py` after any `process_band.py` re-run on the same band is required, not optional. |
+| 16 | **RESOLVED (2026-10-30, amendment A1)**: `process_band.py` refuses `--reprocess` while labels, tracklets or cross-references depend on a job (`downstream_references()`), and `tracklet_members` replaced the JSON `candidate_ids` with foreign keys. Original finding kept below. **CONFIRMED real (2026-10-30): `tracklets.candidate_ids` references break silently if `process_band.py` ever reprocesses a band after its tracklets were already linked.** `process_band.py`'s idempotent re-run pattern issues fresh AUTOINCREMENT `candidates.id` values on every re-run; any `tracklets`/`tracklet_scores` row created before that still points at the old, now-deleted ids. Found by building the Tracklet Progression dashboard feature: 9 of 42 real tracklets had 0 of their referenced candidate ids still existing. | Any phase after Phase 3, whenever a band is reprocessed post-linking | Fixed *this instance* by deleting the 9 stale rows and re-running `link_tracklets.py`+`score_tracklets.py` (reproducible derived data, not a loss) — verified 0/42 dangling afterward. **Root cause not fixed**: a stable natural key (e.g. `(job_id, x_image, y_image)`) instead of the surrogate id, or a referential-integrity guard in `process_band.py`, would close this properly. Until then, re-running `link_tracklets.py`/`score_tracklets.py` after any `process_band.py` re-run on the same band is required, not optional. |

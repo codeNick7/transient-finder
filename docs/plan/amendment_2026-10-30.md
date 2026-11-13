@@ -11,7 +11,10 @@ restated by the user on 2026-10-30:
 > data from every source (science, reference, ephemerides, satellite orbits, catalogs) must
 > follow that same timeline.**
 
-**Status: APPROVED by the user (2026-10-30). Not started.** This file is the build order and
+**Status: APPROVED by the user (2026-10-30). DONE (2026-10-31)** except three items, each
+still marked open below: A9.1 (partial: four legacy scripts still hold their logic), A10.5
+(launchd, only when the user asks) and H6 (optional anomaly score, to be scoped with the user).
+*Status line updated 2026-11-12 (doc reconciliation).* This file is the build order and
 TODO tracker; `implementation_plan.md` keeps the history of Phases 0–8.
 
 ## Decisions (answered by the user, 2026-10-30)
@@ -502,7 +505,7 @@ was downloaded and its header read:
 - **Acceptance (measured):** candidates per frame before and after; YR4 offset (with the T2
       epoch fix) and braai score before and after.
 
-### A5 — Ground truth and validation campaigns — IN PROGRESS (2026-10-31)
+### A5 — Ground truth and validation campaigns — DONE (2026-10-31; A5.1–A5.4 all checked)
 
 **Progress:**
 - Truth file `docs/validation/phaethon_2021_01_ground_truth.json`: 34 MPC I41 observations,
