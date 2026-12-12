@@ -32,6 +32,7 @@ rich>=13.7.0,<16.0.0
 
 # Experiment Tracking (scripts/evaluate_mlflow.py)
 mlflow==3.18.1
+cryptography<49  # needed by mlflow; 49+ has no Intel macOS builds (pip would try to compile it)
 pyarrow<26  # streamlit/mlflow tables; pyarrow 26 needs NumPy 2, numpy is pinned < 2 above
 
 # Testing
