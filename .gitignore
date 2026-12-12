@@ -64,3 +64,8 @@ ehthumbs.db
 .idea/
 *.sublime-workspace
 *.sublime-project
+
+# MLflow tracking store, run artifacts and exports (scripts/evaluate_mlflow.py)
+mlflow.db
+mlruns/
+exports/

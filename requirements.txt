@@ -30,5 +30,9 @@ httpx>=0.25.0,<1.0.0
 # CLI & Formatting
 rich>=13.7.0,<16.0.0
 
+# Experiment Tracking (scripts/evaluate_mlflow.py)
+mlflow==3.18.1
+pyarrow<26  # streamlit/mlflow tables; pyarrow 26 needs NumPy 2, numpy is pinned < 2 above
+
 # Testing
 pytest>=8.0.0,<9.0.0
