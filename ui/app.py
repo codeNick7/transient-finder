@@ -28,7 +28,6 @@ from ai.validator import CandidateValidator
 
 st.set_page_config(
     page_title="Transient-Finder NEO AI",
-    page_icon="☄️",
     layout="wide",
     initial_sidebar_state="expanded"
 )
@@ -248,19 +247,19 @@ def plot_sky_patch_map(ra_center: float, dec_center: float, radius_deg: float, o
 
 
 # ---------------- SIDEBAR ----------------
-st.sidebar.title("☄️ Transient-Finder AI")
+st.sidebar.title("Transient-Finder AI")
 st.sidebar.caption("High-Cadence NEO & Sky Survey AI Validation System")
 st.sidebar.markdown("---")
 
 app_mode = st.sidebar.radio(
     "Select Workflow Mode:",
     [
-        "🛰️ Live Survey Stream (NASA & MPC)",
-        "🔭 On-Demand Sky Patch Search",
-        "⏳ 6-Month Re-Validation Lab",
-        "🔬 Ground-Truth & False-Positive Benchmarks",
-        "🧪 Custom Candidate Simulator",
-        "🧠 Model Insights & Feature Importance"
+        "Live Survey Stream (NASA & MPC)",
+        "On-Demand Sky Patch Search",
+        "6-Month Re-Validation Lab",
+        "Ground-Truth & False-Positive Benchmarks",
+        "Custom Candidate Simulator",
+        "Model Insights & Feature Importance"
     ]
 )
 
@@ -280,7 +279,7 @@ st.markdown(
     "machine-learning real-bogus scoring, and root-cause false-positive diagnostics for transient candidates."
 )
 
-if app_mode == "🛰️ Live Survey Stream (NASA & MPC)":
+if app_mode == "Live Survey Stream (NASA & MPC)":
     st.subheader("Live Unconfirmed NEO Candidates")
     st.caption("Direct telemetry from NASA JPL CNEOS Scout API and Minor Planet Center (MPC) NEOCP.")
     
@@ -291,7 +290,7 @@ if app_mode == "🛰️ Live Survey Stream (NASA & MPC)":
         max_cands = st.slider("Max Candidates to Ingest:", 5, 50, 15)
     with col_ctrl3:
         st.write("")
-        refresh_btn = st.button("🔄 Refresh Data Feeds")
+        refresh_btn = st.button("Refresh Data Feeds")
 
     with st.spinner("Fetching candidates from public observatories..."):
         candidates = []
@@ -310,9 +309,9 @@ if app_mode == "🛰️ Live Survey Stream (NASA & MPC)":
         if not candidates:
             # Fall back to persistent real snapshot (90+ real objects)
             candidates = get_live_candidates_snapshot(source=feed_source)
-            st.info(f"⚡ **Cached Telemetry Feed:** Serving {len(candidates)} real-time candidates from persistent local cache.")
+            st.info(f"**Cached Telemetry Feed:** Serving {len(candidates)} real-time candidates from persistent local cache.")
         else:
-            st.success(f"🟢 **Live Data Feed Active:** Ingested {len(candidates)} real-time candidates from {feed_source}.")
+            st.success(f"**Live Data Feed Active:** Ingested {len(candidates)} real-time candidates from {feed_source}.")
 
         candidates = candidates[:max_cands]
 
@@ -349,7 +348,7 @@ if app_mode == "🛰️ Live Survey Stream (NASA & MPC)":
     with col3:
         st.metric("ML Real Probability", f"{res.ml_real_probability * 100:.1f}%")
     with col4:
-        st.metric("Potentially Hazardous?", "⚠️ YES (PHA)" if res.is_potentially_hazardous else "NO")
+        st.metric("Potentially Hazardous?", "YES (PHA)" if res.is_potentially_hazardous else "NO")
 
     col_left, col_right = st.columns([1, 1])
     with col_left:
@@ -365,8 +364,8 @@ if app_mode == "🛰️ Live Survey Stream (NASA & MPC)":
         st.markdown(f"**Orbit Classification:** `{res.orbit_classification}` | **Astrometric RMS:** `{target_cand.rms_residual_arcsec:.2f} arcsec`")
 
 
-elif app_mode == "🔭 On-Demand Sky Patch Search":
-    st.subheader("🔭 On-Demand Sky Patch Cone Search & Transient Analyzer")
+elif app_mode == "On-Demand Sky Patch Search":
+    st.subheader("On-Demand Sky Patch Cone Search & Transient Analyzer")
     st.markdown(
         "Query multi-feed survey data for any target celestial coordinates (given as an RA and DEC pair). "
         "The system executes cross-matching against NASA JPL Horizons ephemerides (e.g. `1998 KY26`), "
@@ -376,10 +375,10 @@ elif app_mode == "🔭 On-Demand Sky Patch Search":
 
     # Preset coordinate picker
     preset_options = [
-        "🎯 1998 KY26 Earth Close Approach (RA: 315.00°, Dec: -6.27°, Radius: 1.5°)",
-        "💥 Distant Supernova SN 2024ggi Field (RA: 168.03°, Dec: -10.52°, Radius: 2.0°)",
-        "🌌 Distant Blazar OJ 287 Flare Field (RA: 133.70°, Dec: +20.11°, Radius: 1.5°)",
-        "☄️ Ecliptic NEO Survey Strip (RA: 27.50°, Dec: -13.00°, Radius: 2.0°)",
+        "1998 KY26 Earth Close Approach (RA: 315.00°, Dec: -6.27°, Radius: 1.5°)",
+        "Distant Supernova SN 2024ggi Field (RA: 168.03°, Dec: -10.52°, Radius: 2.0°)",
+        "Distant Blazar OJ 287 Flare Field (RA: 133.70°, Dec: +20.11°, Radius: 1.5°)",
+        "Ecliptic NEO Survey Strip (RA: 27.50°, Dec: -13.00°, Radius: 2.0°)",
         "Custom Celestial Coordinates"
     ]
     selected_preset = st.selectbox("Choose a Quick Astronomical Survey Field or enter Custom Coordinates:", preset_options)
@@ -421,7 +420,7 @@ elif app_mode == "🔭 On-Demand Sky Patch Search":
     with col_opt3:
         st.write("")
         st.write("")
-        query_btn = st.button("🔍 Query & Analyze Sky Patch", type="primary")
+        query_btn = st.button("Query & Analyze Sky Patch", type="primary")
 
     with st.spinner("Querying survey feeds, JPL Horizons, and computing multi-source AI validations..."):
         patch_result = sky_patch_service.query_sky_patch(
@@ -507,7 +506,7 @@ elif app_mode == "🔭 On-Demand Sky Patch Search":
         ):
             col_t_left, col_t_right = st.columns([1, 1])
             with col_t_left:
-                st.markdown("#### 🌟 Distant Transient Astrophysical Profile")
+                st.markdown("#### Distant Transient Astrophysical Profile")
                 t_props = sel_cand.transient_properties
                 if t_props:
                     st.markdown(f"- **Transient Classification:** `{t_props.transient_type}`")
@@ -525,7 +524,7 @@ elif app_mode == "🔭 On-Demand Sky Patch Search":
                 st.plotly_chart(plot_heuristic_radar(sel_val.heuristic_breakdown), use_container_width=True)
 
             with col_t_right:
-                st.markdown("#### 🔭 Astrophysical Follow-Up Action Checklist")
+                st.markdown("#### Astrophysical Follow-Up Action Checklist")
                 for r in sel_val.recommendations:
                     st.info(r)
 
@@ -562,7 +561,7 @@ elif app_mode == "🔭 On-Demand Sky Patch Search":
                     )
 
 
-elif app_mode == "⏳ 6-Month Re-Validation Lab":
+elif app_mode == "6-Month Re-Validation Lab":
     st.subheader("Longitudinal Candidate Re-Validation (6 Months Old)")
     st.markdown(
         "Verifying candidates submitted ~6 months ago (e.g. May 2026 discoveries: `2026 HX3`, `2026 HY3`). "
@@ -623,7 +622,7 @@ elif app_mode == "⏳ 6-Month Re-Validation Lab":
     st.plotly_chart(fig_drift, use_container_width=True)
 
 
-elif app_mode == "🔬 Ground-Truth & False-Positive Benchmarks":
+elif app_mode == "Ground-Truth & False-Positive Benchmarks":
     st.subheader("Astronomical False-Positive & Artifact Benchmark Suite")
     st.markdown("Pre-seeded validation tests representing genuine NEOs vs key sky survey artifact failure modes:")
 
@@ -652,7 +651,7 @@ elif app_mode == "🔬 Ground-Truth & False-Positive Benchmarks":
     st.plotly_chart(plot_heuristic_radar(res_bench.heuristic_breakdown), use_container_width=True)
 
 
-elif app_mode == "🧪 Custom Candidate Simulator":
+elif app_mode == "Custom Candidate Simulator":
     st.subheader("Interactive Custom Candidate Simulator")
     st.markdown("Input custom or telescope-observed parameters to test AI heuristic vetting and false positive detection:")
 
@@ -692,7 +691,7 @@ elif app_mode == "🧪 Custom Candidate Simulator":
         )
     )
 
-    if st.button("🚀 Run AI Vetting Assessment"):
+    if st.button("Run AI Vetting Assessment"):
         custom_res = validator.validate(custom_cand)
         st.success(f"Evaluation Complete! Verdict: **{custom_res.status.value}** (Score: {custom_res.composite_confidence_score:.1f}%)")
         col_c1, col_c2 = st.columns([1, 1])
@@ -704,7 +703,7 @@ elif app_mode == "🧪 Custom Candidate Simulator":
             st.info(r)
 
 
-elif app_mode == "🧠 Model Insights & Feature Importance":
+elif app_mode == "Model Insights & Feature Importance":
     st.subheader("AI Machine Learning Model Explainability")
     st.markdown("Feature importance rankings from the Supervised Real-Bogus Gradient Boosting ensemble:")
 
